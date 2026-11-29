@@ -1,105 +1,18 @@
 {
-  "2026-11-28-mtl-vgk": [
-    "Jack Eichel Golden Knights",
-    "Mitch Marner Golden Knights",
-    "Dylan Larkin Canadiens",
-    "Lane Hutson Canadiens",
-    "Nick Suzuki Canadiens",
-    "T-Mobile Arena hockey"
+  "2026-11-29-min-chi": [
+    "Roman Kantserov Blackhawks",
+    "Frank Nazar Blackhawks",
+    "Kirill Kaprizov Wild",
+    "Matt Boldy Wild",
+    "Spencer Knight Blackhawks",
+    "United Center Blackhawks game"
   ],
-  "2026-11-28-tbl-fla": [
-    "Jake Guentzel Lightning",
-    "Andrei Vasilevskiy Lightning",
-    "Sam Reinhart Panthers",
-    "Aleksander Barkov Panthers",
-    "Matthew Tkachuk Panthers",
-    "Amerant Bank Arena"
-  ],
-  "2026-11-28-nsh-det": [
-    "Alex DeBrincat Red Wings",
-    "Lucas Raymond Red Wings",
-    "Moritz Seider Red Wings",
-    "Roman Josi Predators",
-    "Filip Forsberg Predators",
-    "Little Caesars Arena hockey"
-  ],
-  "2026-11-28-wpg-njd": [
-    "Connor Hellebuyck Devils",
-    "Connor Hellebuyck",
-    "Jack Hughes Devils",
-    "Kyle Connor Jets",
-    "Timo Meier Devils",
-    "Prudential Center Devils"
-  ],
-  "2026-11-28-cgy-nyr": [
-    "Mika Zibanejad Rangers",
-    "Adam Fox Rangers",
-    "J.T. Miller Rangers",
-    "Dustin Wolf Flames",
-    "Joel Farabee Flames",
-    "Madison Square Garden hockey"
-  ],
-  "2026-11-28-tor-pit": [
-    "Auston Matthews Maple Leafs",
-    "Sergei Bobrovsky",
-    "Morgan Rielly Maple Leafs",
-    "Evgeni Malkin Penguins",
-    "Rickard Rakell Penguins",
-    "Erik Karlsson Penguins"
-  ],
-  "2026-11-28-ott-car": [
-    "Sebastian Aho Hurricanes",
-    "Tim Stützle Senators",
-    "Linus Ullmark Senators",
-    "Pyotr Kochetkov Hurricanes",
-    "Jake Sanderson Senators",
-    "Lenovo Center Raleigh hockey"
-  ],
-  "2026-11-28-wsh-stl": [
-    "Alex Ovechkin Capitals",
-    "Robert Thomas Blues",
-    "Alex Tuch Capitals",
-    "Jakob Chychrun Capitals",
-    "Dylan Holloway Blues",
-    "Enterprise Center St. Louis"
-  ],
-  "2026-11-28-nyi-phi": [
-    "Matvei Michkov Flyers",
-    "Ilya Sorokin Islanders",
-    "Bo Horvat Islanders",
-    "Matthew Schaefer Islanders",
-    "Travis Konecny Flyers",
-    "Wells Fargo Center Philadelphia hockey"
-  ],
-  "2026-11-28-uta-dal": [
-    "Jake Oettinger Stars",
-    "Mikko Rantanen Stars",
-    "Jason Robertson Stars",
-    "Clayton Keller Utah Mammoth",
-    "Logan Cooley Utah",
-    "American Airlines Center hockey"
-  ],
-  "2026-11-28-sjs-col": [
-    "Cale Makar Avalanche",
-    "Artturi Lehkonen Avalanche",
-    "Gabriel Landeskog Avalanche",
-    "Macklin Celebrini Sharks",
-    "Ball Arena Avalanche"
-  ],
-  "2026-11-28-ana-lak": [
-    "Artemi Panarin Kings",
-    "Adrian Kempe Kings",
-    "Mats Zuccarello Kings",
-    "Mikael Granlund Ducks",
-    "Cutter Gauthier Ducks",
-    "Crypto.com Arena hockey"
-  ],
-  "2026-11-28-edm-sea": [
-    "Connor McDavid Oilers",
-    "Leon Draisaitl Oilers",
-    "Evan Bouchard Oilers",
-    "Matty Beniers Seattle Kraken",
-    "Joey Daccord Seattle Kraken",
-    "Climate Pledge Arena"
+  "2026-11-29-van-bos": [
+    "Elias Lindholm Bruins",
+    "Pavel Zacha Bruins",
+    "Morgan Geekie Bruins",
+    "Brock Boeser Canucks",
+    "Jeremy Swayman Bruins",
+    "TD Garden Bruins game"
   ]
 }
