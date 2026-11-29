@@ -1,5 +1,5 @@
 Season 2026-2027. Fetching schedule from 2026-11-28 ...
-  48 upcoming games over 7 days
+  47 upcoming games over 7 days
 Fetching MoneyPuck season summaries ...
   seasons loaded: skaters [2021, 2022, 2023, 2024, 2025, 2026], teams [2021, 2022, 2023, 2024, 2025, 2026]
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
@@ -9,13 +9,12 @@ Fetching 734 skaters and 74 goalies (careers + game logs) ...
 Fetching 414 recent box scores (hits, blocks) ...
 News: 115 injuries, likely starters for 18 games (+30 backup reports), line combinations for 32/32 teams, game-day lineups for 30 teams (2026-11-28, updated 2026-11-29T00:17:38.55Z)
   shot maps: 414 games, 47129 attempts
-Model built: 48 games, 734 skaters (568 expected to play)
+Model built: 47 games, 734 skaters (568 expected to play)
 Odds: bookmaker prices for 5 games, 177 players
 Odds: sharp-book prices for 3 games, 182 player markets
-  Stoiximan sync: 14 games, 3895 player prices (last push 2026-11-28T23:52:13.576852+00:00, close); unmatched: Anton Silayev, Brett Leason, Nico Myatovic, Ryan Tverberg, Sam Morton, Vladislav Kolyachonok, Κ. Μπράουν, Μπεν Τζόουνς
-  manual odds: 3435 player prices added
+  Stoiximan sync: 13 games, 3578 player prices (last push 2026-11-28T23:52:13.576852+00:00, close); unmatched: Anton Silayev, Brett Leason, Nico Myatovic, Ryan Tverberg, Sam Morton, Vladislav Kolyachonok, Κ. Μπράουν, Μπεν Τζόουνς
+  manual odds: 3119 player prices added
 Public betting: splits for 5 games
-Public betting: saved 1 locked splits (194 this season)
   season simulation: 10000 seasons, 930 games left, top Cup: CAR 39%, COL 15%, MIN 12%
 Futures odds: Cup 32, conference 32, division 0, playoffs 0, points 0
 Player projections: 734 skaters
@@ -25,7 +24,7 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 12,554 player-games
   history: game-by-game files for 728 players (3 seasons)
   archive: 6 past dates published (2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-27)
-Best picks record: 467 graded, 121 won, +2.80 units
+Best picks record: 469 graded, 121 won, +0.80 units
 Triage ledger: 227 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 2293 bets +23.3u, L 4804 bets -189.1u, F 3483 bets -235.8u
+Triage ledger: S 2301 bets +18.5u, L 4829 bets -203.1u, F 3498 bets -246.0u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-11-28.html
