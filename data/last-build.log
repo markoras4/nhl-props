@@ -7,15 +7,15 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 734 skaters and 74 goalies (careers + game logs) ...
 Fetching 414 recent box scores (hits, blocks) ...
-News: 115 injuries, likely starters for 20 games (+30 backup reports), line combinations for 32/32 teams, game-day lineups for 30 teams (2026-11-28, updated 2026-11-29T00:17:38.55Z)
+News: 115 injuries, likely starters for 18 games (+30 backup reports), line combinations for 32/32 teams, game-day lineups for 30 teams (2026-11-28, updated 2026-11-29T00:17:38.55Z)
   shot maps: 414 games, 47129 attempts
 Model built: 48 games, 734 skaters (568 expected to play)
-Odds: bookmaker prices for 7 games, 249 players
-Odds: sharp-book prices for 4 games, 228 player markets
+Odds: bookmaker prices for 5 games, 177 players
+Odds: sharp-book prices for 3 games, 182 player markets
   Stoiximan sync: 14 games, 3895 player prices (last push 2026-11-28T23:52:13.576852+00:00, close); unmatched: Anton Silayev, Brett Leason, Nico Myatovic, Ryan Tverberg, Sam Morton, Vladislav Kolyachonok, Κ. Μπράουν, Μπεν Τζόουνς
-  manual odds: 3158 player prices added
-Public betting: splits for 6 games
-Public betting: saved 1 locked splits (193 this season)
+  manual odds: 3435 player prices added
+Public betting: splits for 5 games
+Public betting: saved 1 locked splits (194 this season)
   season simulation: 10000 seasons, 930 games left, top Cup: CAR 39%, COL 15%, MIN 12%
 Futures odds: Cup 32, conference 32, division 0, playoffs 0, points 0
 Player projections: 734 skaters
