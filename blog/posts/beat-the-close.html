@@ -1,0 +1,66 @@
+<p>Most bettors judge a bet the moment the game ends. It won, so it was a good bet. It lost, so it wasn't. It is the most natural way to keep score, and it is close to useless, because one result tells you almost nothing about whether the price was worth taking.</p>
+
+<p>There is another scoreboard, and it settles before the puck drops. Between the moment you place a bet and the moment the game starts, the price moves. If it gets shorter, the market came round to your side after you bet. If it drifts longer, the market went the other way. That gap between your price and the last price before the game is called closing line value, or CLV, and serious bettors watch it more closely than their wins and losses. This week our own ledger gave a good reason to look at it.</p>
+
+<h2>Where the numbers come from</h2>
+
+<p>The site's triage ledger records every value bet the model flags. Since November 2, a bet that reaches the Solid grade is locked at the price and the time it first became Solid, and it never changes after that. The ledger also keeps the same bookmaker's price at the lock, five minutes before puck drop. That is the closing price. So for every Solid bet we can say three things: what price it was taken at, where that price closed, and whether it won.</p>
+
+<p>From November 2 to November 28 that gives 2,118 graded Solid bets, voids left out. At one unit each they lost 18.1 units, a return of −0.9%. Now split them by what the price did after the bet was locked.</p>
+
+<div class="viz reveal"><h4>Return per bet by what the price did next</h4><p>Solid bets in the triage ledger, November 2 to 28, one unit each. "Beat the close" means the bookmaker's price was shorter at the lock than the price the bet was locked at.</p>
+<svg viewBox="0 0 700 250" role="img" aria-label="Price drifted longer: 424 bets, minus 8.8 percent. Unchanged: 558 bets, minus 2.2 percent. Beat the close: 1,136 bets, plus 2.8 percent. Beat the close by 10 percent or more: 261 bets, plus 13.4 percent.">
+<line x1="330" y1="20" x2="330" y2="225" stroke="#8796a8" stroke-dasharray="4 4" opacity=".6"/>
+<g font-family="Exo 2,sans-serif" font-size="13" fill="#8796a8"><text x="0" y="52">Drifted longer · 424</text><text x="0" y="102">Unchanged · 558</text><text x="0" y="152">Beat the close · 1,136</text><text x="0" y="202">Beat it by 10%+ · 261</text><text x="330" y="244" text-anchor="middle">0</text></g>
+<rect class="bar" style="transform-origin:right;animation-name:growx" x="198" y="34" width="132" height="26" rx="6" fill="#e3a33b"/>
+<rect class="bar" style="transform-origin:right;animation-name:growx;animation-delay:.08s" x="297" y="84" width="33" height="26" rx="6" fill="#e3a33b" opacity=".6"/>
+<rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.16s" x="330" y="134" width="42" height="26" rx="6" fill="#3ddc97" opacity=".7"/>
+<rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.24s" x="330" y="184" width="201" height="26" rx="6" fill="#3ddc97"/>
+<g font-family="Oxanium,sans-serif" font-weight="800" font-size="15" fill="currentColor"><text x="190" y="53" text-anchor="end">−8.8%</text><text x="289" y="103" text-anchor="end">−2.2%</text><text x="380" y="153">+2.8%</text><text x="539" y="203">+13.4%</text></g>
+<style>@keyframes growx{from{transform:scaleX(0)}}</style></svg></div>
+
+<p>The 1,136 bets where the price shortened after we locked them made 31.6 units, +2.8% per bet. The 558 where it didn't move lost 2.2%. The 424 where it drifted longer lost 37.5 units, −8.8% per bet. And the 261 where the price shortened by 10% or more made 35.1 units between them, +13.4%.</p>
+
+<p>The same pattern shows up against a tougher benchmark. For 877 of these bets we also have a sharp bookmaker's fair price at the lock, with its margin taken out. The 355 bets taken at a price better than that fair close returned +4.4%. The 522 that weren't returned −6.3%.</p>
+
+<h2>Why the close knows more than you do</h2>
+
+<p>A price at noon is a guess made with what was known at noon. By five minutes before puck drop the market has had the morning skate, the confirmed starting goalie, the line combinations, the scratches and a day of money from people who are very good at this. The closing price is not always right, but it is the best-informed price that will ever exist for that bet.</p>
+
+<p>So if you keep getting prices better than the close, you are consistently a step ahead of the information. If the price keeps drifting away from you, the market is learning things after you bet that you didn't know. That is why the drifted group above did so badly. Some of those bets were probably not unlucky at all. The world changed after they were made, and not in their favour.</p>
+
+<blockquote>A win tells you what happened in one game. The closing price tells you what the best-informed market thought of your bet.</blockquote>
+
+<h2>Two bets, same lesson</h2>
+
+<p>On November 24 the ledger locked Mitch Marner to get two or more assists against Edmonton at 5.80. By the lock, the same bookmaker had him at 3.80. He got them. On November 28 it locked Ivan Barbashev to score against Montreal at 5.40. By the lock he was 3.65, and the sharp fair price had come in to about 4.60. He didn't score.</p>
+
+<p>On results, one was a winner and one was a loser. On CLV they were the same bet: taken at a price the market decided before the game had been too long. Over hundreds of bets, that second description is the one that predicts where the money goes. One game can't.</p>
+
+<h2>Why it settles faster</h2>
+
+<p>The reason CLV is useful is speed. A player prop at 2.20 either wins or loses, so one result moves your record by a unit or more either way. A price movement is a small, steady number, and it is there for every bet, including the ones that lose. Averages of small steady numbers settle down far sooner than averages of all-or-nothing results.</p>
+
+<p>That said, four weeks is still four weeks. To see how much of the gap above could be luck, we replayed the same 2,118 bets at their same prices 40,000 times, with each bet winning as often as its price implied and no link at all between price movement and results. The difference between the beat-the-close group and the drifted group was 11.6 points of return per bet. A gap that big or bigger in that direction turned up in about 3% of replays, around one in thirty.</p>
+
+<div class="stat reveal"><div><b>2,118</b><span>Solid bets, Nov 2–28</span></div><div><b>11.6</b><span>Points of return between beat and drifted</span></div><div><b>1 in 30</b><span>No-link replays with a gap that big</span></div></div>
+
+<p>That is a meaningful signal, not proof. It fits what bettors have found in many markets over many years. It is still a sample of under a month, in a part of the market where many prices barely move.</p>
+
+<h2>Where it doesn't help</h2>
+
+<p>Our best picks on the All tab show the limits. Those picks are graded at the price at the lock, which is the closing price, so the graded bet has no CLV of its own. What the record does keep is how far the price moved between the moment a pick first appeared and the lock. The 94 picks whose price shortened in that window went 22 from 94 and lost 29.3 units. The picks whose price drifted did better.</p>
+
+<p>It doesn't mean the market was wrong to move. Ninety-four long-priced picks is a tiny sample, about as noisy as betting results get, and it is a reminder that no single number fixes that. It also shows something practical: when the market comes round to a pick before you bet it, the value has already been taken. The improvement went to whoever bet first.</p>
+
+<p>This week, for the record, was a good one. The best picks went 32 from 109 from November 22 to 28 for 15.8 units, which leaves them 7.65 units down from 491 graded picks since October 25. The Solid bets that beat the close made 29.6 units this week. Those that didn't were slightly down. Neither week, good or bad, is the thing to judge by.</p>
+
+<h2>How to use it</h2>
+<ul>
+<li><b>Write down the price you got and the closing price.</b> It takes a few seconds and it is the most honest record you can keep.</li>
+<li><b>Judge yourself on hundreds of bets, not one night.</b> CLV settles faster than results, but it still needs volume.</li>
+<li><b>Treat steady drift against you as a warning.</b> If prices often lengthen after you bet, you are probably betting before news you should be waiting for.</li>
+<li><b>Don't chase a price that has already moved.</b> By the time a move is obvious, the better price is usually gone.</li>
+</ul>
+
+<p>None of this makes a bet safe. A bet that beat the close by 20% still loses most of the time when it is priced at 5.00, and losing runs come to good bettors too. The closing price can't tell you what will happen tonight. Over a long run it tells you something more useful: whether your prices were good.</p>

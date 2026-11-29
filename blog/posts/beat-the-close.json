@@ -1,0 +1,18 @@
+{
+ "slug": "beat-the-close",
+ "section": "betting",
+ "title": "Beat the Close: The Scoreboard That Settles Before the Puck Drops",
+ "deck": "Whether a bet won tells you very little. Whether the price moved your way before the game is a quieter number that settles faster. Four weeks of our ledger show the gap, and why it still needs patience.",
+ "date": "2026-11-29",
+ "date_label": "November 29, 2026",
+ "read_min": 7,
+ "hero": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Capitals-Maple_Leafs_%2833394930223%29.jpg/1920px-Capitals-Maple_Leafs_%2833394930223%29.jpg",
+  "alt": "Capitals and Maple Leafs players crowd the crease during a 2017 playoff game in Washington",
+  "credit": "Capitals vs Maple Leafs, 2017 playoffs · David from Washington, DC · CC BY 2.0"
+ },
+ "credits": [
+  "Hero: <a href=\"https://commons.wikimedia.org/wiki/File:Capitals-Maple_Leafs_(33394930223).jpg\" rel=\"noopener\">Capitals vs Maple Leafs, 2017 playoffs</a> by David from Washington, DC, CC BY 2.0",
+  "Numbers: evenout triage ledger, data/ledger.json on the site branch as built November 29, 2026. The closing-price comparison uses the 2,118 graded bets graded Solid from November 2 to November 28 (voids left out), each kept at the price and time it first became Solid and compared with the same bookmaker's price at the lock, five minutes before puck drop. Sharp comparison: the 877 of those bets with a sharp bookmaker's fair price (margin removed) at the lock. Best picks: data/bestpicks.json on the site branch, same build (491 graded picks on the All tab, four voids left out). Simulations: 40,000 replays of those 2,118 bets and prices with price movement given no link to results, run for this article. One unit per bet. Charts: evenout."
+ ]
+}
