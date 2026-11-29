@@ -8,15 +8,13 @@ Fetching rosters for 32 teams ...
 Fetching 734 skaters and 74 goalies (careers + game logs) ...
 Fetching 416 recent box scores (hits, blocks) ...
 News: 115 injuries, likely starters for 18 games (+30 backup reports), line combinations for 32/32 teams, game-day lineups for 30 teams (2026-11-28, updated 2026-11-29T00:17:38.55Z)
-Shot maps: downloading play-by-play for 2 new games ...
   shot maps: 416 games, 47315 attempts
 Model built: 47 games, 734 skaters (568 expected to play)
 Odds: bookmaker prices for 3 games, 107 players
 Odds: sharp-book prices for 1 games, 62 player markets
   Stoiximan sync: 13 games, 3578 player prices (last push 2026-11-28T23:52:13.576852+00:00, close); unmatched: Anton Silayev, Brett Leason, Nico Myatovic, Ryan Tverberg, Sam Morton, Vladislav Kolyachonok, Κ. Μπράουν, Μπεν Τζόουνς
-  manual odds: 3424 player prices added
+  manual odds: 3426 player prices added
 Public betting: splits for 3 games
-Public betting: saved 2 locked splits (196 this season)
   season simulation: 10000 seasons, 928 games left, top Cup: CAR 39%, COL 14%, MIN 11%
 Futures odds: Cup 32, conference 32, division 0, playoffs 0, points 0
 Player projections: 734 skaters
@@ -24,10 +22,9 @@ Goalie projections: 74 goalies
   awards: no player match for Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 12,554 player-games
-  history: 2 box scores for hits/blocks (2026)
   history: game-by-game files for 728 players (3 seasons)
   archive: 6 past dates published (2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-27)
-Best picks record: 469 graded, 121 won, +0.80 units
+Best picks record: 477 graded, 122 won, -5.35 units
 Triage ledger: 227 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 2301 bets +18.5u, L 4829 bets -203.1u, F 3498 bets -246.0u
+Triage ledger: S 2335 bets +14.1u, L 4912 bets -201.5u, F 3564 bets -265.4u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-11-28.html
