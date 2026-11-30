@@ -305,7 +305,8 @@ def lab_measure(pg, t: dict) -> dict | None:
       const box = e => e ? __clip.box(e) : null;
       const chart = document.querySelector('#exchart'); if (!chart) return null;
       const labels = [...chart.querySelectorAll('text')].filter(e => /[A-Za-z]{3,}/.test(e.textContent) && !/\\//.test(e.textContent) && e.getBoundingClientRect().width > 8)
-        .map(e => ({t: e.textContent.trim(), b: box(e)}));
+        .map(e => ({t: e.textContent.trim(), b: box(e)}))
+        .concat([...chart.querySelectorAll('g.exd.tm[data-id]')].map(g => ({t: g.dataset.id, b: box(g)})));   // teams: a logo per team
       const lists = [...document.querySelectorAll('#main .exwrap .box')].filter(b => b !== chart.closest('.box'));
       const L = lists[0];
       let rows = [], head = '';
@@ -335,6 +336,12 @@ def lab(C, pg, date: str, topic: str) -> dict | None:
     lab_setup(pg, {"mode": "players", "preset": "luck", "pos": "all"})
     C._settle(pg, 500)
     m0 = lab_measure(pg, T)              # the controls where they stand before the clicks
+    if m0 and T.get("mode"):             # the presets differ per mode: measure them where they are after the mode click
+        lab_setup(pg, {"mode": T["mode"]})
+        C._settle(pg, 400)
+        m1 = lab_measure(pg, T)
+        if m1:
+            m0["pre"], m0["pos"] = m1.get("pre"), m1.get("pos")
     lab_setup(pg, T)
     C._settle(pg, 700)
     m = lab_measure(pg, T)
@@ -346,7 +353,7 @@ def lab(C, pg, date: str, topic: str) -> dict | None:
     ch = m["chart"]
     chx, chy = C.mid(ch)
     ych = max(0.0, ch["y"] + ch["h"] / 2 - K["vh"] / 2)          # the chart centred in the window
-    who = T.get("who", "players")
+    who = T.get("mode", "players")
     # 1 the clicks: preset (or axes), position filter, then the whole chart
     acts, events, cams = [], [], [(0, chx, ch["y"] - 120, 1.0)]
     tt = .9
@@ -383,7 +390,8 @@ def lab(C, pg, date: str, topic: str) -> dict | None:
         if used >= 2:
             break
         last = r["name"].split()[-1]
-        lb = next((l for l in m["labels"] if l["t"] == last or l["t"] == r["name"] or l["t"] in r["name"].split()), None)
+        abbr = r["meta"].split("·")[0].strip() if r.get("meta") else ""
+        lb = next((l for l in m["labels"] if l["t"] == last or l["t"] == r["name"] or l["t"] in r["name"].split() or (who == "teams" and l["t"] == abbr)), None)
         if not lb:
             continue
         lx, ly = C.mid(lb["b"])
@@ -393,7 +401,8 @@ def lab(C, pg, date: str, topic: str) -> dict | None:
         vals = r.get("vals") or []
         big = vals[1][1] if len(vals) > 1 else (vals[0][1] if vals else "")
         sub = " · ".join(f"{k.capitalize()} {v}" for k, v in vals[:2])
-        B.add(c, f"#{r['rank']} · {m['head'].capitalize()}" if m["head"] else f"#{r['rank']}", f"{hl(r['name'])}",
+        head = re.sub(r"\s*\(.*?\)", "", m["head"]).strip().capitalize()
+        B.add(c, f"#{r['rank']} · {head}" if head else f"#{r['rank']}", f"{hl(r['name'])}",
               {"big": big, "lab": r["meta"].split("·")[0].strip() + (f" · {vals[1][0].capitalize()}" if len(vals) > 1 else ""), "sub": sub, "count": False,
                "color": S.team_color(r["meta"].split("·")[0].strip()) if r.get("meta") else "#ff4fa8"})
         used += 1
@@ -409,7 +418,7 @@ def lab(C, pg, date: str, topic: str) -> dict | None:
         acts = [(1.2, "() => { const b = [...document.querySelectorAll('#main .exwrap .box')].filter(b => !b.querySelector('#exchart'))[0]; if (b) b.classList.add('__hl'); }")]
         c = C._play(pg, KIND, "x4", d, [(0, ych), (1.4, yl), (d, yl)], [], acts, {"what": "explorer list"}, cams=cams)
         names = ", ".join(r["name"].split()[-1] for r in rows[:3])
-        B.add(c, "The list", f"{m['head'].capitalize() if m['head'] else 'Top of the league'}",
+        B.add(c, "The list", re.sub(r"\s*\(.*?\)", "", m["head"]).strip().capitalize() if m["head"] else "Top of the league",
               {"big": "Top 10", "count": False, "lab": names, "sub": re.split(r"(?<=[.!?])\s", m["story"])[0][:120], "color": "#b794ff"})
     if len(B) < 3:
         print(f"desk lab: only {len(B)} beats")
