@@ -13,6 +13,8 @@ Series
            named on the chart, then the ranked list under it.
   lines    Lines & Pairs: tonight's lines for one game. Both top lines, who moved up, the defence pair to watch.
   cup      Cup Race: Futures (10,000 simulated seasons). East / West playoff picture, Stanley Cup chances, divisions.
+  blog     From the Blog: a History post. The blog index, the article, three of its sections.
+  pro      Pro Free: the December offer over Pro sections of the app (projection, shot profile, linemates, Futures).
 
     py -X utf8 video/desk.py --date 2026-12-01                 # everything the plan has for the date
     py -X utf8 video/desk.py --date 2026-12-03 --series lens [--game FLA@TOR]
@@ -671,6 +673,139 @@ def cup(C, pg, date: str, topic: str | None) -> dict | None:
             "tags": ["NHL", "hockey", "NHLstats", "StanleyCup", "NHLplayoffs"]}
 
 
+# ------------------------------------------------------------------ From the Blog (History posts)
+def doc_page(C, path: str):
+    """A page of the site that is not the app (the blog), in the desk browser: same size, overlay and guard."""
+    from appclips import KINDS, DRIVER, HOST
+    K = KINDS[KIND]
+    ctx = C.br.new_context(viewport={"width": K["vw"], "height": K["vh"]}, device_scale_factor=K["dpr"], locale="en-US",
+                           timezone_id="America/New_York", color_scheme="dark")
+    ctx.add_init_script("try{localStorage.setItem('set:theme','dark')}catch(e){}")
+    ctx.route("**/*", C.site.handle)
+    pg = ctx.new_page()
+    pg.goto(HOST + path)
+    pg.wait_for_load_state("load")
+    pg.evaluate("() => document.documentElement.setAttribute('data-theme', 'dark')")
+    pg.evaluate(DRIVER)
+    pg.evaluate("() => { __clip.setKind(false); document.body.classList.add('__desk'); }")
+    C._settle(pg, 800)
+    return pg
+
+
+def blog(C, pg_app, date: str, slug: str | None) -> dict | None:
+    if not slug:
+        raise SystemExit("From the Blog needs a post slug")
+    meta = json.loads((S.ROOT / "blog" / "posts" / f"{slug}.json").read_text(encoding="utf-8"))
+    if meta.get("section") != "history":
+        raise SystemExit(f"{slug} is not a History post (Betting Lab posts are never filmed)")
+    B = Beats()
+    # 1 the blog index: the post's card lights up, the cursor goes to it
+    ix = doc_page(C, "blog/index.html")
+    ix.evaluate("() => { const b = [...document.querySelectorAll('button')].find(b => /^history$/i.test(b.textContent.trim())); if (b) b.click(); window.scrollTo(0, 0); }")
+    C._settle(ix, 500)                   # History only: the Betting Lab posts are never in the picture
+    card = ix.evaluate("""(slug) => { const a = [...document.querySelectorAll('a')].find(a => (a.getAttribute('href') || '').includes(slug));
+        const c = a && (a.closest('article, .card, li') || a); if (!c) return null; c.dataset.__f = '1'; return __clip.box(c); }""", slug)
+    if card:
+        cx, cy = C.mid(card)
+        K = __import__("appclips").KINDS[KIND]
+        y = max(0.0, card["y"] - K["vh"] * .35)
+        acts = [(1.6, "() => { const c = document.querySelector('[data-__f]'); if (c) c.classList.add('__hl'); }")]
+        c = C._play(ix, KIND, "g1", 5.0, [(0, 0), (.4, 0), (1.4, y), (5.0, y)], [(1.8, cx, cy, False)], acts,
+                    {"what": f"blog index: {slug}", "page": "blog"}, cams=[(0, cx, cy, 1.0), (1.4, cx, cy, 1.0), (2.6, cx, cy, C.fit(card, KIND, pad=60, zmax=1.8))])
+        B.add(c, "From the evenout blog", "Hockey history, *told* *properly*",
+              {"big": f"{meta.get('read_min', 5)} min", "count": False, "lab": meta["title"].split(":")[0], "sub": "A History story on the evenout blog", "color": "#b794ff"})
+    ix.context.close()
+    # 2 the article: title and photo; 3-5 three sections, each heading framed with its opening lines
+    ar = doc_page(C, f"blog/{slug}.html")
+    m = ar.evaluate("""() => { const h1 = document.querySelector('h1'); const hero = document.querySelector('.hero, figure, header img');
+        const secs = [...document.querySelectorAll('article h2, main h2, h2')].map(h => { const p = h.nextElementSibling;
+          let txt = ''; let e = p; while (e && !/^H2$/.test(e.tagName) && txt.length < 400) { if (/^(P|BLOCKQUOTE)$/.test(e.tagName)) txt += ' ' + e.innerText; e = e.nextElementSibling; }
+          const r = h.getBoundingClientRect(), pr = p ? p.getBoundingClientRect() : r;
+          return {h: h.innerText.trim(), txt: txt.trim(), box: {x: Math.min(r.left, pr.left), y: r.top + scrollY, w: Math.max(r.width, pr.width), h: (pr.bottom - r.top)}}; });
+        return {title: h1 ? __clip.box(h1) : null, hero: hero ? __clip.box(hero) : null, secs}; }""")
+    K = __import__("appclips").KINDS[KIND]
+    if m and m["title"]:
+        tb = m["title"]
+        hb = m["hero"] or tb
+        tx, ty = C.mid(tb)
+        y1 = max(0.0, (hb["y"] + hb["h"] / 2) - K["vh"] / 2) if m["hero"] else 0.0
+        c = C._play(ar, KIND, "g2", 6.0, [(0, 0), (2.6, 0), (5.0, min(y1, 260)), (6.0, min(y1, 260))], [], [],
+                    {"what": f"blog post {slug}: title", "page": f"blog/{slug}"},
+                    cams=[(0, tx, ty, 1.0), (.3, tx, ty, 1.0), (2.2, tx, ty, C.fit(tb, KIND, pad=50, zmax=1.7)), (6.0, tx, ty + 80, 1.15)])
+        deck = meta.get("deck", "")
+        when = re.match(r"^([A-Z][a-z]+ \d{1,2}, \d{4})", deck)
+        B.add(c, "From the blog", meta["title"].split(":")[0],
+              {"big": when.group(1).split(", ")[1] if when else "", "count": False, "lab": when.group(1) if when else "", "sub": meta["title"].split(":", 1)[-1].strip(),
+               "color": "#b794ff"})
+    secs = [s for s in (m or {}).get("secs", []) if s["txt"] and not FORBID.search(s["h"] + " " + re.split(r"(?<=[.!?])\s", s["txt"])[0])][:5]
+    pick = secs[:1] + secs[2:3] + secs[-1:] if len(secs) >= 4 else secs[:3]
+    for i, s in enumerate(pick):
+        b = s["box"]
+        y = max(0.0, b["y"] - 120)
+        bx, by = C.mid({"x": b["x"], "y": b["y"], "w": b["w"], "h": min(b["h"], 300)})
+        z = C.fit({"x": b["x"], "y": b["y"], "w": b["w"], "h": min(b["h"], 300)}, KIND, pad=40, zmax=1.8)
+        c = C._play(ar, KIND, f"g{3 + i}", 6.0, [(0, max(0.0, y - 260)), (1.3, y), (6.0, y + 70)], [], [],
+                    {"what": f"blog post {slug}: {s['h']}", "page": f"blog/{slug}"}, cams=[(0, bx, by, 1.0), (1.3, bx, by, 1.0), (2.4, bx, by, z), (6.0, bx, by + 70, z * 1.03)])
+        first = re.split(r"(?<=[a-z0-9)\"'”][.!?])\s", s["txt"])[0]      # not after an initial ("Charles F. Adams")
+        num = re.search(r"\b(1[89]\d\d|20[0-2]\d)\b", first)              # a year from that sentence, else none
+        B.add(c, f"Part {i + 1}", s["h"], {"big": num.group(1) if num else "", "count": False, "lab": first[:110] + ("…" if len(first) > 110 else ""),
+                                          "sub": "", "color": "#b794ff"})
+    ar.context.close()
+    day = dt.date.fromisoformat(date)
+    credit = re.sub(r"<[^>]+>", "", meta.get("hero", {}).get("credit", ""))
+    short_t = meta["title"].split(":")[0]
+    return {"series": "blog", "badge": "From the Blog", "beats": B, "name": f"blog-{date}-{slug}", "day": S.short_day(day),
+            "subject": {"logo": "", "title": short_t, "sub": (re.match(r"^([A-Z][a-z]+ \d{1,2}, \d{4})", meta.get("deck", "")) or [None, "From the evenout blog"])[1],
+                        "color": "#b794ff"},
+            "hook": f"<b>{meta['title'].split(':', 1)[-1].strip()}</b>",
+            "end1": "Read the whole story.", "end3": "Hockey history on the evenout blog: free at evenout.app/blog",
+            "title": meta["title"], "link": f"blog/{slug}",
+            "body": f"{meta.get('deck', '')}\n\nPhoto: {credit}" if credit else meta.get("deck", ""),
+            "tags": ["NHL", "hockey", "hockeyhistory", "NHLhistory"]}
+
+
+# ------------------------------------------------------------------ Pro Free (December promo, the desktop app)
+PRO_DAYS = {
+    "2026-12-13": ("Everything in evenout Pro", "Free until 31 December", "Every Pro feature. <b>Free until 31 December.</b>"),
+    "2026-12-25": ("A gift for December", "Pro is free until 31 Dec", "Pro is free <b>until 31 December</b>"),
+    "2026-12-29": ("3 days left", "Pro is free until 31 Dec", "3 days left: <b>Pro is free</b>"),
+    "2026-12-31": ("Last day", "Pro is free until midnight ET", "Last day: <b>Pro is free until midnight</b>"),
+}
+
+
+def pro_free(C, pg, date: str, _arg=None) -> dict | None:
+    t1, t2, hook = PRO_DAYS.get(date, ("evenout Pro", "Free until 31 December", "Every Pro feature. <b>Free until 31 December.</b>"))
+    B = Beats()
+    sub = "Pro · free until 31 December · no card"
+    cands = lens_pick(pg, date, None)
+    p = None
+    for c in cands[:5]:
+        clip = safe_card(C, c, "proj", "p1", c.get("game"), 5.0)
+        if clip:
+            p = c
+            B.add(clip, "Pro · season projections", f"Where every season *ends* *up*",
+                  {"big": "Free", "count": False, "lab": f"{c['name']}: {c.get('proj') or round(c['pace'])} points projected, with milestone chances", "sub": sub, "color": "#ff4fa8"})
+            break
+    if p:
+        B.add(safe_card(C, p, "shots", "p2", p.get("game"), 5.0), "Pro · shot profiles", "How every player *gets* his *chances*",
+              {"big": "Free", "count": False, "lab": "Volume, location and danger, ranked against the league", "sub": sub, "color": "#ff4fa8"})
+        B.add(safe_card(C, p, "luck", "p3", p.get("game"), 5.0), "Pro · skill or luck", "Is the streak *real*?",
+              {"big": "Free", "count": False, "lab": "Shooting % against true talent, for every player", "sub": sub, "color": "#ff4fa8"})
+    R = sorted([r for r in fu_rows(pg) if r.get("cup") is not None], key=lambda r: -r["cup"])[:3]
+    if R:
+        B.add(fu_clip(C, pg, "p4", "all", "cup", [r["t"] for r in R], "sort", dur=5.0, start=("all", "playoffs")), "Futures", "Every team's *Cup* *chances*",
+              {"big": "Free", "count": False, "lab": "10,000 simulated seasons: playoffs, every round, the Cup", "sub": "Free for everyone, all season", "color": "#b794ff"})
+    day = dt.date.fromisoformat(date)
+    return {"series": "pro", "badge": "December", "beats": B, "name": f"pro-{date}", "day": S.short_day(day),
+            "subject": {"logo": "", "title": t1, "sub": t2, "color": "#ff4fa8"}, "hook": hook,
+            "end1": "Sign up free.", "end3": "Every Pro feature until 31 December. Free account, no card, nothing to cancel.",
+            "title": f"December: evenout Pro is free ({t1.lower()})" if date in PRO_DAYS and date != "2026-12-13" else "December: evenout Pro is free",
+            "link": "app",
+            "body": ("Every Pro feature on evenout, free for everyone until 31 December: season projections, shot profiles, skill or luck and more. "
+                     "Create a free account. No card, no payment, nothing to cancel: on 1 January your account simply goes back to Free."),
+            "tags": ["NHL", "hockey", "NHLstats", "December"]}
+
+
 # ------------------------------------------------------------------ render + manifest
 def build(series: str, day: dt.date, arg: str | None, out_dir: Path, music: str | None, pro: dict | None, preview=None) -> Path | None:
     from appclips import AppClips
@@ -681,7 +816,7 @@ def build(series: str, day: dt.date, arg: str | None, out_dir: Path, music: str 
         C = AppClips(sw / "img", pro=pro)
         try:
             pg = C.page(KIND)
-            V = {"matchup": matchup, "lens": lens, "lab": lab, "lines": lines, "cup": cup}[series](C, pg, date, arg)
+            V = {"matchup": matchup, "lens": lens, "lab": lab, "lines": lines, "cup": cup, "blog": blog, "pro": pro_free}[series](C, pg, date, arg)
         finally:
             C.close()
         if not V or len(V["beats"]) < 3:
@@ -729,17 +864,17 @@ def plan_for(date: str) -> list:
     if P.get("matchup", {}).get(date):
         out.append(("matchup", P["matchup"][date]))
     b = P.get("slot_b", {}).get(date)
-    if b and b.get("series") in ("lens", "lab", "lines", "cup"):
-        out.append((b["series"], b.get("game") or b.get("topic")))
+    if b and b.get("series") in ("lens", "lab", "lines", "cup", "blog", "pro"):
+        out.append((b["series"], b.get("game") or b.get("topic") or b.get("post")))
     return out
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=dt.datetime.now(S.ET).date().isoformat())
-    ap.add_argument("--series", choices=["matchup", "lens", "lab", "lines", "cup"], help="one series (default: what the plan has for the date)")
+    ap.add_argument("--series", choices=["matchup", "lens", "lab", "lines", "cup", "blog", "pro"], help="one series (default: what the plan has for the date)")
     ap.add_argument("--game", help="AWAY@HOME for matchup / lens")
-    ap.add_argument("--topic", help="League Lab topic (desk_plan.json lab_topics) or Cup Race topic (east, west, cup, div)")
+    ap.add_argument("--topic", help="League Lab topic (desk_plan.json lab_topics), Cup Race topic (east, west, cup, div) or blog post slug")
     ap.add_argument("--out", default=str(S.ROOT / "video" / "out"))
     ap.add_argument("--music", default=os.environ.get("VIDEO_MUSIC_PATH"))
     ap.add_argument("--pro", default=str(S.ROOT / "output" / "pro" / "latest.json"), help="Pro data json (the app as a Pro user sees it)")
@@ -749,7 +884,7 @@ def main():
     pro = json.loads(Path(a.pro).read_text(encoding="utf-8")) if a.pro and Path(a.pro).is_file() else None
     mf = a.music if a.music and Path(a.music).is_file() else None
     prev = [float(x) for x in a.preview.split(",")] if a.preview else None
-    todo = [(a.series, a.topic if a.series in ("lab", "cup") else a.game)] if a.series else plan_for(a.date)
+    todo = [(a.series, a.topic if a.series in ("lab", "cup", "blog") else a.game)] if a.series else plan_for(a.date)
     if not todo:
         todo = [("matchup", None)]
     fails = 0
