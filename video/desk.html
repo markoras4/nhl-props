@@ -76,7 +76,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
 /* end */
 #end{position:absolute;inset:0;display:none;text-align:center}
 #end .logo{position:absolute;left:190px;width:700px;top:430px}
-#e1{position:absolute;left:40px;right:40px;top:700px;font:400 112px/1 Anton;text-transform:uppercase;color:#fff}
+#e1{position:absolute;left:40px;right:40px;top:700px;font:400 112px/1 Anton;text-transform:uppercase;color:#fff;white-space:nowrap}
 #e2{position:absolute;left:0;right:0;top:880px}
 #e2 span{display:inline-block;padding:20px 46px;border-radius:999px;background:var(--pink);color:#2b0016;font:800 56px "Exo 2"}
 #e3{position:absolute;left:60px;right:60px;top:1030px;font:700 34px/1.35 "Exo 2";color:#eadbe6}
@@ -115,7 +115,7 @@ if(ONE){['#ta','#th','#at','#meta'].forEach(s=>$(s).style.display='none');$('#on
   $('#one .lg').innerHTML=ONE.logo?`<img src="${ONE.logo}" alt="">`:`<div class="ring"><img src="img/icon.png" alt=""></div>`;
   $('#one .nm').textContent=ONE.title;$('#one .sb').textContent=ONE.sub||'';
   if(ONE.color){$('#g1').style.background=$('#g2').style.background=`radial-gradient(circle,${ONE.color},transparent 65%)`;}}
-$('#e1').textContent=SPEC.end.l1; $('#e3').textContent=SPEC.end.l3; $('#e4').textContent=SPEC.end.l4||''; $('#e5').textContent=SPEC.end.l5||'';
+$('#e1').textContent=SPEC.end.l1;{const e=$('#e1');let f=112;e.style.display='block';$('#end').style.display='block';while(e.scrollWidth>e.clientWidth+1&&f>60){f-=4;e.style.fontSize=f+'px';}$('#end').style.display='none';} $('#e3').textContent=SPEC.end.l3; $('#e4').textContent=SPEC.end.l4||''; $('#e5').textContent=SPEC.end.l5||'';
 const prog=$('#prog'); const bars=B.map(()=>{const u=document.createElement('u');u.appendChild(document.createElement('b'));prog.appendChild(u);return u.firstChild;});
 // headline: words that rise in one after another; *word* = pink
 function words(el,txt){el.innerHTML=String(txt).split(/(\s+)/).map(w=>{if(/^\s+$/.test(w))return w;const m=w.match(/^\*(.+?)\*(.*)$/);

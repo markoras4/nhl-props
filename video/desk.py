@@ -11,6 +11,8 @@ Series
   lens     Player Lens: one player before his game. Season projection, shot profile, skill or luck, game by game.
   lab      League Lab: one Players explorer chart for the whole league (forwards, defencemen or teams), the standouts
            named on the chart, then the ranked list under it.
+  lines    Lines & Pairs: tonight's lines for one game. Both top lines, who moved up, the defence pair to watch.
+  cup      Cup Race: Futures (10,000 simulated seasons). East / West playoff picture, Stanley Cup chances, divisions.
 
     py -X utf8 video/desk.py --date 2026-12-01                 # everything the plan has for the date
     py -X utf8 video/desk.py --date 2026-12-03 --series lens [--game FLA@TOR]
@@ -430,6 +432,245 @@ LAB_APPLY = """
 """
 
 
+# ------------------------------------------------------------------ Lines & Pairs
+LN_KEYS = ["f1", "f2", "f3", "f4", "d1", "d2", "d3", "pp1", "pp2"]
+
+
+def lines_read(pg, gid: str) -> list:
+    """Every line / pair card on the Lines tab: key, side (0 away, 1 home), names, pills, xG%, minutes text."""
+    pg.evaluate("(gid) => { go({tab: 'games', game: gid}); state.side = 'lines'; render(); gamePage(); }", gid)
+    pg.wait_for_timeout(1200)
+    rows = pg.evaluate("""() => [...document.querySelectorAll('#sidebody .lnrow')].map(r => [...r.querySelectorAll('.lncard')].map(c => c.innerText.split('\\n').map(s => s.trim()).filter(Boolean)))""")
+    out = []
+    for i, cards in enumerate(rows[:len(LN_KEYS)]):
+        for side, lines in enumerate(cards[:2]):
+            names, pills = [], []
+            for ln in lines:
+                m = re.match(r"^([A-Z]\.(?: ?[A-Z]\.)? [A-Za-z'\-. ]+?) ([LCRD])\b(.*)$", ln)
+                if m:
+                    names.append(m.group(1))
+                    rest = m.group(3).strip()
+                    if rest:
+                        pills.append((m.group(1), rest))
+            txt = " | ".join(lines)
+            xg = re.search(r"xG% (\d+)%", txt)
+            mins = re.search(r"Together at 5-on-5: ([^|]+)", txt)
+            ppl = re.search(r"PP this season[^:]*: ([^|]+)", txt)
+            out.append({"key": LN_KEYS[i], "side": side, "names": names, "pills": pills, "xg": int(xg.group(1)) if xg else None,
+                        "mins": mins.group(1).strip() if mins else "", "small": "Small sample" in txt or "New combo" in txt,
+                        "pp": ppl.group(1).strip() if ppl else ""})
+    return out
+
+
+def lines(C, pg, date: str, want: str | None) -> dict | None:
+    gid = pick_game(pg, date, want)
+    if not gid:
+        if want:
+            raise LookupError(f"no game {want} on {date}")
+        return None
+    F = game_facts(pg, gid)
+    A, H = F["away"], F["home"]
+    an, hn = nick(F["away_name"]), nick(F["home_name"])
+    cards = lines_read(pg, gid)
+    if not cards:
+        print(f"desk lines: no lines for {A} @ {H}")
+        return None
+    print(f"desk lines: {A} @ {H}, {len(cards)} cards")
+    team = lambda c: (A, an) if c["side"] == 0 else (H, hn)
+    short = lambda c: " – ".join(n.split(". ", 1)[-1] for n in c["names"])
+    B = Beats()
+    used = set()
+
+    def shoot(c, kick, title, call):
+        tm, _ = team(c)
+        B.add(C.game(gid, "lines", kind=KIND, name=f"n{len(B) + 1}", focus=(tm, c["key"]), dur=6.0, on_tab=bool(B)), kick, title, call)
+        used.add((c["key"], c["side"]))
+
+    # 1-2 both top lines
+    for side in (0, 1):
+        c = next((x for x in cards if x["key"] == "f1" and x["side"] == side), None)
+        if c and c["names"]:
+            tm, nk = team(c)
+            shoot(c, f"{tm} · line 1", f"The {hl(nk)} top line",
+                  {"big": f"{c['xg']}%" if c["xg"] is not None else "New", "count": c["xg"] is not None,
+                   "lab": short(c), "sub": f"Expected-goals share together · {c['mins']}" if c["mins"] else "Together for the first time",
+                   "color": S.team_color(tm)})
+    # 3 who moved: a promotion / more ice time
+    mv = next(((x, n, p) for x in cards for n, p in x["pills"] if x["key"] in ("f1", "f2", "f3", "d1", "d2") and re.search(r"Promoted|▲", p)
+               and (x["key"], x["side"]) not in used), None)
+    if mv:
+        c, n, p = mv
+        tm, nk = team(c)
+        toi = re.search(r"TOI ([+−-][\d.]+)", p)
+        where = "the top pair" if c["key"] == "d1" else ("pair " + c["key"][1] if c["key"].startswith("d") else "line " + c["key"][1])
+        shoot(c, f"{tm} · lineup change", f"{hl(n.split('. ', 1)[-1])} moves up",
+              {"big": f"{toi.group(1)} min" if toi else "Up", "count": False,
+               "lab": f"{n}: {'more ice time lately' if toi else 'promoted to ' + where}",
+               "sub": f"Now with {', '.join(x.split('. ', 1)[-1] for x in c['names'] if x != n)}", "color": S.team_color(tm)})
+    # 4 the pair with the best expected-goals share (a real sample)
+    pairs = [x for x in cards if x["key"] in ("d1", "d2", "d3") and x["xg"] is not None and not x["small"] and (x["key"], x["side"]) not in used]
+    if pairs:
+        c = max(pairs, key=lambda x: x["xg"])
+        tm, nk = team(c)
+        shoot(c, f"{tm} · defence", f"The pair to watch: {hl(short(c))}",
+              {"big": f"{c['xg']}%", "lab": "Expected-goals share together at 5-on-5", "sub": c["mins"], "color": S.team_color(tm)})
+    pp = [x for x in cards if x["key"] == "pp1" and x["names"]]
+    if pp:
+        pts = lambda x: sum(int(n) for n in re.findall(r"(\d+) [GA]\b", x.get("pp", "") or ""))
+        c = max(pp, key=pts)
+        tm, nk = team(c)
+        m = re.search(r"(\d+) G · (\d+) A", c.get("pp", ""))
+        shoot(c, f"{tm} · power play", f"The {hl(nk)} first power-play unit",
+              {"big": f"{int(m.group(1)) + int(m.group(2))} pts" if m else "PP1", "count": False,
+               "lab": short(c), "sub": f"Power play this season, these five: {m.group(1)} goals · {m.group(2)} assists" if m else "",
+               "color": S.team_color(tm)})
+    start = F.get("start") or f"{date}T23:00:00Z"
+    day = dt.date.fromisoformat(date)
+    return {"series": "lines", "badge": "Lines & Pairs", "beats": B, "name": f"lines-{date}-{A.lower()}-{H.lower()}",
+            "day": f"{S.short_day(day)} · {et_time(start)}", "meta": f"{S.short_day(day)} · {et_time(start)} · {F.get('venue') or ''}".strip(" ·"),
+            "hook": "Tonight's lines and pairs:<br><b>who plays with whom?</b>",
+            "away": {"abbr": A, "name": F["away_name"], "logo": F["logo_a"], "color": S.team_color(A)},
+            "home": {"abbr": H, "name": F["home_name"], "logo": F["logo_h"], "color": S.team_color(H)},
+            "end1": "Every line. Every pair.", "end3": "Tonight's lines for every game, and how they do together: free on evenout.app",
+            "title": f"{F['away_name']} vs {F['home_name']}: tonight's lines and pairs", "link": f"app/game/{gid}",
+            "body": f"{F['away_name']} at {F['home_name']}: both top lines, who moved up, and the defence pair to watch, with how each combination does together at 5-on-5.",
+            "tags": ["NHL", "hockey", "NHLstats", "NHLlines", an.replace(" ", ""), hn.replace(" ", "")]}
+
+
+# ------------------------------------------------------------------ Cup Race (Futures, 10,000 simulated seasons)
+CUP_TOPICS = {
+    "east": {"f": "East", "kick": "Cup Race · East", "hook_title": "The East", "hook_sub": "Playoff chances", "hook": "Who makes the playoffs <b>in the East?</b>",
+             "title": "The East playoff picture: who is in, who is on the bubble"},
+    "west": {"f": "West", "kick": "Cup Race · West", "hook_title": "The West", "hook_sub": "Playoff chances", "hook": "Who makes the playoffs <b>in the West?</b>",
+             "title": "The West playoff picture: who is in, who is on the bubble"},
+    "cup": {"f": "all", "kick": "Cup Race", "hook_title": "The Stanley Cup", "hook_sub": "Chances for all 32 teams", "hook": "Who actually <b>wins the Cup?</b>",
+            "title": "Stanley Cup chances for every NHL team"},
+    "div": {"f": "all", "kick": "Cup Race · divisions", "hook_title": "Four divisions", "hook_sub": "Who wins each one", "hook": "The division races <b>right now</b>",
+            "title": "NHL division races: who wins each division"},
+}
+
+
+def fu_rows(pg) -> list:
+    return pg.evaluate("""() => { const F = DATA.futures?.teams || {}; return Object.entries(F).map(([t, x]) => ({t, po: x.playoffs, cup: x.cup, fin: x.final, cf: x.cf, div: x.div,
+        divn: x.div_name, conf: x.conf, pts: x.pts, now: x.pts_now, gp: x.gp})); }""")
+
+
+def fu_clip(C, pg, name: str, fuf: str, fus: str, light: list, click: str | None, dur: float = 6.0, start=("all", "cup")):
+    """Futures teams table: a click on a filter (#fuf) or a column (th[data-fs]) puts it in (fuf, fus); then the teams in
+    `light` light up one after another and the camera frames them."""
+    K = __import__("appclips").KINDS[KIND]
+    C._mode(pg, None)
+
+    def setv(f, s):
+        pg.evaluate("([f, s]) => { state.fuv = 'teams'; state.fuf = f; state.fus = s; go({tab: 'futures'}); futuresTab(); }", [f, s])
+    setv(fuf, fus)
+    C._settle(pg, 600)
+    rows = pg.evaluate("""(ts) => ts.map(t => { const r = [...document.querySelectorAll('.futab tbody tr')].find(tr => (tr.querySelector('b.show-xs')?.textContent || '').trim() === t);
+        return r ? __clip.box(r) : null; })""", light)
+    tbl = pg.evaluate("() => __clip.box('.futab')")
+    setv(*start)
+    C._settle(pg, 400)
+    btn = None
+    if click == "filter":
+        btn = pg.evaluate("(f) => { const b = document.querySelector(`#fuf [data-f=\"${f}\"]`); return b ? __clip.box(b) : null; }", fuf)
+    elif click == "sort":
+        btn = pg.evaluate("(s) => { const b = document.querySelector(`th[data-fs=\"${s}\"]`); return b ? __clip.box(b) : null; }", fus)
+    rows = [r for r in rows if r]
+    if not rows or not tbl:
+        print(f"  futures clip {name}: rows not found {light}")
+        return None
+    lo, hi = min(r["y"] for r in rows), max(r["y"] + r["h"] for r in rows)
+    y1 = max(0.0, (lo + hi) / 2 - K["vh"] / 2)
+    t_tap = 1.1 if btn else .2
+    y0 = max(0.0, btn["y"] - K["vh"] * .3) if btn else y1
+    keys = [(0, y0), (t_tap + .4, y0), (t_tap + 1.5, y1), (dur, y1)]
+    events, acts, cams = [], [], []
+    apply = f"state.fuf = {json.dumps(fuf)}; state.fus = {json.dumps(fus)}; futuresTab();"
+    if btn:
+        bx, by = C.mid(btn)
+        events.append((t_tap, bx, by, True))
+        acts.append((t_tap, f"() => {{ {apply} window.scrollTo(0, {int(y0)}); }}"))
+        cams += [(0, bx, by, 1.0), (t_tap - .45, bx, by, 1.5), (t_tap + .4, bx, by, 1.5)]
+    else:
+        acts.append((.05, f"() => {{ {apply} window.scrollTo(0, {int(y1)}); }}"))
+    hlj = """(ts) => ts.forEach((t, j) => [...document.querySelectorAll('.futab tbody tr')].forEach(tr => {
+             if ((tr.querySelector('b.show-xs')?.textContent || '').trim() === t) tr.classList.add(j ? '__hl2' : '__hl'); }))"""
+    for j, r in enumerate(rows):
+        th = t_tap + 1.7 + j * .6
+        events.append((th, r["x"] + min(r["w"] * .3, 300), r["y"] + r["h"] / 2, False))
+        acts.append((th, f"() => ({hlj})({json.dumps(light[:j + 1])})"))
+    box = {"x": tbl["x"], "y": lo - 30, "w": min(tbl["w"], 1000), "h": hi - lo + 60}
+    fx, fy = C.mid(box)
+    z = max(1.2, C.fit(box, KIND, pad=20, zmax=1.7))
+    if not btn:
+        cams += [(0, fx, fy, 1.0)]
+    cams += [(t_tap + 1.6, fx, fy, z), (dur, fx, fy, z)]
+    return C._play(pg, KIND, name, dur, keys, events, acts, {"what": f"futures {fuf}/{fus}: {light}", "page": "futures"}, cams=cams)
+
+
+def cup(C, pg, date: str, topic: str | None) -> dict | None:
+    topic = topic or "cup"
+    T = CUP_TOPICS[topic]
+    R = [r for r in fu_rows(pg) if r.get("po") is not None]
+    if not R:
+        print("desk cup: no futures")
+        return None
+    names = pg.evaluate("() => Object.fromEntries(DATA.games.flatMap(g => [[g.home, g.home_name], [g.away, g.away_name]]))")
+    nm = lambda t: names.get(t) or t
+    P = lambda x: ">99%" if (x or 0) >= .995 else ("<1%" if (x or 0) < .005 else f"{round((x or 0) * 100)}%")
+    B = Beats()
+    if topic in ("east", "west"):
+        conf = sorted([r for r in R if r["conf"] == T["f"]], key=lambda r: -r["po"])
+        top = conf[0]
+        B.add(fu_clip(C, pg, "c1", T["f"], "playoffs", [top["t"]], "filter"), T["kick"], f"The {hl(T['f'])}: the team to beat",
+              {"big": P(top["po"]), "lab": f"{top['t']}: chance to make the playoffs", "sub": f"{P(top['cup'])} to win the Cup · projected {round(top['pts'])} points",
+               "color": S.team_color(top["t"])})
+        bub = sorted(sorted(conf, key=lambda r: abs(r["po"] - .5))[:2], key=lambda r: -r["po"])
+        B.add(fu_clip(C, pg, "c2", T["f"], "playoffs", [b["t"] for b in bub], None), "On the bubble", f"{hl(bub[0]['t'])} or {hl(bub[1]['t'])}?",
+              {"big": f"{P(bub[0]['po'])} / {P(bub[1]['po'])}", "count": False, "lab": "Chance to make the playoffs",
+               "sub": f"{bub[0]['t']} {bub[0]['now']} pts in {bub[0]['gp']} GP · {bub[1]['t']} {bub[1]['now']} pts in {bub[1]['gp']} GP", "color": S.team_color(bub[0]["t"])})
+        cf = sorted(conf, key=lambda r: -(r.get("cf") or 0))[:2]
+        top3 = sorted(conf, key=lambda r: -r["cup"])[:3]
+        B.add(fu_clip(C, pg, "c3", T["f"], "cup", [r["t"] for r in top3], "sort", start=(T["f"], "playoffs")), "Win the Cup", f"The {hl(T['f'])}'s real contenders",
+              {"big": P(top3[0]["cup"]), "lab": f"{top3[0]['t']}: chance to win the Stanley Cup", "sub": " · ".join(f"{r['t']} {P(r['cup'])}" for r in top3),
+               "color": S.team_color(top3[0]["t"])})
+        B.add(fu_clip(C, pg, "c4", T["f"], "cf", [r["t"] for r in cf], "sort", start=(T["f"], "cup")), "Conference final", f"The likeliest {hl(T['f'])} final",
+              {"big": f"{cf[0]['t']} – {cf[1]['t']}", "count": False, "lab": "Most likely to reach the conference final",
+               "sub": f"{cf[0]['t']} {P(cf[0]['cf'])} · {cf[1]['t']} {P(cf[1]['cf'])}", "color": S.team_color(cf[0]["t"])})
+    elif topic == "cup":
+        top = sorted(R, key=lambda r: -r["cup"])
+        B.add(fu_clip(C, pg, "c1", "all", "cup", [top[0]["t"]], "sort", start=("all", "playoffs")), T["kick"], f"The favourite: {hl(nick(nm(top[0]['t'])))}",
+              {"big": P(top[0]["cup"]), "lab": f"{nm(top[0]['t'])}: chance to win the Cup", "sub": f"{P(top[0]['fin'])} to reach the final", "color": S.team_color(top[0]["t"])})
+        B.add(fu_clip(C, pg, "c2", "all", "cup", [r["t"] for r in top[1:4]], None), "The chasers", "Three teams *right* *behind*",
+              {"big": P(top[1]["cup"]), "lab": " · ".join(f"{r['t']} {P(r['cup'])}" for r in top[1:4]), "sub": "Chance to win the Cup, from 10,000 simulated seasons",
+               "color": S.team_color(top[1]["t"])})
+        fin = sorted(R, key=lambda r: -r["fin"])[:2]
+        B.add(fu_clip(C, pg, "c3", "all", "final", [r["t"] for r in fin], "sort"), "The final", "The most likely *Cup* *final*",
+              {"big": f"{fin[0]['t']} – {fin[1]['t']}", "count": False, "lab": "The two teams most likely to reach the final",
+               "sub": f"{fin[0]['t']} {P(fin[0]['fin'])} · {fin[1]['t']} {P(fin[1]['fin'])}", "color": S.team_color(fin[0]["t"])})
+    else:   # divisions: each division's leader
+        leads = [max((r for r in R if r["divn"] == d), key=lambda r: r["div"] or 0) for d in sorted({r["divn"] for r in R if r.get("divn")})]
+        leads.sort(key=lambda r: -(r["div"] or 0))
+        B.add(fu_clip(C, pg, "c1", "all", "div", [leads[0]["t"]], "sort"), T["kick"], f"The safest lead: {hl(nick(nm(leads[0]['t'])))}",
+              {"big": P(leads[0]["div"]), "lab": f"{leads[0]['t']}: chance to win the {leads[0]['divn']}", "sub": f"Projected {round(leads[0]['pts'])} points",
+               "color": S.team_color(leads[0]["t"])})
+        B.add(fu_clip(C, pg, "c2", "all", "div", [r["t"] for r in leads[1:]], None), "The other three", "Every *division* *leader*",
+              {"big": P(leads[-1]["div"]), "lab": " · ".join(f"{r['t']} {P(r['div'])}" for r in leads[1:]), "sub": "Chance to win the division",
+               "color": S.team_color(leads[1]["t"])})
+        close = leads[-1]
+        pair = sorted((x for x in R if x["divn"] == close["divn"]), key=lambda r: -(r["div"] or 0))[:2]
+        B.add(fu_clip(C, pg, "c3", close["divn"], "div", [r["t"] for r in pair], "filter"), f"The {close['divn']}", f"The closest race: the {hl(close['divn'])}",
+              {"big": f"{P(pair[0]['div'])} / {P(pair[1]['div'])}", "count": False, "lab": f"{pair[0]['t']} vs {pair[1]['t']}", "sub": "Chance to win the division",
+               "color": S.team_color(close["t"])})
+    day = dt.date.fromisoformat(date)
+    return {"series": "cup", "badge": "Cup Race", "beats": B, "name": f"cup-{date}-{topic}", "day": S.short_day(day),
+            "subject": {"logo": "", "title": T["hook_title"], "sub": T["hook_sub"], "color": "#b794ff"}, "hook": T["hook"],
+            "end1": "Every team. Every chance.", "end3": "Playoff and Stanley Cup chances for all 32 teams: free on evenout.app",
+            "title": T["title"], "link": "app/futures",
+            "body": f"{T['title']}, from 10,000 simulated seasons: the rest of the schedule is played out from today's standings and each team's strength, then the playoffs.",
+            "tags": ["NHL", "hockey", "NHLstats", "StanleyCup", "NHLplayoffs"]}
+
+
 # ------------------------------------------------------------------ render + manifest
 def build(series: str, day: dt.date, arg: str | None, out_dir: Path, music: str | None, pro: dict | None, preview=None) -> Path | None:
     from appclips import AppClips
@@ -440,7 +681,7 @@ def build(series: str, day: dt.date, arg: str | None, out_dir: Path, music: str 
         C = AppClips(sw / "img", pro=pro)
         try:
             pg = C.page(KIND)
-            V = {"matchup": matchup, "lens": lens, "lab": lab}[series](C, pg, date, arg)
+            V = {"matchup": matchup, "lens": lens, "lab": lab, "lines": lines, "cup": cup}[series](C, pg, date, arg)
         finally:
             C.close()
         if not V or len(V["beats"]) < 3:
@@ -488,7 +729,7 @@ def plan_for(date: str) -> list:
     if P.get("matchup", {}).get(date):
         out.append(("matchup", P["matchup"][date]))
     b = P.get("slot_b", {}).get(date)
-    if b and b.get("series") in ("lens", "lab"):
+    if b and b.get("series") in ("lens", "lab", "lines", "cup"):
         out.append((b["series"], b.get("game") or b.get("topic")))
     return out
 
@@ -496,9 +737,9 @@ def plan_for(date: str) -> list:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=dt.datetime.now(S.ET).date().isoformat())
-    ap.add_argument("--series", choices=["matchup", "lens", "lab"], help="one series (default: what the plan has for the date)")
+    ap.add_argument("--series", choices=["matchup", "lens", "lab", "lines", "cup"], help="one series (default: what the plan has for the date)")
     ap.add_argument("--game", help="AWAY@HOME for matchup / lens")
-    ap.add_argument("--topic", help="League Lab topic (desk_plan.json lab_topics)")
+    ap.add_argument("--topic", help="League Lab topic (desk_plan.json lab_topics) or Cup Race topic (east, west, cup, div)")
     ap.add_argument("--out", default=str(S.ROOT / "video" / "out"))
     ap.add_argument("--music", default=os.environ.get("VIDEO_MUSIC_PATH"))
     ap.add_argument("--pro", default=str(S.ROOT / "output" / "pro" / "latest.json"), help="Pro data json (the app as a Pro user sees it)")
@@ -508,7 +749,7 @@ def main():
     pro = json.loads(Path(a.pro).read_text(encoding="utf-8")) if a.pro and Path(a.pro).is_file() else None
     mf = a.music if a.music and Path(a.music).is_file() else None
     prev = [float(x) for x in a.preview.split(",")] if a.preview else None
-    todo = [(a.series, a.topic if a.series == "lab" else a.game)] if a.series else plan_for(a.date)
+    todo = [(a.series, a.topic if a.series in ("lab", "cup") else a.game)] if a.series else plan_for(a.date)
     if not todo:
         todo = [("matchup", None)]
     fails = 0

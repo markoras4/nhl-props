@@ -79,7 +79,7 @@ DRIVER = r"""
   const dk = document.createElement('style'); dk.id = '__deskcss';
   dk.textContent = `body.__desk .__hl{outline:3px solid #3ddc97!important;box-shadow:0 0 0 9999px rgba(4,7,10,.5),0 0 46px 6px rgba(61,220,151,.55)!important}
     body.__desk tr.__hl>td{background:rgba(61,220,151,.16)!important}body.__desk .__hl2{outline-color:#e9c46a!important}
-    body.__desk #__ptr.mouse u{border-color:#3ddc97}body.__desk #nav button:is([data-tab=props],[data-tab=picks],[data-tab=track]){display:none!important}`;
+    body.__desk #__ptr.mouse u{border-color:#3ddc97}body.__desk .fucell.val{box-shadow:none!important}body.__desk #nav button:is([data-tab=props],[data-tab=picks],[data-tab=track]){display:none!important}`;
   document.head.appendChild(dk);
   try { window.lgCount = function () {}; } catch (e) {}   // the count-up runs on the wall clock: off (numbers shown final)
   const p = document.createElement('div'); p.id = '__ptr';
@@ -327,7 +327,8 @@ class AppClips:
     def _top(self, kind):
         return 64 if kind == "phone" else 70
 
-    def game(self, gid, view: str, kind: str = "desktop", name: str = "clip", caption: str = "", focus=None, dur: float = 4.5):
+    def game(self, gid, view: str, kind: str = "desktop", name: str = "clip", caption: str = "", focus=None, dur: float = 4.5,
+             on_tab: bool = False):
         """The game page on the app: the hero (projected goals), a tap on the Matchup / Lines tab, then a scroll to the
         section and a highlight. view: "teams" (team ranks, focus = row label regex such as "xGF"), "goalies" (both
         goalie cards, focus = team abbr whose card lights up) or "lines" (tonight's lines, focus = (team, "f1"))."""
@@ -359,8 +360,12 @@ class AppClips:
                    return cs[tm === gameById[state.game].home ? 1 : 0] || null; }""",
                "scores": "() => null", "shots": "() => null", "defence": "() => null"}[view]
         fbox = pg.evaluate(f"(f) => {{ const e = ({fjs})(f); if (!e) return null; e.dataset.__f = '1'; return __clip.box(e); }}", focus)
-        # start on the roster tab (as the page opens), then the tap shows the section
-        pg.evaluate("() => { delete document.body.dataset.cv; state.side = gameById[state.game].away; gamePage(); window.scrollTo(0, 0); }")
+        # start on the roster tab (as the page opens), then the tap shows the section; on_tab: already on the section
+        # (a follow-up shot of the same tab), the camera just moves to the next row / card
+        if on_tab:
+            pg.evaluate(f"() => {{ document.body.dataset.cv = '{view}'; state.side = '{tab}'; gamePage(); window.scrollTo(0, 0); }}")
+        else:
+            pg.evaluate("() => { delete document.body.dataset.cv; state.side = gameById[state.game].away; gamePage(); window.scrollTo(0, 0); }")
         self._settle(pg, 500)
         K, top = KINDS[kind], self._top(kind)
         view_h = K["vh"] - m["nav"]
@@ -389,6 +394,13 @@ class AppClips:
             zf = self.fit(F, kind, pad=60 if fbox else 30, zmax=2.1 if fbox else 1.5)
             cams = [(0, tx, ty, 1.0), (t_tap - .55, tx, ty, 1.0), (t_tap - .05, tx, ty, 1.45), (t_tap + .45, tx, ty, 1.45),
                     (t_tap + 1.75, fx, fy, zf)]
+        if on_tab:                            # no tap: from a little wide on the section straight in to the focus
+            keys = [(0, max(y_tab, y1 - 120)), (1.1, y1), (dur, y1)]
+            events = [e for e in events if not e[3]]
+            events = [(1.0, e[1], e[2], False) for e in events]
+            acts = [(1.0, a[1]) for a in acts[1:]]
+            if cams:
+                cams = [(0, fx, fy, 1.0), (.25, fx, fy, 1.0), (1.4, fx, fy, zf)]
         what = {"teams": "team ranks", "goalies": "goalie cards", "lines": "tonight's lines", "scores": "chance of each final score",
                 "shots": "shots on goal model", "defence": "what each defence allows by position"}[view]
         return self._play(pg, kind, name, dur, keys, events, acts,
