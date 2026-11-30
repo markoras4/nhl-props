@@ -37,7 +37,11 @@ FPS = 30
 KINDS = {
     "phone": {"vw": 390, "vh": 844, "dpr": 2, "out": (560, 1212), "touch": True},
     "desktop": {"vw": 1024, "vh": 659, "dpr": 1296 / 1024, "out": (1296, 834), "touch": False},   # desktop layout, 1.27x for legibility
+    # "desk": the desktop app filmed like a product video (video/desk.py). Rendered at 2.5x so the camera can push in to
+    # 2.2x and still capture real pixels: each frame is a screenshot of just the region in view, scaled to 1600x1000.
+    "desk": {"vw": 1280, "vh": 800, "dpr": 2.5, "out": (1600, 1000), "touch": False, "cam": True},
 }
+ZMAX = 2.2
 
 # Google Fonts the app asks for -> the same families from video/fonts (OFL), so captures need no network.
 FONT_CSS = "\n".join(
@@ -72,6 +76,11 @@ DRIVER = r"""
     body[data-cv="shots"] #sidebody>:not(.shbox){display:none!important}
     body[data-cv="defence"] #sidebody>:not(.opbox){display:none!important}`;
   document.head.appendChild(st);
+  const dk = document.createElement('style'); dk.id = '__deskcss';
+  dk.textContent = `body.__desk .__hl{outline:3px solid #3ddc97!important;box-shadow:0 0 0 9999px rgba(4,7,10,.5),0 0 46px 6px rgba(61,220,151,.55)!important}
+    body.__desk tr.__hl>td{background:rgba(61,220,151,.16)!important}body.__desk .__hl2{outline-color:#e9c46a!important}
+    body.__desk #__ptr.mouse u{border-color:#3ddc97}body.__desk #nav button:is([data-tab=props],[data-tab=picks],[data-tab=track]){display:none!important}`;
+  document.head.appendChild(dk);
   try { window.lgCount = function () {}; } catch (e) {}   // the count-up runs on the wall clock: off (numbers shown final)
   const p = document.createElement('div'); p.id = '__ptr';
   document.body.appendChild(p);
@@ -81,7 +90,7 @@ DRIVER = r"""
     setKind(touch) { p.className = touch ? 'touch' : 'mouse';
       p.innerHTML = touch ? '<u></u><i></i>' : '<u></u><svg viewBox="0 0 26 32"><path d="M2 2 L2 26 L8.5 20 L13 30 L17 28 L12.6 18.5 L21 18.5 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg>'; },
     // pointer: x,y in viewport px, a = opacity, press 0..1 (scale), ring 0..1 (ripple progress, <0 = off)
-    ptr(x, y, a, press, ring) { p.style.opacity = a; p.style.transform = `translate(${x}px,${y}px)`;
+    ptr(x, y, a, press, ring, s) { p.style.opacity = a; p.style.transform = `translate(${x}px,${y}px) scale(${s || 1})`;
       const i = p.querySelector('i') || p.querySelector('svg'); if (i) i.style.transform = `scale(${1 - .18 * press})`;
       const u = p.querySelector('u'); u.style.opacity = ring >= 0 && ring <= 1 ? (1 - ring) : 0; u.style.transform = `scale(${.6 + ring * 1.6})`; },
     // every running CSS / Web animation at the clip time T (seconds), counted from when it first appeared
@@ -179,6 +188,8 @@ class AppClips:
                 pg.evaluate("(X) => { applyPro(X); PRO = true; PRO_LOADED = true; PLAN = 'pro'; PRO_STATE = ''; render(); }", self.pro)
             pg.evaluate(DRIVER)
             pg.evaluate(f"() => __clip.setKind({'true' if K['touch'] else 'false'})")
+            if K.get("cam"):   # analysis look: the betting tabs (Props, My picks, Track record) are not in the nav
+                pg.evaluate("() => document.body.classList.add('__desk')")
             self.pages[kind] = pg
         return self.pages[kind]
 
@@ -190,7 +201,7 @@ class AppClips:
             pass
 
     # ------------------------------------------------------------------ recording
-    def _record(self, pg, kind: str, name: str, dur: float, scroll, pointer, actions, meta: dict) -> dict:
+    def _record(self, pg, kind: str, name: str, dur: float, scroll, pointer, actions, meta: dict, cam=None) -> dict:
         """scroll(t) -> document y; pointer(t) -> (x, y, alpha, press, ring) in viewport px or None; actions: [(t, js)]
         run once when the clip reaches t (the page re-renders, then the guard runs again)."""
         from PIL import Image
@@ -211,9 +222,17 @@ class AppClips:
                 hidden += pg.evaluate("() => __clip.guard()")
             y = scroll(t)
             ptr = pointer(t) if pointer else None
+            clip = None
+            if cam:                                    # camera: (centre x, centre y in the viewport, zoom)
+                cx, cy, z = cam(t)
+                z = max(1.0, min(ZMAX, z))
+                w, h = K["vw"] / z, K["vh"] / z
+                clip = {"x": max(0.0, min(K["vw"] - w, cx - w / 2)), "y": max(0.0, min(K["vh"] - h, cy - h / 2)), "width": w, "height": h}
+                if ptr:
+                    ptr = tuple(ptr) + (1.5 / z,)       # the cursor keeps its size on screen
             pg.evaluate("([y, p, T]) => { window.scrollTo(0, y); if (p) __clip.ptr(...p); else __clip.ptr(0, 0, 0, 0, -1); __clip.anim(T); }",
                         [y, list(ptr) if ptr else None, t])
-            png = pg.screenshot(type="jpeg", quality=92)
+            png = pg.screenshot(type="jpeg", quality=92, clip=clip) if clip else pg.screenshot(type="jpeg", quality=92)
             im = Image.open(io.BytesIO(png)).convert("RGB")
             if im.size != K["out"]:
                 im = im.resize(K["out"], Image.LANCZOS)
@@ -238,7 +257,7 @@ class AppClips:
         pg.evaluate("""(v) => { document.body.classList.toggle('__lean', !!v); if (v) document.body.dataset.cv = v; else delete document.body.dataset.cv;
             document.querySelectorAll('.__hl,.__hl2').forEach(e => e.classList.remove('__hl', '__hl2')); }""", view)
 
-    def _play(self, pg, kind: str, name: str, dur: float, keys: list, events: list, actions: list, meta: dict) -> dict:
+    def _play(self, pg, kind: str, name: str, dur: float, keys: list, events: list, actions: list, meta: dict, cams: list | None = None) -> dict:
         """keys: [(t, scroll y)] eased between; events: [(t, x, doc y, click)] the finger (phone) / cursor (desktop) goes
         to; actions: [(t, js)]. Every position comes from the page itself, so missing parts never get a clip."""
         keys = sorted(keys)
@@ -279,7 +298,31 @@ class AppClips:
                 tap = last[0] if last and last[3] else None
                 return (x, y, min(1, t / .3), max(0, 1 - abs(t - tap) / .12) if tap is not None else 0,
                         (t - tap) / .45 if tap is not None and t >= tap else -1)
-        return self._record(pg, kind, name, dur, scroll, pointer, actions, meta)
+        cam = None
+        if K.get("cam") and cams:
+            cams = sorted(cams, key=lambda c: c[0])
+
+            def cam(t):                                # keyframes (t, x, document y, zoom), eased between
+                if t <= cams[0][0]:
+                    c = cams[0]
+                    return c[1], c[2] - scroll(t), c[3]
+                for a, b in zip(cams, cams[1:]):
+                    if a[0] <= t <= b[0]:
+                        k = ease((t - a[0]) / max(1e-6, b[0] - a[0]))
+                        return a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k - scroll(t), a[3] + (b[3] - a[3]) * k
+                c = cams[-1]
+                return c[1], c[2] - scroll(t), c[3] * (1 + .03 * (t - c[0]) / max(1.0, dur - c[0]))   # slow drift in
+        return self._record(pg, kind, name, dur, scroll, pointer, actions, meta, cam=cam)
+
+    @staticmethod
+    def fit(box: dict, kind: str, pad: float = 70, zmax: float = 2.0) -> float:
+        """Zoom that frames box (x, y, w, h) with some room around it."""
+        K = KINDS[kind]
+        return max(1.0, min(zmax, K["vw"] / (box["w"] + 2 * pad), K["vh"] / (box["h"] + 2 * pad)))
+
+    @staticmethod
+    def mid(box: dict) -> tuple:
+        return box["x"] + box["w"] / 2, box["y"] + box["h"] / 2
 
     def _top(self, kind):
         return 64 if kind == "phone" else 70
@@ -338,11 +381,19 @@ class AppClips:
             t_hl = t_tap + 1.85
             events.append((t_hl, fbox["x"] + min(fbox["w"] * .5, 160), fbox["y"] + min(fbox["h"] / 2, 40), False))
             acts.append((t_hl, f"() => {{ const e = ({fjs})({json.dumps(focus)}); if (e) e.classList.add('__hl'); }}"))
+        cams = None
+        if K.get("cam"):                      # wide, push in on the tab as it is clicked, then frame the row / card
+            tx, ty = T["x"] + T["w"] / 2, T["y"] + T["h"] / 2
+            F = fbox or B
+            fx, fy = self.mid(F)
+            zf = self.fit(F, kind, pad=60 if fbox else 30, zmax=2.1 if fbox else 1.5)
+            cams = [(0, tx, ty, 1.0), (t_tap - .55, tx, ty, 1.0), (t_tap - .05, tx, ty, 1.45), (t_tap + .45, tx, ty, 1.45),
+                    (t_tap + 1.75, fx, fy, zf)]
         what = {"teams": "team ranks", "goalies": "goalie cards", "lines": "tonight's lines", "scores": "chance of each final score",
                 "shots": "shots on goal model", "defence": "what each defence allows by position"}[view]
         return self._play(pg, kind, name, dur, keys, events, acts,
                           {"what": f"{ok['away']} @ {ok['home']} game page: {what}" + (f" ({focus if isinstance(focus, str) else '/'.join(focus)})" if focus else ""),
-                           "caption": caption, "game": gid, "page": f"game/{view}"})
+                           "caption": caption, "game": gid, "page": f"game/{view}"}, cams=cams)
 
     def futures(self, teams: list, kind: str = "desktop", name: str = "clip", caption: str = "", dur: float = 4.5):
         """Futures (season simulation, odds-free view): a tap on the teams' division / conference filter (or on the
@@ -608,8 +659,18 @@ class AppClips:
                 continue
             events.append((t, tb["x"] + min(tb["w"] / 2, 120), tb["y"] + tb["h"] / 2, True))
             acts.append((t, act(sel)))
+        cams = None
+        if K.get("cam"):                      # the section from a little wide, then in on it; taps get a closer look
+            T0 = F or B
+            fx, fy = self.mid(T0)
+            zf = self.fit(T0, kind, pad=40, zmax=1.9)
+            cams = [(0, fx, fy, 1.0), (1.1, fx, fy, 1.0), (2.0, fx, fy, zf)]
+            for (t, _), tb in zip(taps or [], m["taps"]):
+                if tb:
+                    cx, cy = self.mid(tb)
+                    cams += [(t - .5, (cx + fx) / 2, (cy + fy) / 2, max(zf, 1.6)), (t + .6, (cx + fx) / 2, (cy + fy) / 2, max(zf, 1.6)), (t + 1.3, fx, fy, zf)]
         return self._play(pg, kind, name, dur, keys, events, acts,
-                          {"what": f"{info['name']}: {box} section", "caption": caption, "game": info["game"], "pid": pid, "page": f"card/{box}"})
+                          {"what": f"{info['name']}: {box} section", "caption": caption, "game": info["game"], "pid": pid, "page": f"card/{box}"}, cams=cams)
 
 
     def explorer(self, query: str, kind: str = "desktop", name: str = "clip", caption: str = "", dur: float = 5.0):

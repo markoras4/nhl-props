@@ -1,0 +1,11 @@
+{
+ "_about": "Matchup Breakdown headline game per date (ET), from the December video plan. video/desk.py films this game; a date not listed, or a game not on the app, falls back to tonight's best matchup.",
+ "matchup": {
+  "2026-12-01": "COL@BOS", "2026-12-02": "TBL@MTL", "2026-12-03": "FLA@TOR", "2026-12-04": "BUF@VAN", "2026-12-05": "TOR@CAR",
+  "2026-12-06": "EDM@CHI", "2026-12-07": "NJD@NYR", "2026-12-08": "NYR@CAR", "2026-12-09": "TOR@DAL", "2026-12-10": "EDM@BUF",
+  "2026-12-11": "NYR@DET", "2026-12-12": "WSH@COL", "2026-12-13": "BOS@CAR", "2026-12-14": "EDM@MTL", "2026-12-15": "FLA@BOS",
+  "2026-12-16": "NYI@COL", "2026-12-17": "CAR@UTA", "2026-12-18": "CAR@COL", "2026-12-19": "TBL@TOR", "2026-12-20": "NYR@NYI",
+  "2026-12-21": "CAR@VGK", "2026-12-22": "NJD@NYR", "2026-12-26": "TBL@FLA", "2026-12-27": "BOS@NJD", "2026-12-28": "VGK@MIN",
+  "2026-12-29": "CAR@PIT", "2026-12-30": "EDM@BOS", "2026-12-31": "COL@UTA"
+ }
+}

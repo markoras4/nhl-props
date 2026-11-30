@@ -133,6 +133,8 @@ jobs:
           python video/series.py --date "$DATE" --all $SLOTARG --out video/out
           # tonight's games: a Game preview Short for each of the 3 featured games (stats only, real app footage)
           if [ "$SLOT" != "morning" ]; then python video/previews.py --date "$DATE" --n 3 --out video/out || echo "::warning::Game previews failed"; fi
+          # Matchup Breakdown: tonight's headline game (video/desk_plan.json) on the desktop app, filmed like a product video
+          if [ "$SLOT" != "morning" ]; then python video/desk.py --date "$DATE" --out video/out || echo "::warning::Matchup Breakdown failed"; fi
           if [ ! -f "video/out/$DATE/manifest.json" ]; then echo "Nothing to post in this slot today"; echo "any=no" >> "$GITHUB_OUTPUT"; exit 0; fi
           # YouTube never gets Snap Crackle (the channel has copyright strikes over it): YouTube items get a copy with
           # original music. If that fails, YouTube is skipped for the day, never sent the licensed song.

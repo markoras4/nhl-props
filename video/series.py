@@ -808,14 +808,14 @@ def _captions(spec: dict, day: dt.date) -> dict:
 RENDER = "async t => { render(t); const p = window.PEND; window.PEND = null; if (p) await p; }"
 
 
-def render_video(spec: dict, work: Path, out_base: Path, seed: str, preview=None, music_file: str | None = None) -> None:
+def render_video(spec: dict, work: Path, out_base: Path, seed: str, preview=None, music_file: str | None = None, template: str = "series.html") -> None:
     from playwright.sync_api import sync_playwright
     (work / "img").mkdir(parents=True, exist_ok=True)
     shutil.copytree(HERE / "fonts", work / "fonts", dirs_exist_ok=True)
     shutil.copy(ROOT / "site-assets" / "icons" / "icon-512.png", work / "img" / "icon.png")
     shutil.copy(ROOT / "site-assets" / "brand" / "evenout-logo-dark.svg", work / "img" / "logo.svg")
     clean = {k: v for k, v in spec.items() if not k.startswith("_")}
-    (work / "index.html").write_text((HERE / "series.html").read_text(encoding="utf-8").replace("/*SPEC*/null", json.dumps(clean)), encoding="utf-8")
+    (work / "index.html").write_text((HERE / template).read_text(encoding="utf-8").replace("/*SPEC*/null", json.dumps(clean)), encoding="utf-8")
     total = spec["timing"]["total"]
     with sync_playwright() as pw:
         br = pw.chromium.launch(args=["--allow-file-access-from-files"])
