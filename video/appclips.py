@@ -663,7 +663,7 @@ class AppClips:
         if K.get("cam"):                      # the section from a little wide, then in on it; taps get a closer look
             T0 = F or B
             fx, fy = self.mid(T0)
-            zf = self.fit(T0, kind, pad=40, zmax=1.9)
+            zf = max(1.35, self.fit(T0, kind, pad=40, zmax=1.9))   # wide sections: in close enough to read, sides may crop
             cams = [(0, fx, fy, 1.0), (1.1, fx, fy, 1.0), (2.0, fx, fy, zf)]
             for (t, _), tb in zip(taps or [], m["taps"]):
                 if tb:
