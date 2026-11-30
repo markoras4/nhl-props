@@ -1,18 +1,8 @@
 {
-  "2026-11-29-min-chi": [
-    "Roman Kantserov Blackhawks",
-    "Frank Nazar Blackhawks",
-    "Kirill Kaprizov Wild",
-    "Matt Boldy Wild",
-    "Spencer Knight Blackhawks",
-    "United Center Blackhawks game"
-  ],
-  "2026-11-29-van-bos": [
-    "Elias Lindholm Bruins",
-    "Pavel Zacha Bruins",
-    "Morgan Geekie Bruins",
-    "Brock Boeser Canucks",
-    "Jeremy Swayman Bruins",
-    "TD Garden Bruins game"
-  ]
+  "2026-11-30-ott-nsh": ["Steven Stamkos Predators", "Filip Forsberg Predators", "Tim Stutzle Senators", "Brady Tkachuk Senators", "Bridgestone Arena Predators game", "Ryan O'Reilly Predators"],
+  "2026-11-30-car-nyr": ["Sebastian Aho Hurricanes", "Andrei Svechnikov Hurricanes", "Artemi Panarin Rangers", "Adam Fox Rangers", "Madison Square Garden Rangers game", "Mika Zibanejad"],
+  "2026-11-30-cbj-pit": ["Sidney Crosby Penguins", "Zach Werenski Blue Jackets", "Kris Letang Penguins", "PPG Paints Arena Penguins game", "Erik Karlsson Penguins", "Kent Johnson Blue Jackets"],
+  "2026-11-30-phi-tor": ["William Nylander Maple Leafs", "Travis Konecny Flyers", "Scotiabank Arena Maple Leafs game", "Morgan Rielly Maple Leafs", "Philadelphia Flyers game", "Mitch Marner Maple Leafs"],
+  "2026-11-30-chi-wpg": ["Kyle Connor Jets", "Mark Scheifele Jets", "Canada Life Centre Jets game", "Frank Nazar Blackhawks", "Josh Morrissey Jets", "Chicago Blackhawks United Center"],
+  "2026-11-30-mtl-uta": ["Clayton Keller Utah", "Logan Cooley Utah", "Cole Caufield Canadiens", "Nick Suzuki Canadiens", "Delta Center Utah hockey", "Lane Hutson Canadiens"]
 }
