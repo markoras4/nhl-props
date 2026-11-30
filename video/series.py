@@ -808,7 +808,8 @@ def _captions(spec: dict, day: dt.date) -> dict:
 RENDER = "async t => { render(t); const p = window.PEND; window.PEND = null; if (p) await p; }"
 
 
-def render_video(spec: dict, work: Path, out_base: Path, seed: str, preview=None, music_file: str | None = None, template: str = "series.html") -> None:
+def render_video(spec: dict, work: Path, out_base: Path, seed: str, preview=None, music_file: str | None = None, template: str = "series.html",
+                 size: tuple | None = None) -> None:
     from playwright.sync_api import sync_playwright
     (work / "img").mkdir(parents=True, exist_ok=True)
     shutil.copytree(HERE / "fonts", work / "fonts", dirs_exist_ok=True)
@@ -819,7 +820,7 @@ def render_video(spec: dict, work: Path, out_base: Path, seed: str, preview=None
     total = spec["timing"]["total"]
     with sync_playwright() as pw:
         br = pw.chromium.launch(args=["--allow-file-access-from-files"])
-        page = br.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
+        page = br.new_page(viewport={"width": (size or (W, H))[0], "height": (size or (W, H))[1]}, device_scale_factor=1)
         page.on("pageerror", lambda e: print("  page error:", e))
         page.goto((work / "index.html").as_uri())
         page.wait_for_function("window.READY === true", timeout=60000)

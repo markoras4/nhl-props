@@ -19,6 +19,7 @@ Series
     py -X utf8 video/desk.py --date 2026-12-01                 # everything the plan has for the date
     py -X utf8 video/desk.py --date 2026-12-03 --series lens [--game FLA@TOR]
     py -X utf8 video/desk.py --date 2026-12-04 --series lab --topic vol-F
+    py -X utf8 video/desk.py --date 2026-12-05 --long            # Tonight's Slate (Tue, Sat) / Weekly League Report (Sun), 16:9
 """
 from __future__ import annotations
 
@@ -138,7 +139,7 @@ class Beats(list):
             return
         if FORBID.search(title + " " + kick + " " + json.dumps(call)):
             raise SystemExit(f"betting word in on-screen text: {kick} / {title} / {call}")
-        self.append({"src": f"img/{clip['dir']}/", "n": clip["n"], "dur": clip["dur"], "url": clip["url"].replace("https://", ""),
+        self.append({"src": f"img/{SEG}{clip['dir']}/", "n": clip["n"], "dur": clip["dur"], "url": clip["url"].replace("https://", ""),
                      "kick": kick, "title": title, "call": call})
 
 
@@ -806,6 +807,183 @@ def pro_free(C, pg, date: str, _arg=None) -> dict | None:
             "tags": ["NHL", "hockey", "NHLstats", "December"]}
 
 
+# ------------------------------------------------------------------ long videos (16:9, YouTube only): Tonight's Slate, Weekly League Report
+SEG = ""          # clip folder of the segment being recorded (long videos record many segments into one img/ tree)
+
+
+def ranked_games(pg, date: str) -> list:
+    """Tonight's games, best matchup first (both teams likely in the playoffs, closest win chance)."""
+    return pg.evaluate("""(day) => { const up = g => !g.state || ['FUT','PRE'].includes(g.state);
+      const po = t => DATA.futures?.teams?.[t]?.playoffs ?? .5;
+      const sc = g => Math.min(po(g.away), po(g.home)) * (1 - Math.abs((g.default?.p_home ?? .5) - (g.default?.p_away ?? .5)));
+      return DATA.games.filter(g => up(g) && g.date === day).sort((a, b) => sc(b) - sc(a))
+        .map(g => ({id: String(g.id), a: g.away, h: g.home, an: g.away_name, hn: g.home_name, start: g.start, la: DATA.logos?.[g.away]?.dark || '', lh: DATA.logos?.[g.home]?.dark || ''})); }""", date)
+
+
+def segment(C, root: Path, k: int, fn, *args) -> list:
+    """Record one segment's beats into img/s<k>/; a segment that fails is left out (the video goes on without it)."""
+    global SEG
+    SEG = f"s{k}/"
+    C.work = root / "img" / f"s{k}"
+    C.work.mkdir(parents=True, exist_ok=True)
+    try:
+        V = fn(*args)
+        return list(V["beats"]) if V else []
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::long video segment {k} ({getattr(fn, '__name__', fn)}) failed: {str(e).splitlines()[0][:160]}")
+        return []
+    finally:
+        SEG = ""
+
+
+def chapter(num: str, title: str, sub: str = "", label: str | None = None, la: str = "", lh: str = "") -> dict:
+    return {"kind": "chapter", "num": num, "title": title, "sub": sub, "label": label or title, "la": la, "lh": lh}
+
+
+def long_slate(C, root: Path, pg, date: str, n: int = 5) -> dict | None:
+    plan = json.loads((HERE / "desk_plan.json").read_text(encoding="utf-8")).get("matchup", {}).get(date)
+    gs = ranked_games(pg, date)
+    if plan:
+        gs.sort(key=lambda g: 0 if f"{g['a']}@{g['h']}" == plan else 1)
+    gs = gs[:n]
+    if len(gs) < 2:
+        print(f"desk long: {len(gs)} games on {date}, no slate video")
+        return None
+    beats, k = [], 0
+    for j, g in enumerate(gs):
+        bs = segment(C, root, k, matchup, C, pg, date, f"{g['a']}@{g['h']}")
+        k += 1
+        if bs:
+            beats.append(chapter(f"Game {j + 1} of {len(gs)}", f"{g['a']} @ {g['h']}", f"{g['an']} at {g['hn']} · {et_time(g['start'])}",
+                                 f"{g['a']} @ {g['h']}", g["la"], g["lh"]))
+            beats += bs
+    bs = segment(C, root, k, lens, C, pg, date, None)
+    k += 1
+    if bs:
+        beats.append(chapter("Player to watch", "One player, up close", "Projection, shot profile, skill or luck, every game", "Player to watch"))
+        beats += bs
+    bs = segment(C, root, k, cup, C, pg, date, "cup")
+    if bs:
+        beats.append(chapter("The big picture", "The Stanley Cup race", "10,000 simulated seasons, all 32 teams", "The Cup race"))
+        beats += bs
+    day = dt.date.fromisoformat(date)
+    games = [{"a": g["a"], "h": g["h"], "la": g["la"], "lh": g["lh"]} for g in gs]
+    return {"name": f"long-slate-{date}", "badge": "Tonight's Slate", "day": S.short_day(day), "beats": beats,
+            "hook": {"kick": f"{S.short_day(day)} · before puck drop", "title": "Tonight's Slate", "sub": f"{len(gs)} games, analysed on evenout", "games": games},
+            "end": {"l1": "Make your own read.", "l3": "Every game, every line, every player: free on evenout.app",
+                    "l4": "December: Pro is free until 31 Dec", "l5": "Stats and model projections from NHL game data"},
+            "title": f"NHL tonight ({day.strftime('%b')} {day.day}): {', '.join(g['a'] + ' @ ' + g['h'] for g in gs[:3])} and more, analysed",
+            "body": (f"Tonight's NHL games, analysed before puck drop on evenout: projected score and win chance, where each game is won, "
+                     f"both goalies and the players to watch, then one player up close and the Stanley Cup race."),
+            "tags": ["NHL", "hockey", "NHLstats", "NHLtonight", "NHLanalytics"] + [nick(g["an"]).replace(" ", "") for g in gs[:3]]}
+
+
+def long_report(C, root: Path, pg, date: str) -> dict | None:
+    beats, k = [], 0
+    for fn, arg, num, title, sub in [
+        (cup, "cup", "Chapter 1", "The Stanley Cup race", "10,000 simulated seasons"),
+        (cup, "east", "Chapter 2", "The East", "Who is in, who is on the bubble"),
+        (cup, "west", "Chapter 3", "The West", "Who is in, who is on the bubble"),
+        (lab, "teams-luck", "Chapter 4", "Lucky or real?", "All 32 teams: goals against expected goals"),
+        (lab, "luck-F", "Chapter 5", "Forwards", "Who is running hot, who is unlucky"),
+        (lab, "s60-D", "Chapter 6", "Defencemen", "Who drives the shots"),
+    ]:
+        bs = segment(C, root, k, fn, C, pg, date, arg)
+        k += 1
+        if bs:
+            beats.append(chapter(num, title, sub, title))
+            beats += bs
+    # the week ahead: the plan's headline games for the next days, the projection of each
+    plan = json.loads((HERE / "desk_plan.json").read_text(encoding="utf-8")).get("matchup", {})
+    d0 = dt.date.fromisoformat(date)
+    ahead = [(d.isoformat(), plan[d.isoformat()]) for d in (d0 + dt.timedelta(days=i) for i in range(1, 8)) if d.isoformat() in plan][:3]
+    wk = []
+    global SEG
+    for j, (d, gm) in enumerate(ahead):
+        SEG = f"s{k}/"
+        C.work = root / "img" / f"s{k}"
+        C.work.mkdir(parents=True, exist_ok=True)
+        try:
+            gid = pick_game(pg, d, gm)
+            if gid:
+                F = game_facts(pg, gid)
+                B = Beats()
+                fav = F["away"] if (F["p_away"] or 0) >= (F["p_home"] or 0) else F["home"]
+                dd = dt.date.fromisoformat(d)
+                B.add(hero_clip(C, gid, "w", 5.6), f"{dd.strftime('%A')} · the week ahead", f"{hl(nick(F['away_name']))} at {hl(nick(F['home_name']))}",
+                      {"big": f"{F['proj_a']:.2f} – {F['proj_h']:.2f}", "lab": "Projected goals", "sub": f"Win chance: {F['away']} {pct(F['p_away'])} · {F['home']} {pct(F['p_home'])}",
+                       "color": S.team_color(fav)})
+                wk += list(B)
+        except Exception as e:  # noqa: BLE001
+            print(f"  week ahead {gm}: {str(e).splitlines()[0][:120]}")
+        k += 1
+    SEG = ""
+    if wk:
+        beats.append(chapter("Chapter 7", "The week ahead", "The games to watch, projected", "The week ahead"))
+        beats += wk
+    day = dt.date.fromisoformat(date)
+    return {"name": f"long-report-{date}", "badge": "Weekly League Report", "day": S.short_day(day), "beats": beats,
+            "hook": {"kick": f"Week ending {S.short_day(day)}", "title": "The League Report", "sub": "The Cup race, every team, every player: on evenout", "games": []},
+            "end": {"l1": "Build your own read.", "l3": "Every chart, every team, every player: free on evenout.app",
+                    "l4": "December: Pro is free until 31 Dec", "l5": "Stats and model projections from NHL game data"},
+            "title": f"NHL weekly report ({day.strftime('%b')} {day.day}): the Cup race, lucky teams, hot and cold players",
+            "body": ("This week in the NHL on evenout: Stanley Cup and playoff chances from 10,000 simulated seasons, the East and West races, "
+                     "which teams are lucky and which are real, the forwards running hot or cold, the defencemen who drive the shots, and the week ahead."),
+            "tags": ["NHL", "hockey", "NHLstats", "NHLanalytics", "StanleyCup"]}
+
+
+def build_long(kind: str, day: dt.date, out_dir: Path, pro_data: dict | None) -> Path | None:
+    """kind: slate (Tue / Sat) or report (Sun). YouTube only, original music (never the licensed song)."""
+    from appclips import AppClips
+    date = day.isoformat()
+    with tempfile.TemporaryDirectory() as td:
+        sw = Path(td) / "long"
+        (sw / "img").mkdir(parents=True)
+        C = AppClips(sw / "img", pro=pro_data)
+        try:
+            pg = C.page(KIND)
+            V = (long_slate if kind == "slate" else long_report)(C, sw, pg, date)
+        finally:
+            C.close()
+        if not V or sum(1 for b in V["beats"] if b.get("src")) < 8:
+            print(f"desk long {kind}: not enough to show, no video")
+            return None
+        intro, chap_d = 3.6, 3.0
+        t = intro
+        for b in V["beats"]:
+            b["a"] = t
+            if b.get("kind") == "chapter":
+                b["b"] = t + chap_d
+            else:
+                b["lead"] = LEAD
+                b["b"] = t + LEAD + b["dur"] + TAIL
+            t = b["b"]
+        spec = {"series": f"long-{kind}", "badge": V["badge"], "day": V["day"], "hook": V["hook"], "end": V["end"],
+                "beats": V["beats"], "parts": [b for b in V["beats"] if b.get("src")] or V["beats"],
+                "timing": {"intro": intro, "outroAt": t, "total": t + 6.0, "beat": .5}}
+        out_dir.mkdir(parents=True, exist_ok=True)
+        name = V["name"]
+        print(f"desk long {kind}: {len(V['beats'])} beats, {spec['timing']['total'] / 60:.1f} min -> {name}")
+        S.render_video(spec, sw, out_dir / name, seed=f"{name}", music_file=None, template="desk_long.html", size=(1920, 1080))
+    # YouTube chapters (the first at 0:00) and the manifest item (long video, YouTube only)
+    ts = lambda x: f"{int(x // 60)}:{int(x % 60):02d}"
+    chaps = ["0:00 Intro"] + [f"{ts(b['a'])} {b['label']}" for b in V["beats"] if b.get("kind") == "chapter"]
+    tags = " ".join(f"#{x}" for x in V["tags"][:6])
+    c = {"title": V["title"][:100], "tags": V["tags"] + ["evenout"],
+         "description": f"{V['body']}\n\nExplore it free: https://{S.SITE}/app?ref=yt\n\n" + "\n".join(chaps) + f"\n\nStats and model projections only.\n\n{tags}"}
+    if FORBID.search(json.dumps(c)):
+        raise SystemExit("betting word in the long video's text")
+    man_p = out_dir / "manifest.json"
+    man = json.loads(man_p.read_text(encoding="utf-8")) if man_p.exists() else {"date": date, "items": []}
+    man["items"] = [i for i in man["items"] if i.get("id") != name]
+    rel = lambda q: str(Path(q).resolve().relative_to(S.ROOT)).replace("\\", "/")
+    man["items"].append({"id": name, "series": f"long-{kind}", "platform": "youtube", "long": True, "file": rel(out_dir / f"{name}.mp4"),
+                         "cover": rel(out_dir / f"{name}-cover.jpg"), **c})
+    man_p.write_text(json.dumps(man, indent=1, ensure_ascii=False), encoding="utf-8")
+    print("video:", out_dir / f"{name}.mp4")
+    return out_dir / f"{name}.mp4"
+
+
 # ------------------------------------------------------------------ render + manifest
 def build(series: str, day: dt.date, arg: str | None, out_dir: Path, music: str | None, pro: dict | None, preview=None) -> Path | None:
     from appclips import AppClips
@@ -879,11 +1057,20 @@ def main():
     ap.add_argument("--music", default=os.environ.get("VIDEO_MUSIC_PATH"))
     ap.add_argument("--pro", default=str(S.ROOT / "output" / "pro" / "latest.json"), help="Pro data json (the app as a Pro user sees it)")
     ap.add_argument("--preview", help="comma-separated times: still frames only")
+    ap.add_argument("--long", nargs="?", const="auto", choices=["auto", "slate", "report"],
+                    help="the long YouTube video instead: slate (Tue, Sat), report (Sun); auto = by weekday, nothing on other days")
     a = ap.parse_args()
     day = dt.date.fromisoformat(a.date)
     pro = json.loads(Path(a.pro).read_text(encoding="utf-8")) if a.pro and Path(a.pro).is_file() else None
     mf = a.music if a.music and Path(a.music).is_file() else None
     prev = [float(x) for x in a.preview.split(",")] if a.preview else None
+    if a.long:
+        kind = a.long if a.long != "auto" else {1: "slate", 5: "slate", 6: "report"}.get(day.weekday())
+        if not kind:
+            print(f"desk long: no long video on {day.strftime('%A')}s")
+            return
+        build_long(kind, day, Path(a.out) / a.date, pro)
+        return
     todo = [(a.series, a.topic if a.series in ("lab", "cup", "blog") else a.game)] if a.series else plan_for(a.date)
     if not todo:
         todo = [("matchup", None)]

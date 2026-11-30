@@ -218,7 +218,7 @@ jobs:
     # don't even start a runner unless asked for: on demand, or the 15:30 slot with SLATE_DAILY switched on
     if: always() && ((github.event_name == 'workflow_dispatch' && (inputs.slate || inputs.slot == 'slate')) || (github.event_name == 'schedule' && vars.SLATE_DAILY == 'true' && (github.event.schedule == '30 14 * * *' || github.event.schedule == '30 13 * * *')))
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -289,10 +289,11 @@ jobs:
         env:
           DATE: ${{ steps.d.outputs.date }}
         run: |
-          # YouTube-only video: never the licensed song (copyright strikes over Snap Crackle, 2026-11-28). Original music.
-          echo "Music: generated"
-          python video/longform.py --date "$DATE" --out video/out
-          if [ ! -f "video/out/$DATE/slate-$DATE.mp4" ]; then echo "No slate video today"; echo "any=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # The long YouTube video on the desktop app (video/desk.py --long): Tonight's Slate on Tuesdays and Saturdays, the
+          # Weekly League Report on Sundays, nothing on other days. YouTube only, original music (never the licensed song:
+          # copyright strikes over Snap Crackle, 2026-11-28).
+          python video/desk.py --date "$DATE" --long --out video/out
+          if ! ls video/out/$DATE/long-*.mp4 >/dev/null 2>&1; then echo "No long video today"; echo "any=no" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "any=yes" >> "$GITHUB_OUTPUT"
           ls -la "video/out/$DATE"
 
@@ -302,7 +303,7 @@ jobs:
         with:
           name: slate-${{ steps.d.outputs.date }}
           path: |
-            video/out/${{ steps.d.outputs.date }}/slate-*
+            video/out/${{ steps.d.outputs.date }}/long-*
             video/out/${{ steps.d.outputs.date }}/manifest.json
           retention-days: 7
           if-no-files-found: warn

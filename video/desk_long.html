@@ -1,0 +1,155 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- evenout long videos (16:9, YouTube): the real desktop app in a browser window on the left, the headline and the one
+     number that matters on the right, chapter cards between segments. video/desk.py (--long) injects SPEC and renders
+     render(t) frame by frame. Stats and model projections only: no odds, picks or bets. -->
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton.woff2) format("woff2")}
+@font-face{font-family:"Exo 2";font-weight:500;src:url(fonts/exo2-500.woff2) format("woff2")}
+@font-face{font-family:"Exo 2";font-weight:700;src:url(fonts/exo2-700.woff2) format("woff2")}
+@font-face{font-family:"Exo 2";font-weight:800;src:url(fonts/exo2-800.woff2) format("woff2")}
+@font-face{font-family:Oxanium;font-weight:600;src:url(fonts/oxanium-600.woff2) format("woff2")}
+@font-face{font-family:Oxanium;font-weight:800;src:url(fonts/oxanium-800.woff2) format("woff2")}
+:root{--bg:#0d090f;--text:#f7ebf4;--mute:#a893a3;--pink:#ff4fa8;--purple:#b794ff;--green:#3ddc97;--gold:#e9c46a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+#stage{position:absolute;inset:0;overflow:hidden;color:var(--text);font-family:"Exo 2",sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(1600px 900px at 40% 50%,#1a111c,var(--bg) 72%)}
+.glow{position:absolute;width:1200px;height:1200px;border-radius:50%;margin:-600px 0 0 -600px;opacity:.26;mix-blend-mode:screen}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 50%,#000 25%,transparent 75%)}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.6) 100%)}
+/* top bar */
+#top{position:absolute;left:60px;right:60px;top:40px;display:flex;align-items:center;gap:18px}
+#badge{display:inline-flex;align-items:center;gap:12px;padding:9px 22px 9px 14px;border-radius:999px;background:rgba(255,79,168,.13);border:2px solid rgba(255,79,168,.5);font:800 22px Oxanium;letter-spacing:3px;text-transform:uppercase;color:#ffd3ea}
+#badge i{width:12px;height:12px;border-radius:50%;background:var(--pink);box-shadow:0 0 12px var(--pink)}
+#day{font:700 21px Oxanium;letter-spacing:3px;color:var(--mute);text-transform:uppercase}
+#chap{margin-left:auto;font:700 21px Oxanium;letter-spacing:3px;color:var(--mute);text-transform:uppercase;max-width:760px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#prog{position:absolute;left:60px;right:60px;top:98px;display:flex;gap:6px}
+#prog u{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.12);overflow:hidden;display:block}
+#prog u b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--purple))}
+/* browser window, left */
+#win{position:absolute;left:60px;top:140px;width:1200px;border-radius:20px;background:#151018;overflow:hidden;transform-origin:50% 50%;
+  box-shadow:0 0 0 2px rgba(255,255,255,.09),0 50px 120px rgba(0,0,0,.75),0 0 110px rgba(255,79,168,.18)}
+#bar{height:42px;display:flex;align-items:center;gap:9px;padding:0 16px;background:#1d1520;border-bottom:1px solid #2c2030}
+#bar i{width:12px;height:12px;border-radius:50%;display:block}
+#url{margin-left:12px;flex:1;height:27px;border-radius:8px;background:#120d14;display:flex;align-items:center;gap:9px;padding:0 12px;font:600 17px "Exo 2";color:#bfaabb;white-space:nowrap;overflow:hidden}
+#scr{position:relative;width:1200px;height:750px;overflow:hidden;background:#100a12}
+#scr img{position:absolute;inset:0;width:1200px;height:750px;display:block}
+#wipe{position:absolute;inset:0;background:linear-gradient(100deg,var(--pink),var(--purple));opacity:0}
+/* right column */
+#side{position:absolute;left:1310px;right:60px;top:170px;bottom:90px}
+#kick{font:800 24px Oxanium;letter-spacing:5px;text-transform:uppercase;color:var(--pink);margin-bottom:16px;min-height:30px}
+#title{font:800 56px/1.1 "Exo 2";color:#fff;letter-spacing:-.3px}
+#title .w{display:inline-block;white-space:pre}
+#title .hl{color:var(--pink)}
+#call{position:absolute;left:0;right:0;bottom:60px;border-radius:24px;background:rgba(23,16,25,.92);border:2px solid rgba(255,255,255,.08);padding:26px 28px 26px 40px;overflow:hidden}
+#call:before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--cc,var(--pink))}
+#cbig{font:800 84px/1 Oxanium;color:#fff;white-space:nowrap;letter-spacing:1px}
+#clab{font:800 28px/1.22 "Exo 2";color:#fff;margin-top:14px}
+#csub{font:600 22px/1.35 "Exo 2";color:var(--mute);margin-top:8px}
+#link{position:absolute;left:60px;bottom:34px;display:flex;align-items:center;gap:12px;font:700 22px Oxanium;letter-spacing:2px;color:var(--mute)}
+#link img{width:34px;height:34px;border-radius:9px}
+/* chapter card */
+#card{position:absolute;inset:0;display:none;text-align:center}
+#card .num{position:absolute;left:0;right:0;top:250px;font:800 30px Oxanium;letter-spacing:8px;text-transform:uppercase;color:var(--pink)}
+#card .lg{position:absolute;left:0;right:0;top:330px;display:flex;justify-content:center;align-items:center;gap:60px;height:240px}
+#card .lg img{height:220px;max-width:360px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.6))}
+#card .lg b{font:400 100px Anton;color:rgba(255,255,255,.85)}
+#card .ct{position:absolute;left:120px;right:120px;top:600px;font:400 104px/1 Anton;text-transform:uppercase;color:#fff}
+#card .cs{position:absolute;left:160px;right:160px;top:740px;font:700 34px/1.35 "Exo 2";color:#e4d6e2}
+/* hook / end */
+#hook,#end{position:absolute;inset:0;display:none;text-align:center}
+#hook .k{position:absolute;left:0;right:0;top:250px;font:800 30px Oxanium;letter-spacing:8px;text-transform:uppercase;color:var(--pink)}
+#hook .t{position:absolute;left:0;right:0;top:310px;font:400 170px/1 Anton;text-transform:uppercase;color:#fff}
+#hook .s{position:absolute;left:0;right:0;top:500px;font:700 38px "Exo 2";color:#e4d6e2}
+#hook .gs{position:absolute;left:100px;right:100px;top:640px;display:flex;justify-content:center;flex-wrap:wrap;gap:22px}
+#hook .gs span{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font:800 30px Oxanium;letter-spacing:2px}
+#hook .gs img{height:46px;width:60px;object-fit:contain}
+#end .logo{position:absolute;left:660px;width:600px;top:260px}
+#e1{position:absolute;left:0;right:0;top:440px;font:400 120px/1 Anton;text-transform:uppercase;color:#fff;white-space:nowrap}
+#e2{position:absolute;left:0;right:0;top:600px}
+#e2 span{display:inline-block;padding:18px 44px;border-radius:999px;background:var(--pink);color:#2b0016;font:800 50px "Exo 2"}
+#e3{position:absolute;left:200px;right:200px;top:730px;font:700 32px/1.35 "Exo 2";color:#eadbe6}
+#e4{position:absolute;left:0;right:0;top:830px;font:800 26px Oxanium;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+#e5{position:absolute;left:0;right:0;top:960px;font:600 20px "Exo 2";color:var(--mute)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head><body><div id="stage">
+<div id="bg"></div><div class="glow" id="g1"></div><div class="glow" id="g2"></div><div id="grid"></div><div id="vig"></div>
+<div id="hook"><div class="k"></div><div class="t"></div><div class="s"></div><div class="gs"></div></div>
+<div id="card"><div class="num"></div><div class="lg"></div><div class="ct"></div><div class="cs"></div></div>
+<div id="main">
+  <div id="win"><div id="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><div id="url"><span></span></div></div>
+    <div id="scr"><img id="shot" alt=""><div id="wipe"></div></div></div>
+  <div id="side"><div id="kick"></div><div id="title"></div>
+    <div id="call"><div id="cbig"></div><div id="clab"></div><div id="csub"></div></div></div></div>
+<div id="end"><img class="logo" src="img/logo.svg" alt=""><div id="e1"></div><div id="e2"><span>evenout.app</span></div><div id="e3"></div><div id="e4"></div><div id="e5"></div></div>
+<div id="top"><div id="badge"><i></i><span></span></div><div id="day"></div><div id="chap"></div></div><div id="prog"></div>
+<div id="link"><img src="img/icon.png" alt="">evenout.app</div>
+<div id="flash"></div>
+</div>
+<script>
+const SPEC=/*SPEC*/null;
+const T=SPEC.timing, B=SPEC.beats;
+const $=s=>document.querySelector(s);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eOut=x=>1-Math.pow(1-x,3), eBack=x=>{const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('#badge span').textContent=SPEC.badge; $('#day').textContent=SPEC.day;
+$('#g1').style.background='radial-gradient(circle,#ff4fa8,transparent 65%)'; $('#g2').style.background='radial-gradient(circle,#b794ff,transparent 65%)';
+$('#hook .k').textContent=SPEC.hook.kick; $('#hook .t').textContent=SPEC.hook.title; $('#hook .s').textContent=SPEC.hook.sub||'';
+$('#hook .gs').innerHTML=(SPEC.hook.games||[]).map(g=>`<span>${g.la?`<img src="${g.la}">`:''}${esc(g.a)} @ ${esc(g.h)}${g.lh?`<img src="${g.lh}">`:''}</span>`).join('');
+$('#e1').textContent=SPEC.end.l1; $('#e3').textContent=SPEC.end.l3; $('#e4').textContent=SPEC.end.l4||''; $('#e5').textContent=SPEC.end.l5||'';
+const chapters=B.filter(b=>b.kind==='chapter');
+const prog=$('#prog'); const bars=chapters.map(()=>{const u=document.createElement('u');u.appendChild(document.createElement('b'));prog.appendChild(u);return u.firstChild;});
+function words(el,txt){el.innerHTML=String(txt).split(/(\s+)/).map(w=>{if(/^\s+$/.test(w))return w;const m=w.match(/^\*(.+?)\*(.*)$/);
+  return m?`<span class="w"><span class="hl">${esc(m[1])}</span>${esc(m[2])}</span>`:`<span class="w">${esc(w)}</span>`;}).join('');return [...el.querySelectorAll('.w')];}
+function countUp(s,k){return String(s).replace(/([+\-−]?)(\d+(?:\.\d+)?)/g,(m,sg,n)=>{const d=(n.split('.')[1]||'').length;return sg+(parseFloat(n)*k).toFixed(d);});}
+const img=$('#shot'); let cur='', curI=-1, headW=[];
+function show(src){if(src===cur)return;cur=src;img.src=src;window.PEND=img.decode().catch(()=>{});}
+window.render=function(t){
+  const inHook=t<T.intro, inEnd=t>=T.outroAt;
+  let i=B.findIndex(b=>t>=b.a&&t<b.b); if(i<0)i=B.length-1; const b=B[i], u=t-b.a, D=b.b-b.a;
+  const isCard=!inHook&&!inEnd&&b.kind==='chapter';
+  $('#hook').style.display=inHook?'block':'none'; $('#end').style.display=inEnd?'block':'none';
+  $('#card').style.display=isCard?'block':'none'; $('#main').style.display=!inHook&&!inEnd&&!isCard?'block':'none';
+  $('#g1').style.transform=`translate(${420+Math.sin(t*.25)*220}px,${300+Math.cos(t*.2)*160}px)`;
+  $('#g2').style.transform=`translate(${1500+Math.cos(t*.22)*220}px,${820+Math.sin(t*.18)*160}px)`;
+  $('#top').style.opacity=inEnd?0:1; prog.style.opacity=!inHook&&!inEnd?1:0; $('#link').style.opacity=inEnd?0:1;
+  let fl=0;for(const c of [0,T.intro,...B.map(x=>x.a).slice(1),T.outroAt]){const d=t-c;if(d>=0&&d<.25)fl=Math.max(fl,(1-d/.25)*(c===0?.5:.16));}
+  $('#flash').style.opacity=fl;
+  // chapter progress
+  const ci=chapters.filter(c=>c.a<=t).length-1;
+  bars.forEach((e,j)=>{const c=chapters[j],nx=chapters[j+1]?chapters[j+1].a:T.outroAt;e.style.width=(j<ci?100:j>ci?0:clamp((t-c.a)/(nx-c.a))*100)+'%';});
+  $('#chap').textContent=ci>=0?chapters[ci].label||'':'';
+  if(inHook){const q=eOut(seg(t,.1,.7));$('#hook .t').style.transform=`scale(${lerp(1.25,1,q)})`;$('#hook .t').style.opacity=q;
+    $('#hook .k').style.opacity=eOut(seg(t,.3,.7));$('#hook .s').style.opacity=eOut(seg(t,.6,1.0));
+    [...$('#hook .gs').children].forEach((e,j)=>{const k=eBack(seg(t,1.0+j*.15,1.5+j*.15));e.style.opacity=clamp(k);e.style.transform=`translateY(${(1-clamp(k))*40}px)`;});
+    $('#hook').style.opacity=1-seg(t,T.intro-.3,T.intro);return;}
+  if(inEnd){const v=t-T.outroAt,lg=$('#end .logo'),q=eBack(seg(v,0,.6));lg.style.opacity=clamp(q);lg.style.transform=`scale(${lerp(.5,1,q)})`;
+    [['#e1',.25],['#e2',.55],['#e3',.85],['#e4',1.1],['#e5',1.4]].forEach(([s,a])=>{const k=eOut(seg(v,a,a+.45));$(s).style.opacity=k;$(s).style.transform=`translateY(${(1-k)*40}px)`;});
+    $('#stage').style.opacity=1-seg(t,T.total-.5,T.total);return;}
+  if(isCard){if(curI!==i){curI=i;$('#card .num').textContent=b.num||'';$('#card .ct').textContent=b.title||'';$('#card .cs').textContent=b.sub||'';
+      $('#card .lg').innerHTML=b.la||b.lh?`${b.la?`<img src="${b.la}">`:''}<b>${b.la&&b.lh?'@':''}</b>${b.lh?`<img src="${b.lh}">`:''}`:'';}
+    const q=eOut(seg(u,0,.5));['.num','.lg','.ct','.cs'].forEach((s,j)=>{const k=eOut(seg(u,.05+j*.12,.5+j*.12));const e=$('#card '+s);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*40}px)`;});
+    $('#card').style.opacity=1-seg(u,D-.25,D);return;}
+  if(curI!==i){curI=i;$('#kick').textContent=b.kick||'';headW=words($('#title'),b.title||'');$('#url span').textContent=b.url||'evenout.app/app';
+    $('#call').style.setProperty('--cc',b.call?.color||'var(--pink)');$('#clab').textContent=b.call?.lab||'';$('#csub').textContent=b.call?.sub||'';}
+  const kq=eOut(seg(u,0,.35));$('#kick').style.opacity=kq;$('#kick').style.transform=`translateX(${(1-kq)*-30}px)`;
+  headW.forEach((w,j)=>{const q=eOut(seg(u,.08+j*.05,.45+j*.05));w.style.opacity=q;w.style.transform=`translateY(${(1-q)*36}px)`;});
+  const prevIsCard=i>0&&B[i-1].kind==='chapter';
+  const win=$('#win');
+  if(prevIsCard){const q=eOut(seg(u,0,.8));win.style.transform=`perspective(2200px) translateX(${(1-q)*-160}px) rotateY(${(1-q)*10}deg) scale(${lerp(.9,1,q)})`;win.style.opacity=clamp(q*1.6);}
+  else{win.style.transform=`perspective(2200px) rotateY(${Math.sin(t*.6)*.4}deg)`;win.style.opacity=1;}
+  const k=Math.max(0,Math.min(b.n-1,Math.floor((u-b.lead)*30+1e-6)));
+  const wipe=$('#wipe');
+  if(!prevIsCard&&i>0&&B[i-1].src&&u<.42){const p=u/.42;wipe.style.opacity=.92;const L=p<.5?0:(p-.5)*2*100,R=p<.5?(1-p*2)*100:0;wipe.style.clipPath=`inset(0 ${R}% 0 ${L}%)`;
+    const pb=B[i-1];show(p<.5?`${pb.src}${String(pb.n-1).padStart(3,'0')}.jpg`:`${b.src}000.jpg`);}
+  else{wipe.style.opacity=0;show(`${b.src}${String(k).padStart(3,'0')}.jpg`);}
+  const c=$('#call'),cq=eBack(seg(u,.35,.85));c.style.opacity=clamp(cq*1.5);c.style.transform=`translateY(${(1-clamp(cq))*60}px)`;
+  $('#cbig').textContent=b.call?(b.call.count===false?b.call.big:countUp(b.call.big,eOut(seg(u,.45,1.35)))):'';
+  {const e=$('#cbig');let f=84;e.style.fontSize=f+'px';while(e.scrollWidth>e.clientWidth+1&&f>40){f-=4;e.style.fontSize=f+'px';}}
+};
+Promise.all([document.fonts.ready,...['400 20px Anton','800 20px "Exo 2"','700 20px "Exo 2"','600 20px "Exo 2"','600 20px Oxanium','800 20px Oxanium'].map(f=>document.fonts.load(f)),
+  ...['img/icon.png','img/logo.svg'].map(u=>new Promise(r=>{const i=new Image();i.onload=()=>i.decode().then(r,r);i.onerror=r;i.src=u}))])
+  .then(()=>{render(0);window.READY=true;});
+</script></body></html>
