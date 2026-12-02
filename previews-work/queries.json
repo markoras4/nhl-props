@@ -1,11 +1,5 @@
 {
-  "2026-12-01-cgy-det": ["Lucas Raymond Red Wings", "Alex DeBrincat Red Wings", "Moritz Seider", "Little Caesars Arena Red Wings game", "Mikael Backlund Flames", "Calgary Flames Detroit Red Wings"],
-  "2026-12-01-fla-nyi": ["Mathew Barzal Islanders", "Bo Horvat Islanders", "Matthew Tkachuk Panthers", "Aleksander Barkov", "UBS Arena Islanders game", "Florida Panthers New York Islanders"],
-  "2026-12-01-van-wsh": ["Alex Ovechkin Capitals", "Tom Wilson Capitals", "Capital One Arena Capitals game", "Brock Boeser Canucks", "Dylan Strome Capitals", "Vancouver Canucks Washington Capitals"],
-  "2026-12-01-sjs-njd": ["Jack Hughes Devils", "Nico Hischier Devils", "Jesper Bratt", "Macklin Celebrini Sharks", "Prudential Center Devils game", "Timo Meier Devils"],
-  "2026-12-01-col-bos": ["Cale Makar Avalanche", "Jeremy Swayman Bruins", "Charlie McAvoy Bruins", "TD Garden Bruins game", "Artturi Lehkonen", "Colorado Avalanche Boston Bruins"],
-  "2026-12-01-buf-edm": ["Connor McDavid Oilers", "Leon Draisaitl Oilers", "Rogers Place Oilers game", "Tage Thompson Sabres", "Rasmus Dahlin Sabres", "Evan Bouchard Oilers"],
-  "2026-12-01-dal-sea": ["Dallas Stars at Seattle Kraken", "Jason Robertson Stars", "Jake Oettinger", "Joey Daccord", "Matty Beniers Kraken", "Mikko Rantanen Stars"],
-  "2026-12-01-min-ana": ["Kirill Kaprizov Wild", "Cutter Gauthier Ducks", "Honda Center Ducks game", "Matt Boldy Wild", "Joel Eriksson Ek", "Anaheim Ducks Minnesota Wild"],
-  "2026-12-01-vgk-lak": ["Jack Eichel Golden Knights", "Crypto.com Arena Kings game", "Adrian Kempe Kings", "Tomas Hertl Golden Knights", "Vegas Golden Knights Los Angeles Kings", "Quinton Byfield Kings"]
+  "2026-12-02-tbl-mtl": ["Andrei Vasilevskiy Lightning", "Jake Guentzel Lightning", "Bell Centre Canadiens game", "Nick Suzuki Canadiens", "Cole Caufield Canadiens", "Tampa Bay Lightning Montreal Canadiens"],
+  "2026-12-02-pit-stl": ["Sidney Crosby Penguins", "Robert Thomas Blues", "Enterprise Center Blues game", "Jordan Kyrou Blues", "Erik Karlsson Penguins", "Pittsburgh Penguins St. Louis Blues"],
+  "2026-12-02-wpg-uta": ["Kyle Connor Jets", "Clayton Keller Utah", "Delta Center Utah hockey", "Mark Scheifele Jets", "Josh Morrissey Jets", "Winnipeg Jets Utah"]
 }
