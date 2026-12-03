@@ -5,25 +5,23 @@ Fetching MoneyPuck season summaries ...
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
   5280 league games
 Fetching rosters for 32 teams ...
-Fetching 730 skaters and 73 goalies (careers + game logs) ...
+Fetching 732 skaters and 72 goalies (careers + game logs) ...
 Fetching 447 recent box scores (hits, blocks) ...
 News: 98 injuries, likely starters for 28 games (+32 backup reports), line combinations for 32/32 teams, game-day lineups for 6 teams (2026-12-02, updated 2026-12-02T18:57:20.936Z)
-Shot maps: downloading play-by-play for 3 new games ...
   shot maps: 447 games, 50774 attempts
-Model built: 51 games, 730 skaters (570 expected to play)
-Odds: bookmaker prices for 12 games, 428 players
-Odds: sharp-book prices for 12 games, 305 player markets
+Model built: 51 games, 732 skaters (571 expected to play)
+Odds: bookmaker prices for 12 games, 429 players
+Odds: sharp-book prices for 12 games, 304 player markets
   Stoiximan sync: 4 games, 0 player prices (last push 2026-12-03T00:50:15.365451+00:00, close)
 Public betting: splits for 12 games
   season simulation: 10000 seasons, 897 games left, top Cup: CAR 42%, COL 17%, MIN 9%
 Futures odds: Cup 32, conference 32, division 16, playoffs 25, points 26
-Player projections: 730 skaters
-Goalie projections: 73 goalies
+Player projections: 732 skaters
+Goalie projections: 72 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 13,460 player-games
-  history: 3 box scores for hits/blocks (2026)
-  history: game-by-game files for 729 players (3 seasons)
+  history: game-by-game files for 730 players (3 seasons)
   archive: 6 past dates published (2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02)
 Best picks record: 530 graded, 136 won, -10.97 units
 Triage ledger: 232 graded blocks bets: time to review whether blocks join the headline Solid record
