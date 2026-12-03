@@ -7,10 +7,10 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 734 skaters and 72 goalies (careers + game logs) ...
 Fetching 447 recent box scores (hits, blocks) ...
-News: 125 injuries, likely starters for 25 games (+32 backup reports), line combinations for 32/32 teams, game-day lineups for 16 teams (2026-12-03, updated 2026-12-03T19:18:48.75Z)
+News: 125 injuries, likely starters for 25 games (+32 backup reports), line combinations for 32/32 teams, game-day lineups for 22 teams (2026-12-03, updated 2026-12-03T19:59:27.04Z)
   shot maps: 447 games, 50774 attempts
-Model built: 51 games, 734 skaters (570 expected to play)
-Odds: bookmaker prices for 16 games, 429 players
+Model built: 51 games, 734 skaters (565 expected to play)
+Odds: bookmaker prices for 16 games, 501 players
 Odds: sharp-book prices for 12 games, 681 player markets
   Stoiximan sync: 14 games, 3914 player prices (last push 2026-12-03T19:18:49.084437+00:00, hourly); unmatched: Anton Silayev, Jonas Rondbjerg, Justin Holl, Κ. Μπράουν
   manual odds: 2047 player prices added
