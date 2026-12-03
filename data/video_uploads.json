@@ -185,6 +185,13 @@
     "url": "https://www.youtube.com/shorts/C0NLJ26ZjCM",
     "video_id": "C0NLJ26ZjCM"
   },
+  "night-2026-12-03:youtube": {
+    "file": "video/out/2026-12-03/night-2026-12-03-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-03T10:30:10Z",
+    "url": "https://www.youtube.com/shorts/iykiRjpF-rs",
+    "video_id": "iykiRjpF-rs"
+  },
   "report-2026-11-23:youtube": {
     "file": "video/out/2026-11-23/report-2026-11-23.mp4",
     "privacy": "public",
