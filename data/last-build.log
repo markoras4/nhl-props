@@ -13,11 +13,10 @@ Model built: 51 games, 734 skaters (565 expected to play)
 Odds: bookmaker prices for 7 games, 250 players
 Odds: sharp-book prices for 3 games, 167 player markets
   Stoiximan sync: 16 games, 3914 player prices (last push 2026-12-03T21:21:06.829843+00:00, hourly); unmatched: Anton Silayev, Jonas Rondbjerg, Justin Holl, Κ. Μπράουν
-  manual odds: 3470 player prices added
+  manual odds: 3471 player prices added
 Public betting: splits for 7 games
-Public betting: saved 3 locked splits (223 this season)
   season simulation: 10000 seasons, 897 games left, top Cup: CAR 42%, COL 17%, MIN 9%
-Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 32
+Futures odds: Cup 32, conference 32, division 0, playoffs 13, points 13
 Player projections: 734 skaters
 Goalie projections: 72 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
@@ -25,7 +24,7 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 13,553 player-games
   history: game-by-game files for 732 players (3 seasons)
   archive: 6 past dates published (2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02)
-Best picks record: 530 graded, 136 won, -10.97 units
+Best picks record: 536 graded, 138 won, -13.17 units
 Triage ledger: 232 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 2631 bets -17.9u, L 5462 bets -249.2u, F 3891 bets -317.4u
+Triage ledger: S 2652 bets -16.5u, L 5525 bets -266.7u, F 3941 bets -330.7u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-03.html
