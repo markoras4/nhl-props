@@ -7,17 +7,16 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 731 skaters and 72 goalies (careers + game logs) ...
 Fetching 463 recent box scores (hits, blocks) ...
-News: 120 injuries, likely starters for 30 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 10 teams (2026-12-04, updated 2026-12-05T15:47:07.092Z)
-  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-05 -> HTTP 403)
+News: 95 injuries, likely starters for 29 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 10 teams (2026-12-04, updated 2026-12-05T15:47:07.092Z)
   shot maps: 463 games, 52562 attempts
 Model built: 50 games, 731 skaters (569 expected to play)
 Odds: bookmaker prices for 12 games, 424 players
 Odds: sharp-book prices for 11 games, 336 player markets
-  Stoiximan sync: 14 games, 4076 player prices (last push 2026-12-05T16:49:02.024859+00:00, pre); unmatched: Anton Silayev, Gregor Biber, Jacob Bryson, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie, Κ. Μπράουν
-  manual odds: 2273 player prices added
+  Stoiximan sync: 14 games, 4076 player prices (last push 2026-12-05T17:05:01.414277+00:00, pre); unmatched: Anton Silayev, Gregor Biber, Jacob Bryson, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie, Κ. Μπράουν
+  manual odds: 2269 player prices added
 Public betting: splits for 12 games
   season simulation: 10000 seasons, 881 games left, top Cup: CAR 39%, COL 18%, MIN 10%
-Futures odds: Cup 32, conference 32, division 32, playoffs 24, points 23
+Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 32
 Player projections: 731 skaters
 Goalie projections: 72 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
@@ -29,4 +28,3 @@ Best picks record: 561 graded, 144 won, -14.80 units
 Triage ledger: 232 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 2771 bets -16.1u, L 5843 bets -274.1u, F 4136 bets -345.3u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-05.html
-Note: 2 downloads failed - see data/errors.log
