@@ -1,5 +1,5 @@
 Season 2026-2027. Fetching schedule from 2026-12-05 ...
-  47 upcoming games over 7 days
+  46 upcoming games over 7 days
 Fetching MoneyPuck season summaries ...
   seasons loaded: skaters [2021, 2022, 2023, 2024, 2025, 2026], teams [2021, 2022, 2023, 2024, 2025, 2026]
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
@@ -7,13 +7,13 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 731 skaters and 72 goalies (careers + game logs) ...
 Fetching 465 recent box scores (hits, blocks) ...
-News: 93 injuries, likely starters for 24 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 25 teams (2026-12-05, updated 2026-12-05T21:48:54.018Z)
+News: 93 injuries, likely starters for 23 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 25 teams (2026-12-05, updated 2026-12-05T21:48:54.018Z)
   shot maps: 465 games, 52773 attempts
-Model built: 47 games, 731 skaters (565 expected to play)
+Model built: 46 games, 731 skaters (564 expected to play)
 Odds: bookmaker prices for 13 games, 462 players
-Odds: sharp-book prices for 7 games, 397 player markets
-  Stoiximan sync: 13 games, 2966 player prices (last push 2026-12-05T22:49:00.35742+00:00, pre); unmatched: Anton Silayev, Gregor Biber, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie, Κ. Μπράουν
-  manual odds: 1921 player prices added
+Odds: sharp-book prices for 7 games, 396 player markets
+  Stoiximan sync: 12 games, 2642 player prices (last push 2026-12-05T23:04:59.592211+00:00, pre); unmatched: Gregor Biber, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie
+  manual odds: 1597 player prices added
 Public betting: splits for 10 games
   season simulation: 10000 seasons, 879 games left, top Cup: CAR 40%, COL 18%, MIN 10%
 Futures odds: Cup 32, conference 32, division 16, playoffs 23, points 24
