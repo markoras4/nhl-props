@@ -10,11 +10,12 @@ Fetching 463 recent box scores (hits, blocks) ...
 News: 118 injuries, likely starters for 25 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 22 teams (2026-12-05, updated 2026-12-05T19:40:03.974Z)
   shot maps: 463 games, 52562 attempts
 Model built: 50 games, 731 skaters (563 expected to play)
-Odds: bookmaker prices for 11 games, 387 players
-Odds: sharp-book prices for 9 games, 524 player markets
-  Stoiximan sync: 16 games, 4005 player prices (last push 2026-12-05T19:48:02.746489+00:00, close); unmatched: Anton Silayev, Gregor Biber, Jacob Bryson, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie, Κ. Μπράουν
-  manual odds: 2640 player prices added
-Public betting: splits for 9 games
+Odds: bookmaker prices for 14 games, 496 players
+Odds: sharp-book prices for 8 games, 464 player markets
+  Stoiximan sync: 16 games, 4005 player prices (last push 2026-12-05T20:04:02.258797+00:00, pre); unmatched: Anton Silayev, Gregor Biber, Jacob Bryson, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie, Κ. Μπράουν
+  manual odds: 2791 player prices added
+Public betting: splits for 8 games
+Public betting: saved 1 locked splits (231 this season)
   season simulation: 10000 seasons, 881 games left, top Cup: CAR 39%, COL 18%, MIN 10%
 Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 32
 Player projections: 731 skaters
