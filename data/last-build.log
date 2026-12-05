@@ -12,7 +12,7 @@ News: 93 injuries, likely starters for 24 games (+36 backup reports), line combi
 Model built: 47 games, 731 skaters (565 expected to play)
 Odds: bookmaker prices for 13 games, 462 players
 Odds: sharp-book prices for 7 games, 397 player markets
-  Stoiximan sync: 13 games, 2966 player prices (last push 2026-12-05T22:32:58.792816+00:00, pre); unmatched: Anton Silayev, Gregor Biber, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie, Κ. Μπράουν
+  Stoiximan sync: 13 games, 2966 player prices (last push 2026-12-05T22:49:00.35742+00:00, pre); unmatched: Anton Silayev, Gregor Biber, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie, Κ. Μπράουν
   manual odds: 1921 player prices added
 Public betting: splits for 10 games
   season simulation: 10000 seasons, 879 games left, top Cup: CAR 40%, COL 18%, MIN 10%
@@ -24,7 +24,7 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 14,045 player-games
   history: game-by-game files for 730 players (3 seasons)
   archive: 7 past dates published (2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04)
-Best picks record: 567 graded, 145 won, -15.70 units
+Best picks record: 569 graded, 146 won, -15.30 units
 Triage ledger: 234 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 2792 bets -19.2u, L 5907 bets -296.8u, F 4194 bets -356.3u
+Triage ledger: S 2799 bets -13.5u, L 5935 bets -298.4u, F 4200 bets -353.6u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-05.html
