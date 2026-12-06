@@ -7,17 +7,16 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 735 skaters and 74 goalies (careers + game logs) ...
 Fetching 475 recent box scores (hits, blocks) ...
-News: 125 injuries, likely starters for 23 games (+20 backup reports), line combinations for 32/32 teams, game-day lineups for 4 teams (2026-12-06, updated 2026-12-06T14:46:40.037Z)
-  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-06 -> HTTP 403)
+News: 100 injuries, likely starters for 23 games (+20 backup reports), line combinations for 32/32 teams, game-day lineups for 4 teams (2026-12-06, updated 2026-12-06T14:46:40.037Z)
   shot maps: 475 games, 53889 attempts
 Model built: 51 games, 735 skaters (569 expected to play)
 Odds: bookmaker prices for 6 games, 215 players
 Odds: sharp-book prices for 6 games, 331 player markets
-  Stoiximan sync: 6 games, 1735 player prices (last push 2026-12-06T14:51:56.387517+00:00, hourly); unmatched: Ο. Μπέκ, Τζέικ Έβανς
+  Stoiximan sync: 6 games, 1734 player prices (last push 2026-12-06T15:52:49.757292+00:00, hourly); unmatched: Ο. Μπέκ, Τζέικ Έβανς
   manual odds: 934 player prices added
 Public betting: splits for 6 games
   season simulation: 10000 seasons, 869 games left, top Cup: CAR 40%, COL 18%, MIN 10%
-Futures odds: Cup 32, conference 32, division 0, playoffs 8, points 8
+Futures odds: Cup 32, conference 32, division 0, playoffs 31, points 32
 Player projections: 735 skaters
 Goalie projections: 74 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
@@ -29,4 +28,3 @@ Best picks record: 585 graded, 152 won, -3.62 units
 Triage ledger: 237 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 2904 bets -19.0u, L 6134 bets -218.6u, F 4352 bets -244.6u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-06.html
-Note: 2 downloads failed - see data/errors.log
