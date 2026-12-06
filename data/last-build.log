@@ -1,5 +1,5 @@
 Season 2026-2027. Fetching schedule from 2026-12-05 ...
-  46 upcoming games over 7 days
+  45 upcoming games over 7 days
 Fetching MoneyPuck season summaries ...
   seasons loaded: skaters [2021, 2022, 2023, 2024, 2025, 2026], teams [2021, 2022, 2023, 2024, 2025, 2026]
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
@@ -9,19 +9,20 @@ Fetching 736 skaters and 74 goalies (careers + game logs) ...
 Fetching 468 recent box scores (hits, blocks) ...
 News: 94 injuries, likely starters for 21 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 25 teams (2026-12-05, updated 2026-12-05T23:16:53.436Z)
   shot maps: 468 games, 53090 attempts
-Model built: 46 games, 736 skaters (566 expected to play)
-Odds: bookmaker prices for 13 games, 458 players
-Odds: sharp-book prices for 7 games, 398 player markets
-  Stoiximan sync: 12 games, 2641 player prices (last push 2026-12-05T23:51:00.790516+00:00, close); unmatched: Gregor Biber, Justin Holl, Nick Abruzzese, Rory Kerins, Tomas Lavoie
-  manual odds: 1592 player prices added
-Public betting: splits for 12 games
+Model built: 45 games, 736 skaters (566 expected to play)
+Odds: bookmaker prices for 9 games, 321 players
+Odds: sharp-book prices for 3 games, 167 player markets
+  Stoiximan sync: 11 games, 2096 player prices (last push 2026-12-06T00:06:58.790621+00:00, pre); unmatched: Gregor Biber, Nick Abruzzese, Tomas Lavoie
+  manual odds: 1658 player prices added
+Public betting: splits for 8 games
+Public betting: saved 4 locked splits (236 this season)
   season simulation: 10000 seasons, 876 games left, top Cup: CAR 39%, COL 18%, MIN 10%
 Futures odds: Cup 32, conference 32, division 16, playoffs 21, points 22
 Player projections: 736 skaters
 Goalie projections: 74 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
-  history: MoneyPuck xG for 2026: 14,045 player-games
+  history: MoneyPuck xG for 2026: 14,198 player-games
   history: game-by-game files for 734 players (3 seasons)
   archive: 7 past dates published (2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04)
 Best picks record: 571 graded, 147 won, -12.90 units
