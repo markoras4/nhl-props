@@ -1,5 +1,5 @@
 Season 2026-2027. Fetching schedule from 2026-12-06 ...
-  51 upcoming games over 7 days
+  50 upcoming games over 7 days
 Fetching MoneyPuck season summaries ...
   seasons loaded: skaters [2021, 2022, 2023, 2024, 2025, 2026], teams [2021, 2022, 2023, 2024, 2025, 2026]
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
@@ -9,11 +9,11 @@ Fetching 735 skaters and 74 goalies (careers + game logs) ...
 Fetching 475 recent box scores (hits, blocks) ...
 News: 127 injuries, likely starters for 19 games (+20 backup reports), line combinations for 32/32 teams, game-day lineups for 12 teams (2026-12-06, updated 2026-12-06T18:50:00.676Z)
   shot maps: 475 games, 53889 attempts
-Model built: 51 games, 735 skaters (569 expected to play)
+Model built: 50 games, 735 skaters (571 expected to play)
 Odds: bookmaker prices for 8 games, 284 players
-Odds: sharp-book prices for 3 games, 165 player markets
-  Stoiximan sync: 9 games, 1876 player prices (last push 2026-12-06T20:19:52.836747+00:00, pre); unmatched: Ο. Μπέκ, Τζέικ Έβανς
-  manual odds: 1277 player prices added
+Odds: sharp-book prices for 4 games, 212 player markets
+  Stoiximan sync: 8 games, 1558 player prices (last push 2026-12-06T20:19:52.836747+00:00, pre); unmatched: Ο. Μπέκ, Τζέικ Έβανς
+  manual odds: 959 player prices added
 Public betting: splits for 8 games
   season simulation: 10000 seasons, 869 games left, top Cup: CAR 40%, COL 18%, MIN 10%
 Futures odds: Cup 32, conference 32, division 0, playoffs 27, points 28
