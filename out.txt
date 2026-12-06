@@ -1,0 +1,826 @@
+{
+ "2026-12-06-sjs-pit": [
+  [
+   "2026-12-06-sjs-pit_0.jpg",
+   "File:Macklin Celebrini San Jose Sharks Practice 2 Oct 2026 01.jpg",
+   "CC BY-SA 4.0",
+   4907,
+   "2026-10-02"
+  ],
+  [
+   "2026-12-06-sjs-pit_1.jpg",
+   "File:Sidney Crosby 2018-12-19 2.jpg",
+   "CC BY-SA 4.0",
+   4482,
+   "2018-12-19"
+  ],
+  [
+   "2026-12-06-sjs-pit_2.jpg",
+   "File:Sidney Crosby 2018-12-19 4.jpg",
+   "CC BY-SA 4.0",
+   4797,
+   "2018-12-19"
+  ],
+  [
+   "2026-12-06-sjs-pit_3.jpg",
+   "File:Sidney Crosby (27596105842).jpg",
+   "CC BY 2.0",
+   3456,
+   "2016-06-15"
+  ],
+  [
+   "2026-12-06-sjs-pit_4.jpg",
+   "File:Sidney Crosby (4457964794).jpg",
+   "CC BY 2.0",
+   3264,
+   "2010-03-18"
+  ],
+  [
+   "2026-12-06-sjs-pit_5.jpg",
+   "File:Rakell Joseph Warmup.jpg",
+   "CC0",
+   1883,
+   "2023-11-09"
+  ],
+  [
+   "2026-12-06-sjs-pit_6.jpg",
+   "File:Kris Letang 2019-01-06 1.jpg",
+   "CC BY-SA 4.0",
+   4978,
+   "2019-01-06"
+  ],
+  [
+   "2026-12-06-sjs-pit_7.jpg",
+   "File:Kris Letang 2018-12-19 1.jpg",
+   "CC BY-SA 4.0",
+   4039,
+   "2018-12-19"
+  ],
+  [
+   "2026-12-06-sjs-pit_8.jpg",
+   "File:Kris Letang 2017-12-09.jpg",
+   "CC BY-SA 4.0",
+   4793,
+   "2017-12-09"
+  ],
+  [
+   "2026-12-06-sjs-pit_9.jpg",
+   "File:Kris Letang 2017-12-09 17982.jpg",
+   "CC BY-SA 4.0",
+   4449,
+   "2017-12-09"
+  ],
+  [
+   "2026-12-06-sjs-pit_10.jpg",
+   "File:Consol Energy Center Panoramic2.jpg",
+   "CC BY-SA 3.0",
+   11556,
+   "2011-04-13"
+  ],
+  [
+   "2026-12-06-sjs-pit_11.jpg",
+   "File:Mario Lemieux with Civic Arena Ice 2010-10-07.JPG",
+   "CC BY-SA 3.0",
+   3648,
+   "2010-10-07"
+  ],
+  [
+   "2026-12-06-sjs-pit_12.jpg",
+   "File:PPG Paints Arena Scoreboard.jpg",
+   "CC BY-SA 4.0",
+   2000,
+   "2019-04-20"
+  ],
+  [
+   "2026-12-06-sjs-pit_13.jpg",
+   "File:Sidney Crosby 2018-03-03 19625.jpg",
+   "CC BY-SA 4.0",
+   3440,
+   "2018-03-03"
+  ],
+  [
+   "2026-12-06-sjs-pit_14.jpg",
+   "File:William Eklund 4 April 2026.jpg",
+   "CC BY-SA 4.0",
+   2850,
+   "2026-04-04"
+  ],
+  [
+   "2026-12-06-sjs-pit_15.jpg",
+   "File:William Eklund 4 April 2026 (cropped).jpg",
+   "CC BY-SA 4.0",
+   1846,
+   "2026-04-04"
+  ]
+ ],
+ "2026-12-06-nsh-stl": [
+  [
+   "2026-12-06-nsh-stl_0.jpg",
+   "File:Beale Street and Rufus Thomas Boulevard, Memphis, TN (53700619355).jpg",
+   "CC BY-SA 2.0",
+   3761,
+   "2023-07-25"
+  ],
+  [
+   "2026-12-06-nsh-stl_1.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Jared McCann and Robert Thomas (53492181961).jpg",
+   "CC BY-SA 2.0",
+   4036,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-06-nsh-stl_2.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Alexander Wennberg and Robert Thomas (53492182776).jpg",
+   "CC BY-SA 2.0",
+   3724,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-06-nsh-stl_3.jpg",
+   "File:Adam Larsson checking Robert Thomas.jpg",
+   "CC BY-SA 2.0",
+   4851,
+   "2022-12-20"
+  ],
+  [
+   "2026-12-06-nsh-stl_4.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Will Borgen, Oliver Bjorkstrand, Vince Dunn and Filip Forsberg (53307604116).jpg",
+   "CC BY-SA 2.0",
+   6475,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-06-nsh-stl_5.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Will Borgen, Vince Dunn and Filip Forsberg (53306740762).jpg",
+   "CC BY-SA 2.0",
+   4996,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-06-nsh-stl_6.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Will Borgen and Filip Forsberg (53307848873).jpg",
+   "CC BY-SA 2.0",
+   4176,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-06-nsh-stl_7.jpg",
+   "File:Vince Dunn and Filip Forsberg November 8, 2023.jpg",
+   "CC BY-SA 2.0",
+   4093,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-06-nsh-stl_8.jpg",
+   "File:Chicago Blackhawks vs. St. Louis Blues game on Dec. 3, 2011 at Scottrade Center in St. Louis 8496 (6458136309).jpg",
+   "CC BY 2.0",
+   3872,
+   "2011-12-03"
+  ],
+  [
+   "2026-12-06-nsh-stl_9.jpg",
+   "File:Chicago Blackhawks vs. St. Louis Blues game on Dec. 3, 2011 at Scottrade Center in St. Louis 8549 (6469923257).jpg",
+   "CC BY 2.0",
+   3581,
+   "2011-12-03"
+  ],
+  [
+   "2026-12-06-nsh-stl_10.jpg",
+   "File:Chicago Blackhawks vs. St. Louis Blues game on Dec. 3, 2011 at Scottrade Center in St. Louis 8527 (6469814223).jpg",
+   "CC BY 2.0",
+   3470,
+   "2011-12-03"
+  ],
+  [
+   "2026-12-06-nsh-stl_11.jpg",
+   "File:Chicago Blackhawks vs. St. Louis Blues game on Dec. 3, 2011 at Scottrade Center in St. Louis 8560 (6469940787).jpg",
+   "CC BY 2.0",
+   3387,
+   "2011-12-03"
+  ],
+  [
+   "2026-12-06-nsh-stl_12.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Yanni Gourde and Jordan Kyrou (53492487979).jpg",
+   "CC BY-SA 2.0",
+   3520,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-06-nsh-stl_13.jpg",
+   "File:Jordan Kyrou 2019.jpg",
+   "CC BY 2.0",
+   6016,
+   "2019-01-27"
+  ],
+  [
+   "2026-12-06-nsh-stl_14.jpg",
+   "File:Jordan Kyrou 2019 1.jpg",
+   "CC BY 2.0",
+   6016,
+   "2019-01-27"
+  ],
+  [
+   "2026-12-06-nsh-stl_15.jpg",
+   "File:Jordan Kyrou 2019 2.jpg",
+   "CC BY 2.0",
+   6016,
+   "2019-01-27"
+  ],
+  [
+   "2026-12-06-nsh-stl_16.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Colton Parayko (53492182736).jpg",
+   "CC BY-SA 2.0",
+   5877,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-06-nsh-stl_17.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Colton Parayko and Tom\u00e1\u0161 Tatar (53491325262).jpg",
+   "CC BY-SA 2.0",
+   5448,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-06-nsh-stl_18.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Jaden Schwartz and Colton Parayko (53492372173).jpg",
+   "CC BY-SA 2.0",
+   4315,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-06-nsh-stl_19.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Oliver Bjorkstrand and Colton Parayko (53491196831).jpg",
+   "CC BY-SA 2.0",
+   5256,
+   "2024-01-26"
+  ]
+ ],
+ "2026-12-06-ott-mtl": [
+  [
+   "2026-12-06-ott-mtl_0.jpg",
+   "File:Nick Suzuki and Jakub Dobe\u0161.jpg",
+   "CC BY-SA 2.0",
+   5314,
+   "2025-03-12"
+  ],
+  [
+   "2026-12-06-ott-mtl_1.jpg",
+   "File:Canadiens Capitals Hockey (51706740221).jpg",
+   "CC BY-SA 2.0",
+   6700,
+   "2021-11-24"
+  ],
+  [
+   "2026-12-06-ott-mtl_2.jpg",
+   "File:Canadiens Capitals Hockey (51707415014).jpg",
+   "CC BY-SA 2.0",
+   7343,
+   "2021-11-24"
+  ],
+  [
+   "2026-12-06-ott-mtl_3.jpg",
+   "File:Canadiens Capitals Hockey (51707418809).jpg",
+   "CC BY-SA 2.0",
+   7835,
+   "2021-11-24"
+  ],
+  [
+   "2026-12-06-ott-mtl_4.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Eeli Tolvanen, Will Borgen, Brady Tkachuk (53450732337).jpg",
+   "CC BY-SA 2.0",
+   5076,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-06-ott-mtl_5.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Jared McCann, Brady Tkachuk, Eeli Tolvanen and Will Borgen (53451657956).jpg",
+   "CC BY-SA 2.0",
+   6138,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-06-ott-mtl_6.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Joey Daccord, Jamie Oleksiak, Brian Dumoulin and Brady Tkachuk (53444441936).jpg",
+   "CC BY-SA 2.0",
+   4856,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-06-ott-mtl_7.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2023-03-09 - Brady Tkachuk and Oliver Bjorkstrand (52739047017).jpg",
+   "CC BY-SA 2.0",
+   6046,
+   "2023-03-09"
+  ],
+  [
+   "2026-12-06-ott-mtl_8.jpg",
+   "File:Charlie Lindgren, Montreal Canadiens 3, Ottawa Senators 4, Centre Bell, Montreal, Quebec (30033619526).jpg",
+   "CC BY-SA 2.0",
+   4000,
+   "2016-09-29"
+  ],
+  [
+   "2026-12-06-ott-mtl_9.jpg",
+   "File:Game Summary After First Period, Montreal Canadiens 3, Ottawa Senators 4, Centre Bell, Montreal, Quebec (30033597926).jpg",
+   "CC BY-SA 2.0",
+   4000,
+   "2016-09-29"
+  ],
+  [
+   "2026-12-06-ott-mtl_10.jpg",
+   "File:Mike Condon, Montreal Canadiens 3, Ottawa Senators 4, Centre Bell, Montreal, Quebec (29773480240).jpg",
+   "CC BY-SA 2.0",
+   4000,
+   "2016-09-29"
+  ],
+  [
+   "2026-12-06-ott-mtl_11.jpg",
+   "File:Montreal's Francophone MC for Hockey Game, Montreal Canadiens 3, Ottawa Senators 4, Centre Bell, Montreal, Quebec (29439836634).jpg",
+   "CC BY-SA 2.0",
+   4000,
+   "2016-09-29"
+  ],
+  [
+   "2026-12-06-ott-mtl_12.jpg",
+   "File:2023-05-09 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013092.jpg",
+   "CC BY-SA 4.0",
+   3451,
+   "2023-05-09"
+  ],
+  [
+   "2026-12-06-ott-mtl_13.jpg",
+   "File:2020-01-18 Ice hockey at the 2020 Winter Youth Olympics \u2013 Men's tournament \u2013 Preliminary round \u2013 USA vs. Finland (Martin Rulsch) 106.jpg",
+   "CC BY-SA 4.0",
+   4709,
+   "2020-01-18"
+  ],
+  [
+   "2026-12-06-ott-mtl_14.jpg",
+   "File:2020-01-18 Ice hockey at the 2020 Winter Youth Olympics \u2013 Men's tournament \u2013 Preliminary round \u2013 USA vs. Finland (Martin Rulsch) 135.jpg",
+   "CC BY-SA 4.0",
+   4089,
+   "2020-01-18"
+  ],
+  [
+   "2026-12-06-ott-mtl_15.jpg",
+   "File:2020-01-18 Ice hockey at the 2020 Winter Youth Olympics \u2013 Men's tournament \u2013 Preliminary round \u2013 USA vs. Finland (Martin Rulsch) 154.jpg",
+   "CC BY-SA 4.0",
+   4570,
+   "2020-01-18"
+  ],
+  [
+   "2026-12-06-ott-mtl_16.jpg",
+   "File:Wright slafkovsky 12 6 (52551461180).jpg",
+   "CC BY-SA 2.0",
+   4598,
+   "2022-12-06"
+  ]
+ ],
+ "2026-12-06-edm-chi": [
+  [
+   "2026-12-06-edm-chi_0.jpg",
+   "File:Hockey Jerseys in a store.jpg",
+   "CC BY 4.0",
+   3906,
+   "2024-04-21"
+  ],
+  [
+   "2026-12-06-edm-chi_1.jpg",
+   "File:Schultz grubauer 10 2 (53231249962).jpg",
+   "CC BY-SA 2.0",
+   6586,
+   "2023-10-02"
+  ],
+  [
+   "2026-12-06-edm-chi_2.jpg",
+   "File:Connor McDavid of the Edmonton Oilers.jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-06-edm-chi_3.jpg",
+   "File:Garnet Hathaway fights Connor McDavid.jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-06-edm-chi_4.jpg",
+   "File:Leon Draisaitl with the Bakersfield Condors.jpg",
+   "CC BY 4.0",
+   4070,
+   "2025-07-01"
+  ],
+  [
+   "2026-12-06-edm-chi_5.jpg",
+   "File:Jaden Schwartz and Leon Draisaitl.jpg",
+   "CC BY-SA 2.0",
+   5934,
+   "2023-03-18"
+  ],
+  [
+   "2026-12-06-edm-chi_6.jpg",
+   "File:Shore 10 2 (53232139738).jpg",
+   "CC BY-SA 2.0",
+   4802,
+   "2023-10-02"
+  ],
+  [
+   "2026-12-06-edm-chi_7.jpg",
+   "File:Miscellaneous - 2019202180602 2019-07-21 Champions for Charity - 1095 - AK8I4876.jpg",
+   "CC BY-SA 4.0",
+   5472,
+   "2019-07-21"
+  ],
+  [
+   "2026-12-06-edm-chi_8.jpg",
+   "File:Blackhawk Forward Marian Hossa's Gaming-Winning OT Goal Against the Dallas Stars United Center Chicago (IL) Sunday November 6, 2016 (30760243351).jpg",
+   "CC BY 2.0",
+   6000,
+   "2016-11-06"
+  ],
+  [
+   "2026-12-06-edm-chi_9.jpg",
+   "File:Chicago Blackhawks vs. Buffalo Sabres December 2024 01 (arena).jpg",
+   "CC BY-SA 4.0",
+   6000,
+   "Taken on 2"
+  ],
+  [
+   "2026-12-06-edm-chi_10.jpg",
+   "File:Chicago Blackhawks vs. Buffalo Sabres December 2024 02 (arena).jpg",
+   "CC BY-SA 4.0",
+   6000,
+   "Taken on 2"
+  ],
+  [
+   "2026-12-06-edm-chi_11.jpg",
+   "File:Chicago Blackhawks vs. Buffalo Sabres December 2024 03 (face-off).jpg",
+   "CC BY-SA 4.0",
+   6000,
+   "Taken on 2"
+  ],
+  [
+   "2026-12-06-edm-chi_12.jpg",
+   "File:Edmonton Oilers at Washington Capitals - February 2, 2022 - Joe Snively, Evan Bouchard and Evgeny Kuznetsov (51860180751).jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-06-edm-chi_13.jpg",
+   "File:Edmonton Oilers at Washington Capitals - February 2, 2022 - Joe Snively, Evan Bouchard and Evgeny Kuznetsov (51860180916).jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-06-edm-chi_14.jpg",
+   "File:Edmonton Oilers at Washington Capitals - February 2, 2022 - Joe Snively, Evan Bouchard and Evgeny Kuznetsov (51860514319).jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-06-edm-chi_15.jpg",
+   "File:Chicago Blackhawks vs. Buffalo Sabres December 2024 14 (face-off).jpg",
+   "CC BY-SA 4.0",
+   6000,
+   "Taken on 2"
+  ],
+  [
+   "2026-12-06-edm-chi_16.jpg",
+   "File:Chicago Blackhawks vs. Buffalo Sabres December 2024 15 (in-game action).jpg",
+   "CC BY-SA 4.0",
+   6000,
+   "Taken on 2"
+  ],
+  [
+   "2026-12-06-edm-chi_17.jpg",
+   "File:Chicago Blackhawks vs. Buffalo Sabres December 2024 16 (in-game action).jpg",
+   "CC BY-SA 4.0",
+   6000,
+   "Taken on 2"
+  ]
+ ],
+ "2026-12-06-wpg-ana": [
+  [
+   "2026-12-06-wpg-ana_0.jpg",
+   "File:Winnipeg Jets at Seattle Kraken - 2024-03-08 - Joey Daccord, Kyle Connor and Brian Dumoulin (53581308527).jpg",
+   "CC BY-SA 2.0",
+   5051,
+   "2024-03-08"
+  ],
+  [
+   "2026-12-06-wpg-ana_1.jpg",
+   "File:Winnipeg Jets at Seattle Kraken - 2024-03-08 - Joey Daccord, Adam Larsson. Brian Dumoulin and Kyle Connor (53582498674).jpg",
+   "CC BY-SA 2.0",
+   4672,
+   "2024-03-08"
+  ],
+  [
+   "2026-12-06-wpg-ana_2.jpg",
+   "File:Winnipeg Jets at Seattle Kraken - 2024-03-08 - Yanni Gourde, (53577594303).jpg",
+   "CC BY-SA 2.0",
+   3482,
+   "2024-03-08"
+  ],
+  [
+   "2026-12-06-wpg-ana_3.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Nic Dowd and Mark Scheifele (51832204797).jpg",
+   "CC BY-SA 2.0",
+   3510,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-06-wpg-ana_4.jpg",
+   "File:Winnipeg Jets at Seattle Kraken - 2024-03-08 - Mark Scheifele and Brandon Tanev (53577594268).jpg",
+   "CC BY-SA 2.0",
+   3877,
+   "2024-03-08"
+  ],
+  [
+   "2026-12-06-wpg-ana_5.jpg",
+   "File:7 Mark Scheifele Jersey.jpg",
+   "CC BY 2.0",
+   2896,
+   "2011-06-24"
+  ],
+  [
+   "2026-12-06-wpg-ana_6.jpg",
+   "File:7 Mark Scheifele Photo (5868731090).jpg",
+   "CC BY 2.0",
+   2896,
+   "2011-06-24"
+  ],
+  [
+   "2026-12-06-wpg-ana_7.jpg",
+   "File:Honda Center interior 2021.jpg",
+   "CC BY-SA 4.0",
+   3955,
+   "2021-11-26"
+  ],
+  [
+   "2026-12-06-wpg-ana_8.jpg",
+   "File:Zegras, Benoit, and Shattenkirk.jpg",
+   "CC BY-SA 4.0",
+   3024,
+   "2022-10-26"
+  ],
+  [
+   "2026-12-06-wpg-ana_9.jpg",
+   "File:'Johnny Five' keeps 9th CST members out of hot zone, Cal Guard pilot program tests robot for chemical, biological, radiological, nuclear response 151111-A-AB123-001.jpg",
+   "Public domain",
+   4928,
+   "Taken on 1"
+  ],
+  [
+   "2026-12-06-wpg-ana_10.jpg",
+   "File:Gourde terry during March 26, 2024 Anaheim Ducks at Seattle Kraken game (53615356519).jpg",
+   "CC BY-SA 2.0",
+   4912,
+   "2024-03-26"
+  ],
+  [
+   "2026-12-06-wpg-ana_11.jpg",
+   "File:Troy Terry in 2023 (1).jpg",
+   "CC BY-SA 2.0",
+   4245,
+   "2023-03-07"
+  ],
+  [
+   "2026-12-06-wpg-ana_12.jpg",
+   "File:Troy Terry and Vince Dunn.jpg",
+   "CC BY-SA 2.0",
+   3835,
+   "2023-03-07"
+  ],
+  [
+   "2026-12-06-wpg-ana_13.jpg",
+   "File:Ducks scrimmage 2024 - Gauthier, Cutter.jpg",
+   "CC BY-SA 4.0",
+   5184,
+   "2024-07-05"
+  ],
+  [
+   "2026-12-06-wpg-ana_14.jpg",
+   "File:Ducks scrimmage 2024 - Gauthier, Cutter (2).jpg",
+   "CC BY-SA 4.0",
+   5184,
+   "2024-07-05"
+  ],
+  [
+   "2026-12-06-wpg-ana_15.jpg",
+   "File:Ducks scrimmage 2024 - Gauthier, Cutter (3).jpg",
+   "CC BY-SA 4.0",
+   5184,
+   "2024-07-05"
+  ],
+  [
+   "2026-12-06-wpg-ana_16.jpg",
+   "File:Ducks scrimmage 2024 - Gauthier, Cutter (4).jpg",
+   "CC BY-SA 4.0",
+   5184,
+   "2024-07-05"
+  ],
+  [
+   "2026-12-06-wpg-ana_17.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Alexander Ovechkin, Josh Morrissey and Connor Hellebuyck (51833257858).jpg",
+   "CC BY-SA 2.0",
+   4019,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-06-wpg-ana_18.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Alexander Ovechkin (51833143791).jpg",
+   "CC BY-SA 2.0",
+   4030,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-06-wpg-ana_19.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Evgeny Kuznetsov and Josh Morrissey (51832206887).jpg",
+   "CC BY-SA 2.0",
+   5356,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-06-wpg-ana_20.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Tom Wilson and Josh Morrissey (51833139421).jpg",
+   "CC BY-SA 2.0",
+   4236,
+   "2022-01-18"
+  ]
+ ],
+ "2026-12-06-buf-sea": [
+  [
+   "2026-12-06-buf-sea_0.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Brandon Tanev and Jordan Eberle (52458847050).jpg",
+   "CC BY-SA 2.0",
+   4257,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_1.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Carson Soucy and Will Borgen (52458847385).jpg",
+   "CC BY-SA 2.0",
+   5200,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_2.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Will Borgen and Matty Beniers (52458663009).jpg",
+   "CC BY-SA 2.0",
+   5921,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_3.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Brandon Tanev and Casey Fitzgerald (52457875012).jpg",
+   "CC BY-SA 2.0",
+   3238,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_4.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Jaden Schwartz and Rasmus Dahlin (52457875392).jpg",
+   "CC BY-SA 2.0",
+   3888,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_5.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Rasmus Dahlin, Jordan Eberle, Matty Beniers, Jaden Schwartz and Eric Comrie (52458396886).jpg",
+   "CC BY-SA 2.0",
+   3054,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_6.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Rasmus Dahlin, Jordan Eberle, Eric Comrie and Casey Fitzgerald (52458926673).jpg",
+   "CC BY-SA 2.0",
+   4025,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_7.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Jaden Schwartz and Rasmus Dahlin (52458398866).jpg",
+   "CC BY-SA 2.0",
+   3844,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_8.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Jeff Skinner, Tage Thompson, Will Borgen and Andr\u00e9 Burakovsky (52458927128).jpg",
+   "CC BY-SA 2.0",
+   4207,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_9.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Adam Larsson, Jared McCann and Tage Thompson (52458929863).jpg",
+   "CC BY-SA 2.0",
+   3343,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_10.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Vince Dunn and Tage Thompson (52457873412).jpg",
+   "CC BY-SA 2.0",
+   3585,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_11.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Brandon Tanev Karson Kuhlman, Tage Thompson and Owen Power(52457874907).jpg",
+   "CC BY-SA 2.0",
+   3365,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_12.jpg",
+   "File:Arizona Coyotes at Seattle Kraken - 2023-04-06 - Matty Beniers and Barrett Hayton (52800892695).jpg",
+   "CC BY-SA 2.0",
+   5677,
+   "2023-04-06"
+  ],
+  [
+   "2026-12-06-buf-sea_13.jpg",
+   "File:Chicago Blackhawks at Seattle Kraken - April 8, 2023 - Matty Beniers (52805184954).jpg",
+   "CC BY-SA 2.0",
+   5043,
+   "2023-04-08"
+  ],
+  [
+   "2026-12-06-buf-sea_14.jpg",
+   "File:Chicago Blackhawks at Seattle Kraken - April 8, 2023 - Matty Beniers and Anders Bjork (52805375403).jpg",
+   "CC BY-SA 2.0",
+   5005,
+   "2023-04-08"
+  ],
+  [
+   "2026-12-06-buf-sea_15.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - April 1, 2023 - Matty Beniers (52788694091).jpg",
+   "CC BY-SA 2.0",
+   5674,
+   "2023-04-01"
+  ],
+  [
+   "2026-12-06-buf-sea_16.jpg",
+   "File:Kraken\u2013Canucks opening faceoff.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2026-02-28"
+  ],
+  [
+   "2026-12-06-buf-sea_17.jpg",
+   "File:Kraken\u2013Canucks warmups 2026-02-28.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2026-02-28"
+  ],
+  [
+   "2026-12-06-buf-sea_18.jpg",
+   "File:Climate Pledge Arena - view from center ice.jpg",
+   "CC BY-SA 4.0",
+   4076,
+   "2025-09-27"
+  ],
+  [
+   "2026-12-06-buf-sea_19.jpg",
+   "File:Climate Pledge Arena - view from terrace.jpg",
+   "CC BY-SA 4.0",
+   4080,
+   "2025-09-27"
+  ],
+  [
+   "2026-12-06-buf-sea_20.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Will Borgen and Alex Tuch bodyslam (52458846280).jpg",
+   "CC BY-SA 2.0",
+   4027,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_21.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Will Borgen and Alex Tuch bodyslam (52458662944).jpg",
+   "CC BY-SA 2.0",
+   2779,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_22.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Will Borgen and Alex Tuch bodyslam (52458927218).jpg",
+   "CC BY-SA 2.0",
+   2689,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-06-buf-sea_23.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Alex Tuch, Justin Schultz and Martin Jones (52458847885).jpg",
+   "CC BY-SA 2.0",
+   4107,
+   "2022-10-25"
+  ]
+ ]
+}
