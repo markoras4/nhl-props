@@ -15,7 +15,6 @@ Odds: sharp-book prices for 4 games, 216 player markets
   Stoiximan sync: 9 games, 1876 player prices (last push 2026-12-06T20:19:52.836747+00:00, pre); unmatched: Ο. Μπέκ, Τζέικ Έβανς
   manual odds: 1276 player prices added
 Public betting: splits for 8 games
-Public betting: saved 1 locked splits (241 this season)
   season simulation: 10000 seasons, 869 games left, top Cup: CAR 40%, COL 18%, MIN 10%
 Futures odds: Cup 32, conference 32, division 0, playoffs 27, points 28
 Player projections: 735 skaters
@@ -25,7 +24,7 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 14,416 player-games
   history: game-by-game files for 733 players (3 seasons)
   archive: 7 past dates published (2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05)
-Best picks record: 585 graded, 152 won, -3.62 units
+Best picks record: 587 graded, 152 won, -5.62 units
 Triage ledger: 237 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 2904 bets -19.0u, L 6134 bets -218.6u, F 4352 bets -244.6u
+Triage ledger: S 2920 bets -14.6u, L 6151 bets -230.4u, F 4360 bets -244.0u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-06.html
