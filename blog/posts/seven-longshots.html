@@ -1,0 +1,80 @@
+<p>On Tuesday night, Lars Eller scored for Florida. We had him on the best picks list at 9.50 to score. That one goal paid 8.5 units, and it turned our week from slightly down into 7 units up. It felt like the model had found something.</p>
+
+<p>Maybe it had. But that night is a good excuse to look at something most bettors never check in their own records: where the profit actually comes from. When we did it for our best picks, the answer was uncomfortable.</p>
+
+<h2>Two records inside one</h2>
+
+<p>From October 25 to December 5, the All tab of our best picks graded 585 bets. At one unit each, at the price when the pick locked, the total is <b>−3.6 units</b>. Close to flat, slightly down.</p>
+
+<p>Now split it. Thirty-nine of those picks were priced at 8.00 or longer, mostly depth forwards and defencemen to score a goal or pick up an assist. Seven of them came in. Those 39 bets are up <b>28.8 units</b>. The other 546 picks, everything from 1.44 favourites to 7.80 shots, are down <b>32.4 units</b>.</p>
+
+<div class="viz reveal"><h4>Where the units came from</h4><p>Best picks, All tab, October 25 to December 5. One unit per pick.</p>
+<svg viewBox="0 0 700 230" role="img" aria-label="Longshots up 28.8 units, all other picks down 32.4, total down 3.6">
+<line x1="40" y1="110" x2="680" y2="110" stroke="#22303f"/>
+<rect class="bar" x="110" y="38" width="120" height="72" rx="8" fill="#3ddc97"/>
+<rect class="bar" style="transform-origin:top;animation-delay:.15s" x="290" y="110" width="120" height="81" rx="8" fill="#e3a33b"/>
+<rect class="bar" style="transform-origin:top;animation-delay:.3s" x="470" y="110" width="120" height="9" rx="4" fill="#8796a8" opacity=".7"/>
+<g font-family="Oxanium,sans-serif" font-weight="800" font-size="20" fill="currentColor" text-anchor="middle"><text x="170" y="28">+28.8</text><text x="350" y="214">−32.4</text><text x="530" y="142">−3.6</text></g>
+<g font-family="Exo 2,sans-serif" font-size="13" fill="#8796a8" text-anchor="middle"><text x="170" y="132">39 picks at 8.00+</text><text x="350" y="100">546 other picks</text><text x="530" y="100">All 585 picks</text></g>
+</svg></div>
+
+<p>Put differently: about one pick in fifteen produced all of the profit, and seven winning tickets are the reason the record is not 32 units down. Take away just two of those seven wins and the longshots are still up about 11. Take away three and they are up about 2.</p>
+
+<p>This is not a quirk of our model. Any record that mixes short and long prices has the same shape, because the long prices carry most of the noise. And in player props, long prices are everywhere. In the closing prices the site has recorded for the most recent games, the median anytime goalscorer price was 6.00, almost two players in three were above 5.00, and nearly one in four was 8.00 or longer. A goalscorer bettor lives in longshot territory most nights without thinking of it that way.</p>
+
+<blockquote>Seven results decide the story of 585 bets. That is not a strategy. That is a coin with very few flips.</blockquote>
+
+<h2>Why longshots swing so hard</h2>
+
+<p>A bet at 1.70 that loses costs you one unit. A bet at 1.70 that wins pays you 0.7. The result moves your record by less than a unit either way, and after a few hundred of them the noise mostly cancels out.</p>
+
+<p>A bet at 10.00 is a different animal. It loses one unit nine times out of ten, then pays nine. Each one is a small lottery, and your record jumps every time one lands. The usual measure of that swing is the standard deviation of one bet, and it grows quickly with the price.</p>
+
+<div class="viz reveal"><h4>How much one bet can move your record</h4><p>Typical swing of a one-unit bet at a fair price, in units.</p>
+<svg viewBox="0 0 700 250" role="img" aria-label="Swing per bet grows from 0.84 units at 1.70 to 3.0 units at 10.00">
+<g font-family="Exo 2,sans-serif" font-size="13" fill="#8796a8"><text x="0" y="40">Odds 1.70</text><text x="0" y="85">Odds 2.50</text><text x="0" y="130">Odds 4.00</text><text x="0" y="175">Odds 6.00</text><text x="0" y="220">Odds 10.00</text></g>
+<g style="transform-origin:left;animation-name:growx">
+<rect class="bar" style="transform-origin:left;animation-name:growx" x="110" y="24" width="126" height="24" rx="6" fill="#8796a8"/>
+<rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.08s" x="110" y="69" width="183" height="24" rx="6" fill="#8796a8"/>
+<rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.16s" x="110" y="114" width="260" height="24" rx="6" fill="#8796a8"/>
+<rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.24s" x="110" y="159" width="336" height="24" rx="6" fill="#e3a33b" opacity=".8"/>
+<rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.32s" x="110" y="204" width="450" height="24" rx="6" fill="#e3a33b"/>
+</g>
+<g font-family="Oxanium,sans-serif" font-weight="800" font-size="15" fill="currentColor"><text x="246" y="41">0.84</text><text x="303" y="86">1.22</text><text x="380" y="131">1.73</text><text x="456" y="176">2.24</text><text x="570" y="221">3.00</text></g>
+<style>@keyframes growx{from{transform:scaleX(0)}}</style></svg></div>
+
+<p>The swing at 10.00 is about three and a half times the swing at 1.70. Because uncertainty shrinks with the square root of the number of bets, that means you need roughly <b>thirteen times as many bets</b> at 10.00 to know as much about your edge as you would at 1.70. Thirty-nine longshots tell you about as much as three bets at 1.70. Nobody would judge a strategy on three bets.</p>
+
+<h2>Lucky, skilled, or both?</h2>
+
+<p>Here is the honest way to look at those 39 picks. If the bookmakers' prices were exactly right, with their margin and all, we should have expected about <b>4.2</b> winners. Our model, which priced every one of them as value, expected about <b>5.9</b>. We got <b>7</b>.</p>
+
+<div class="viz reveal"><h4>How many of 39 longshots should win?</h4><p>Chance of each number of winners if every price had been exactly right. Green: seven or more, what actually happened.</p>
+<svg viewBox="0 0 700 220" role="img" aria-label="Distribution of winners among 39 longshots if prices were right; seven or more happens about 12 percent of the time">
+<line x1="50" y1="180" x2="670" y2="180" stroke="#22303f"/>
+<g fill="#8796a8" opacity=".6">
+<rect class="bar" x="60" y="172" width="40" height="8" rx="3"/><rect class="bar" x="116" y="140.5" width="40" height="39.5" rx="4"/><rect class="bar" x="172" y="88.6" width="40" height="91.4" rx="4"/><rect class="bar" x="228" y="42.6" width="40" height="137.4" rx="4"/><rect class="bar" x="284" y="30.1" width="40" height="149.9" rx="4"/><rect class="bar" x="340" y="52.8" width="40" height="127.2" rx="4"/><rect class="bar" x="396" y="92.3" width="40" height="87.7" rx="4"/></g>
+<g fill="#3ddc97"><rect class="bar" style="animation-delay:.2s" x="452" y="130.3" width="40" height="49.7" rx="4"/><rect class="bar" style="animation-delay:.2s" x="508" y="155.9" width="40" height="24.1" rx="4"/><rect class="bar" style="animation-delay:.2s" x="564" y="169.8" width="40" height="10.2" rx="3"/><rect class="bar" style="animation-delay:.2s" x="620" y="174.2" width="40" height="5.8" rx="3"/></g>
+<g font-family="Exo 2,sans-serif" font-size="12" fill="#8796a8" text-anchor="middle"><text x="80" y="198">0</text><text x="136" y="198">1</text><text x="192" y="198">2</text><text x="248" y="198">3</text><text x="304" y="198">4</text><text x="360" y="198">5</text><text x="416" y="198">6</text><text x="472" y="198" fill="#3ddc97" font-weight="700">7</text><text x="528" y="198">8</text><text x="584" y="198">9</text><text x="640" y="198">10+</text><text x="360" y="216">Winners out of 39</text></g>
+<g font-family="Oxanium,sans-serif" font-weight="800" font-size="12" fill="currentColor" text-anchor="middle"><text x="248" y="36">19%</text><text x="304" y="24">20%</text><text x="360" y="46">17%</text><text x="472" y="124">7%</text></g>
+</svg></div>
+
+<p>Seven or more winners would happen about <b>12%</b> of the time if the prices were right, and about <b>37%</b> of the time if our model was right. Both are perfectly ordinary outcomes. Seven wins is a little more comfortable for the model, but it does not come close to proving anything. In 40,000 replays of those same 39 bets, the longshots finished in the red about 55% of the time with fair prices, and still about 26% of the time with the model's own numbers.</p>
+
+<p>Now look at the other side. Over six weeks, the 546 shorter-priced picks were down as much as 50 units at their worst. The longshot group was never more than a unit below zero. If you only saw the overall line, you would think the record was steady. It was actually two very different records leaning on each other.</p>
+
+<h2>The mistake this protects you from</h2>
+
+<p>Most bettors, and most tipsters, judge a record by its bottom line. A profitable season looks like proof. But a bottom line built on a handful of big prices is the weakest kind of proof there is. Two more longshot winners, or two fewer, would have moved the same 585 picks by 17 to 19 units, with exactly the same thinking behind them.</p>
+
+<p>It cuts the other way too. Longshots are fun. The wins are memorable, they make good screenshots, and they make it easy to believe you have found an edge in a corner of the market. That is exactly where it is hardest to tell an edge from a few good nights, and where an overconfident model does the most damage, because a small mistake in a 10% chance is a big mistake in the price.</p>
+
+<h2>What to check in your own record</h2>
+<ul>
+<li><b>Split it by price.</b> Short favourites, middle prices and longshots behave so differently that a single total can hide the real picture.</li>
+<li><b>Count the wins that matter.</b> Ask how many results the profit depends on. If removing two or three wins flips the sign, you do not know much yet.</li>
+<li><b>Scale your patience to the price.</b> At long odds you need many times more bets before a record means anything.</li>
+<li><b>Keep stakes level.</b> Longshot runs are streaky by nature. Raising stakes after a big win, or chasing after a long dry spell, turns normal variance into real damage.</li>
+</ul>
+
+<p>Our record says the longshots have been good to us so far. It also says we would be fooling ourselves to believe it. Seven tickets are not a track record. They are seven tickets.</p>
