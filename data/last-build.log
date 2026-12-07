@@ -7,22 +7,21 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 734 skaters and 74 goalies (careers + game logs) ...
 Fetching 481 recent box scores (hits, blocks) ...
-News: 129 injuries, likely starters for 17 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 12 teams (2026-12-06, updated 2026-12-06T23:40:25.395Z)
-Shot maps: downloading play-by-play for 2 new games ...
+News: 105 injuries, likely starters for 28 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 12 teams (2026-12-06, updated 2026-12-06T23:40:25.395Z)
   shot maps: 481 games, 54598 attempts
 Model built: 49 games, 734 skaters (570 expected to play)
 Odds: bookmaker prices for 4 games, 140 players
 Odds: sharp-book prices for 0 games, 0 player markets
-  Stoiximan sync: 3 games, 0 player prices (last push 2026-12-06T20:19:52.836747+00:00, pre)
+  Stoiximan sync: 4 games, 1369 player prices (last push 2026-12-07T10:04:20.368623+00:00, manual); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
+  manual odds: 857 player prices added
 Public betting: splits for 4 games
   season simulation: 10000 seasons, 863 games left, top Cup: CAR 38%, COL 18%, MIN 11%
-Futures odds: Cup 32, conference 32, division 0, playoffs 19, points 20
+Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 20
 Player projections: 734 skaters
 Goalie projections: 74 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
-  history: MoneyPuck xG for 2026: 14,539 player-games
-  history: 2 box scores for hits/blocks (2026)
+  history: MoneyPuck xG for 2026: 14,601 player-games
   history: game-by-game files for 733 players (3 seasons)
   archive: 7 past dates published (2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06)
 Best picks record: 597 graded, 157 won, +8.96 units
