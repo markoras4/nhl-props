@@ -1,8 +1,6 @@
 {
-  "2026-12-06-sjs-pit": ["Macklin Celebrini Sharks", "Sidney Crosby Penguins", "Rickard Rakell Penguins", "Kris Letang", "PPG Paints Arena Penguins game", "William Eklund Sharks"],
-  "2026-12-06-nsh-stl": ["Robert Thomas Blues", "Filip Forsberg Predators", "Enterprise Center Blues game", "Jordan Kyrou", "Steven Stamkos Predators", "Colton Parayko"],
-  "2026-12-06-ott-mtl": ["Nick Suzuki Canadiens", "Brady Tkachuk Senators", "Bell Centre Canadiens game", "Lane Hutson", "Tim Stutzle Senators", "Juraj Slafkovsky"],
-  "2026-12-06-edm-chi": ["Connor McDavid Oilers", "Leon Draisaitl", "United Center Blackhawks game", "Frank Nazar Blackhawks", "Evan Bouchard Oilers", "Chicago Blackhawks hockey game"],
-  "2026-12-06-wpg-ana": ["Kyle Connor Jets", "Mark Scheifele", "Honda Center Ducks game", "Troy Terry Ducks", "Cutter Gauthier Ducks", "Josh Morrissey Jets"],
-  "2026-12-06-buf-sea": ["Buffalo Sabres at Seattle Kraken", "Rasmus Dahlin Sabres", "Tage Thompson Sabres", "Matty Beniers Kraken", "Climate Pledge Arena Kraken", "Alex Tuch Sabres"]
+  "2026-12-07-col-nyi": ["Cale Makar Avalanche", "Mathew Barzal Islanders", "Bo Horvat Islanders", "Martin Necas Avalanche", "Ilya Sorokin", "UBS Arena Islanders game"],
+  "2026-12-07-cbj-tbl": ["Jake Guentzel Lightning", "Brayden Point Lightning", "Zach Werenski Blue Jackets", "Andrei Vasilevskiy", "Amalie Arena Lightning game", "Adam Fantilli"],
+  "2026-12-07-njd-nyr": ["Jack Hughes Devils", "Nico Hischier Devils", "Mika Zibanejad Rangers", "Madison Square Garden Rangers game", "Devils Rangers hockey", "Alexis Lafreniere"],
+  "2026-12-07-wsh-van": ["Tom Wilson Capitals", "Dylan Strome Capitals", "Brock Boeser Canucks", "Rogers Arena Canucks game", "Quinn Hughes Canucks", "Capitals Canucks hockey"]
 }
