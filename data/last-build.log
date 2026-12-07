@@ -10,10 +10,10 @@ Fetching 481 recent box scores (hits, blocks) ...
 News: 128 injuries, likely starters for 26 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 4 teams (2026-12-07, updated 2026-12-07T17:04:56.459Z)
   shot maps: 481 games, 54598 attempts
 Model built: 49 games, 734 skaters (569 expected to play)
-Odds: bookmaker prices for 4 games, 139 players
-Odds: sharp-book prices for 4 games, 219 player markets
-  Stoiximan sync: 4 games, 1372 player prices (last push 2026-12-07T17:21:04.638722+00:00, pre); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
-  manual odds: 764 player prices added
+Odds: bookmaker prices for 5 games, 139 players
+Odds: sharp-book prices for 3 games, 156 player markets
+  Stoiximan sync: 4 games, 1371 player prices (last push 2026-12-07T17:37:03.651611+00:00, pre); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
+  manual odds: 773 player prices added
 Public betting: splits for 4 games
   season simulation: 10000 seasons, 863 games left, top Cup: CAR 38%, COL 18%, MIN 11%
 Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 31
