@@ -7,13 +7,12 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 734 skaters and 74 goalies (careers + game logs) ...
 Fetching 481 recent box scores (hits, blocks) ...
-News: 125 injuries, likely starters for 25 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 8 teams (2026-12-07, updated 2026-12-07T19:23:14.168Z)
-  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-07 -> HTTP 403)
+News: 125 injuries, likely starters for 25 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 6 teams (2026-12-07, updated 2026-12-07T21:44:19.717Z)
   shot maps: 481 games, 54598 attempts
 Model built: 48 games, 734 skaters (569 expected to play)
 Odds: bookmaker prices for 13 games, 459 players
 Odds: sharp-book prices for 3 games, 156 player markets
-  Stoiximan sync: 6 games, 1012 player prices (last push 2026-12-07T20:51:11.853761+00:00, hourly); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
+  Stoiximan sync: 7 games, 1012 player prices (last push 2026-12-07T21:52:11.987098+00:00, hourly); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
   manual odds: 569 player prices added
 Public betting: splits for 11 games
   season simulation: 10000 seasons, 863 games left, top Cup: CAR 38%, COL 18%, MIN 11%
@@ -29,4 +28,3 @@ Best picks record: 599 graded, 157 won, +6.96 units
 Triage ledger: 240 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 2974 bets -11.5u, L 6263 bets -214.5u, F 4428 bets -230.6u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-07.html
-Note: 2 downloads failed - see data/errors.log
