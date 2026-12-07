@@ -8,13 +8,11 @@ Fetching rosters for 32 teams ...
 Fetching 734 skaters and 74 goalies (careers + game logs) ...
 Fetching 482 recent box scores (hits, blocks) ...
 News: 125 injuries, likely starters for 25 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 6 teams (2026-12-07, updated 2026-12-07T21:44:19.717Z)
-  34 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-07 -> HTTP 403)
-Shot maps: downloading play-by-play for 1 new games ...
   shot maps: 482 games, 54725 attempts
 Model built: 48 games, 734 skaters (569 expected to play)
 Odds: bookmaker prices for 13 games, 459 players
 Odds: sharp-book prices for 3 games, 156 player markets
-  Stoiximan sync: 7 games, 1012 player prices (last push 2026-12-07T23:12:13.070112+00:00, pre); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
+  Stoiximan sync: 7 games, 1012 player prices (last push 2026-12-07T23:28:13.703295+00:00, pre); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
   manual odds: 569 player prices added
 Public betting: splits for 13 games
   season simulation: 10000 seasons, 862 games left, top Cup: CAR 38%, COL 18%, MIN 10%
@@ -24,11 +22,9 @@ Goalie projections: 74 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 14,601 player-games
-  history: 1 box scores for hits/blocks (2026)
   history: game-by-game files for 733 players (3 seasons)
   archive: 7 past dates published (2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06)
 Best picks record: 599 graded, 157 won, +6.96 units
 Triage ledger: 240 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 2974 bets -11.5u, L 6263 bets -214.5u, F 4428 bets -230.6u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-07.html
-Note: 34 downloads failed - see data/errors.log
