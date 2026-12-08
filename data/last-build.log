@@ -7,13 +7,13 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 736 skaters and 73 goalies (careers + game logs) ...
 Fetching 485 recent box scores (hits, blocks) ...
-News: 127 injuries, likely starters for 28 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 6 teams (2026-12-07, updated 2026-12-07T23:56:05.69Z)
+News: 127 injuries, likely starters for 28 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 2 teams (2026-12-08, updated 2026-12-08T14:02:09.628Z)
   shot maps: 485 games, 55062 attempts
-Model built: 50 games, 736 skaters (570 expected to play)
+Model built: 50 games, 736 skaters (573 expected to play)
 Odds: bookmaker prices for 10 games, 356 players
 Odds: sharp-book prices for 9 games, 292 player markets
-  Stoiximan sync: 10 games, 2561 player prices (last push 2026-12-08T13:38:31.093927+00:00, hourly); unmatched: Rory Kerins, Ο. Μπέκ, Τζέικ Έβανς
-  manual odds: 1269 player prices added
+  Stoiximan sync: 10 games, 2561 player prices (last push 2026-12-08T14:39:01.589636+00:00, hourly); unmatched: Rory Kerins, Ο. Μπέκ, Τζέικ Έβανς
+  manual odds: 1253 player prices added
 Public betting: splits for 10 games
   season simulation: 10000 seasons, 859 games left, top Cup: CAR 38%, COL 19%, MIN 10%
 Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 32
