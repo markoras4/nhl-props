@@ -1,6 +1,12 @@
 {
-  "2026-12-07-col-nyi": ["Cale Makar Avalanche", "Mathew Barzal Islanders", "Bo Horvat Islanders", "Martin Necas Avalanche", "Ilya Sorokin", "UBS Arena Islanders game"],
-  "2026-12-07-cbj-tbl": ["Jake Guentzel Lightning", "Brayden Point Lightning", "Zach Werenski Blue Jackets", "Andrei Vasilevskiy", "Amalie Arena Lightning game", "Adam Fantilli"],
-  "2026-12-07-njd-nyr": ["Jack Hughes Devils", "Nico Hischier Devils", "Mika Zibanejad Rangers", "Madison Square Garden Rangers game", "Devils Rangers hockey", "Alexis Lafreniere"],
-  "2026-12-07-wsh-van": ["Tom Wilson Capitals", "Dylan Strome Capitals", "Brock Boeser Canucks", "Rogers Arena Canucks game", "Quinn Hughes Canucks", "Capitals Canucks hockey"]
+  "2026-12-08-vgk-mtl": ["Jack Eichel Golden Knights", "Nick Suzuki Canadiens", "Cole Caufield Canadiens", "Bell Centre Canadiens game", "Shea Theodore Golden Knights", "Lane Hutson"],
+  "2026-12-08-ana-ott": ["Tim Stutzle Senators", "Brady Tkachuk Senators", "Canadian Tire Centre Senators game", "Cutter Gauthier Ducks", "Leo Carlsson Ducks", "Linus Ullmark Senators"],
+  "2026-12-08-bos-fla": ["Sam Reinhart Panthers", "Aleksander Barkov Panthers", "David Pastrnak Bruins", "Florida Panthers Boston Bruins", "Jeremy Swayman", "Matthew Tkachuk Panthers"],
+  "2026-12-08-nyr-car": ["Sebastian Aho Hurricanes", "Carolina Hurricanes game", "Mika Zibanejad Rangers", "Adam Fox Rangers", "Seth Jarvis Hurricanes", "Hurricanes Rangers"],
+  "2026-12-08-phi-wpg": ["Kyle Connor Jets", "Winnipeg Jets game", "Mark Scheifele Jets", "Travis Konecny Flyers", "Philadelphia Flyers game", "Josh Morrissey Jets"],
+  "2026-12-08-chi-pit": ["Sidney Crosby Penguins", "Evgeni Malkin Penguins", "PPG Paints Arena Penguins game", "Frank Nazar Blackhawks", "Rickard Rakell Penguins", "Erik Karlsson Penguins"],
+  "2026-12-08-col-stl": ["Robert Thomas Blues", "St. Louis Blues game", "Jordan Kyrou Blues", "Gabriel Landeskog Avalanche", "Martin Necas Avalanche", "Enterprise Center Blues"],
+  "2026-12-08-nsh-cgy": ["Roman Josi Predators", "Filip Forsberg Predators", "Calgary Flames game", "Scotiabank Saddledome Flames", "Juuse Saros", "Nazem Kadri Flames"],
+  "2026-12-08-edm-min": ["Connor McDavid Oilers", "Leon Draisaitl Oilers", "Kirill Kaprizov Wild", "Minnesota Wild game", "Evan Bouchard Oilers", "Wild Oilers hockey"],
+  "2026-12-08-sea-sjs": ["Macklin Celebrini Sharks", "Matty Beniers Kraken", "San Jose Sharks at Seattle Kraken", "Seattle Kraken game", "Will Smith Sharks", "Brandon Montour Kraken"]
 }
