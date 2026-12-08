@@ -1,5 +1,5 @@
 Season 2026-2027. Fetching schedule from 2026-12-07 ...
-  48 upcoming games over 7 days
+  47 upcoming games over 7 days
 Fetching MoneyPuck season summaries ...
   seasons loaded: skaters [2021, 2022, 2023, 2024, 2025, 2026], teams [2021, 2022, 2023, 2024, 2025, 2026]
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
@@ -7,14 +7,15 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 736 skaters and 73 goalies (careers + game logs) ...
 Fetching 482 recent box scores (hits, blocks) ...
-News: 125 injuries, likely starters for 25 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 6 teams (2026-12-07, updated 2026-12-07T23:56:05.69Z)
+News: 127 injuries, likely starters for 24 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 6 teams (2026-12-07, updated 2026-12-07T23:56:05.69Z)
   shot maps: 482 games, 54725 attempts
-Model built: 48 games, 736 skaters (571 expected to play)
-Odds: bookmaker prices for 11 games, 391 players
-Odds: sharp-book prices for 1 games, 61 player markets
-  Stoiximan sync: 7 games, 1012 player prices (last push 2026-12-08T00:37:10.349433+00:00, pre); unmatched: Anton Silayev, Dylan Duke, Nick Abruzzese, Κ. Μπράουν
-  manual odds: 843 player prices added
-Public betting: splits for 11 games
+Model built: 47 games, 736 skaters (569 expected to play)
+Odds: bookmaker prices for 10 games, 356 players
+Odds: sharp-book prices for 0 games, 0 player markets
+  Stoiximan sync: 6 games, 684 player prices (last push 2026-12-08T00:37:10.349433+00:00, pre); unmatched: Adam Fox, Alexis Lafreniere, Amadeus Lombardi, Anton Silayev, Arseniy Gritsyuk, Braden Schneider, Brenden Dillon, Brett Pesce
+  manual odds: 684 player prices added
+Public betting: splits for 10 games
+Public betting: saved 1 locked splits (249 this season)
   season simulation: 10000 seasons, 862 games left, top Cup: CAR 38%, COL 18%, MIN 10%
 Futures odds: Cup 32, conference 32, division 16, playoffs 25, points 25
 Player projections: 736 skaters
@@ -24,7 +25,7 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 14,601 player-games
   history: game-by-game files for 733 players (3 seasons)
   archive: 7 past dates published (2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06)
-Best picks record: 599 graded, 157 won, +6.96 units
+Best picks record: 601 graded, 158 won, +12.66 units
 Triage ledger: 240 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 2974 bets -11.5u, L 6263 bets -214.5u, F 4428 bets -230.6u
+Triage ledger: S 2986 bets -10.3u, L 6289 bets -219.6u, F 4438 bets -223.8u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-07.html
