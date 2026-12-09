@@ -5,28 +5,26 @@ Fetching MoneyPuck season summaries ...
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
   5280 league games
 Fetching rosters for 32 teams ...
-Fetching 736 skaters and 73 goalies (careers + game logs) ...
+Fetching 737 skaters and 73 goalies (careers + game logs) ...
 Fetching 485 recent box scores (hits, blocks) ...
-News: 105 injuries, likely starters for 19 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 20 teams (2026-12-08, updated 2026-12-08T21:26:59.717Z)
-  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-08 -> HTTP 403)
+News: 123 injuries, likely starters for 19 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 20 teams (2026-12-08, updated 2026-12-08T21:26:59.717Z)
   shot maps: 485 games, 55062 attempts
-Model built: 50 games, 736 skaters (567 expected to play)
+Model built: 50 games, 737 skaters (566 expected to play)
 Odds: bookmaker prices for 4 games, 142 players
 Odds: sharp-book prices for 1 games, 55 player markets
-  Stoiximan sync: 13 games, 2489 player prices (last push 2026-12-09T01:21:55.24035+00:00, pre); unmatched: Rory Kerins, Ο. Μπέκ, Τζέικ Έβανς
-  manual odds: 2349 player prices added
+  Stoiximan sync: 13 games, 2481 player prices (last push 2026-12-09T01:21:55.24035+00:00, pre); unmatched: Jani Nyman, Mika Zibanejad, Rory Kerins, Ο. Μπέκ, Τζέικ Έβανς
+  manual odds: 2341 player prices added
 Public betting: splits for 4 games
   season simulation: 10000 seasons, 859 games left, top Cup: CAR 38%, COL 19%, MIN 10%
 Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 32
-Player projections: 736 skaters
+Player projections: 737 skaters
 Goalie projections: 73 goalies
-  awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
+  awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Mika Zibanejad, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 14,721 player-games
-  history: game-by-game files for 734 players (3 seasons)
+  history: game-by-game files for 732 players (3 seasons)
   archive: 7 past dates published (2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07)
 Best picks record: 605 graded, 158 won, +8.66 units
 Triage ledger: 240 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 3009 bets -5.7u, L 6337 bets -224.2u, F 4466 bets -246.4u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-08.html
-Note: 2 downloads failed - see data/errors.log
