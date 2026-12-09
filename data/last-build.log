@@ -5,24 +5,23 @@ Fetching MoneyPuck season summaries ...
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
   5280 league games
 Fetching rosters for 32 teams ...
-Fetching 737 skaters and 73 goalies (careers + game logs) ...
+Fetching 738 skaters and 73 goalies (careers + game logs) ...
 Fetching 495 recent box scores (hits, blocks) ...
-News: 126 injuries, likely starters for 18 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 20 teams (2026-12-08, updated 2026-12-09T05:55:47.471Z)
-Shot maps: downloading play-by-play for 1 new games ...
+News: 127 injuries, likely starters for 29 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 20 teams (2026-12-08, updated 2026-12-09T05:55:47.471Z)
   shot maps: 495 games, 56211 attempts
-Model built: 51 games, 737 skaters (569 expected to play)
-Odds: bookmaker prices for 3 games, 106 players
-Odds: sharp-book prices for 3 games, 86 player markets
+Model built: 51 games, 738 skaters (568 expected to play)
+Odds: bookmaker prices for 7 games, 105 players
+Odds: sharp-book prices for 3 games, 168 player markets
   Stoiximan sync: 3 games, 0 player prices (last push 2026-12-09T01:21:55.24035+00:00, pre)
 Public betting: splits for 3 games
-  season simulation: 10000 seasons, 849 games left, top Cup: CAR 42%, COL 16%, NJD 9%
-Futures odds: Cup 32, conference 32, division 0, playoffs 12, points 13
-Player projections: 737 skaters
+  season simulation: 10000 seasons, 849 games left, top Cup: CAR 44%, COL 15%, NJD 8%
+Futures odds: Cup 32, conference 32, division 32, playoffs 30, points 32
+Player projections: 738 skaters
 Goalie projections: 73 goalies
-  awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Mika Zibanejad, Roger McQueen, Theo Lindstein
+  awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
-  history: MoneyPuck xG for 2026: 14,900 player-games
-  history: game-by-game files for 732 players (3 seasons)
+  history: MoneyPuck xG for 2026: 15,022 player-games
+  history: game-by-game files for 730 players (3 seasons)
   archive: 7 past dates published (2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08)
 Best picks record: 625 graded, 166 won, +18.07 units
 Triage ledger: 245 graded blocks bets: time to review whether blocks join the headline Solid record
