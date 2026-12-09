@@ -10,11 +10,12 @@ Fetching 485 recent box scores (hits, blocks) ...
 News: 105 injuries, likely starters for 19 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 20 teams (2026-12-08, updated 2026-12-08T21:26:59.717Z)
   shot maps: 485 games, 55062 attempts
 Model built: 50 games, 736 skaters (567 expected to play)
-Odds: bookmaker prices for 7 games, 249 players
-Odds: sharp-book prices for 3 games, 170 player markets
-  Stoiximan sync: 13 games, 2489 player prices (last push 2026-12-09T00:49:57.87654+00:00, close); unmatched: Rory Kerins, Ο. Μπέκ, Τζέικ Έβανς
-  manual odds: 1935 player prices added
-Public betting: splits for 7 games
+Odds: bookmaker prices for 4 games, 142 players
+Odds: sharp-book prices for 1 games, 54 player markets
+  Stoiximan sync: 13 games, 2489 player prices (last push 2026-12-09T01:05:59.145552+00:00, pre); unmatched: Rory Kerins, Ο. Μπέκ, Τζέικ Έβανς
+  manual odds: 2349 player prices added
+Public betting: splits for 4 games
+Public betting: saved 3 locked splits (258 this season)
   season simulation: 10000 seasons, 859 games left, top Cup: CAR 38%, COL 19%, MIN 10%
 Futures odds: Cup 32, conference 32, division 32, playoffs 31, points 32
 Player projections: 736 skaters
