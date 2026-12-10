@@ -1,13 +1,7 @@
 {
-  "2026-12-10-edm-buf": ["Connor McDavid Oilers", "Leon Draisaitl Oilers", "Rasmus Dahlin Sabres", "Tage Thompson Sabres", "KeyBank Center Sabres game", "Evan Bouchard Oilers"],
-  "2026-12-10-ana-mtl": ["Nick Suzuki Canadiens", "Lane Hutson Canadiens", "Bell Centre Canadiens game", "Cutter Gauthier Ducks", "Leo Carlsson Ducks", "Juraj Slafkovsky Canadiens"],
-  "2026-12-10-vgk-ott": ["Tim Stutzle Senators", "Brady Tkachuk Senators", "Jack Eichel Golden Knights", "Linus Ullmark Senators", "Canadian Tire Centre Senators game", "Mark Stone Golden Knights"],
-  "2026-12-10-bos-tbl": ["Jake Guentzel Lightning", "Andrei Vasilevskiy Lightning", "Brayden Point Lightning", "Jeremy Swayman Bruins", "Charlie McAvoy Bruins", "Amalie Arena Lightning game"],
-  "2026-12-10-pit-fla": ["Sam Reinhart Panthers", "Aleksander Barkov Panthers", "Sidney Crosby Penguins", "Evgeni Malkin Penguins", "Florida Panthers game", "Erik Karlsson Penguins"],
-  "2026-12-10-cgy-nyi": ["Bo Horvat Islanders", "Ilya Sorokin Islanders", "Mathew Barzal Islanders", "Mikael Backlund Flames", "Nazem Kadri Flames", "UBS Arena Islanders"],
-  "2026-12-10-min-cbj": ["Kirill Kaprizov Wild", "Zach Werenski Blue Jackets", "Nationwide Arena Blue Jackets game", "Matt Boldy Wild", "Joel Eriksson Ek Wild", "Columbus Blue Jackets game"],
-  "2026-12-10-chi-wpg": ["Kyle Connor Jets", "Mark Scheifele Jets", "Josh Morrissey Jets", "Winnipeg Jets game", "Frank Nazar Blackhawks", "Chicago Blackhawks game"],
-  "2026-12-10-stl-uta": ["Clayton Keller Utah", "Logan Cooley Utah", "Robert Thomas Blues", "Jordan Binnington Blues", "Delta Center Utah hockey", "Dylan Guenther Utah"],
-  "2026-12-10-nsh-van": ["Quinn Hughes Canucks", "Brock Boeser Canucks", "Roman Josi Predators", "Filip Forsberg Predators", "Rogers Arena Canucks game", "Steven Stamkos Predators"],
-  "2026-12-10-wsh-sea": ["Alex Ovechkin Capitals", "Matty Beniers Kraken", "Washington Capitals at Seattle Kraken", "Tom Wilson Capitals", "Jordan Eberle Kraken", "Dylan Strome Capitals"]
+  "2026-12-10-vgk-ott": ["Ottawa Senators game", "Drake Batherson", "Thomas Chabot", "Vegas Golden Knights game", "Tomas Hertl Golden Knights", "Shea Theodore"],
+  "2026-12-10-bos-tbl": ["Tampa Bay Lightning game", "Victor Hedman", "Nikita Kucherov", "David Pastrnak", "Boston Bruins game", "Brad Marchand Bruins"],
+  "2026-12-10-chi-wpg": ["Winnipeg Jets hockey", "Kyle Connor", "Nikolaj Ehlers Jets", "Chicago Blackhawks hockey", "Connor Bedard", "Canada Life Centre hockey"],
+  "2026-12-10-stl-uta": ["Utah Hockey Club", "Utah Mammoth", "Clayton Keller", "St. Louis Blues hockey", "Jordan Kyrou Blues", "Dylan Holloway"],
+  "2026-12-10-cgy-nyi": ["New York Islanders hockey", "Mathew Barzal", "Noah Dobson Islanders", "Calgary Flames hockey", "Rasmus Andersson Flames", "Scotiabank Saddledome"]
 }
