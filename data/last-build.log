@@ -7,22 +7,22 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 734 skaters and 73 goalies (careers + game logs) ...
 Fetching 509 recent box scores (hits, blocks) ...
-News: 109 injuries, likely starters for 23 games (+34 backup reports), line combinations for 32/32 teams, game-day lineups for 8 teams (2026-12-11, updated 2026-12-11T18:05:51.701Z)
+News: 109 injuries, likely starters for 23 games (+34 backup reports), line combinations for 32/32 teams, game-day lineups for 10 teams (2026-12-11, updated 2026-12-11T18:32:48.33Z)
   shot maps: 509 games, 57762 attempts
-Model built: 49 games, 734 skaters (568 expected to play)
-Odds: bookmaker prices for 9 games, 140 players
+Model built: 49 games, 734 skaters (569 expected to play)
+Odds: bookmaker prices for 17 games, 140 players
 Odds: sharp-book prices for 4 games, 224 player markets
-  Stoiximan sync: 6 games, 1392 player prices (last push 2026-12-11T17:43:21.881906+00:00, hourly); unmatched: Rory Kerins
-  manual odds: 761 player prices added
+  Stoiximan sync: 6 games, 1379 player prices (last push 2026-12-11T17:43:21.881906+00:00, hourly); unmatched: Braden Schneider, Oliver Bonk, Rory Kerins
+  manual odds: 748 player prices added
 Public betting: splits for 4 games
   season simulation: 10000 seasons, 835 games left, top Cup: CAR 42%, COL 17%, NJD 9%
 Futures odds: Cup 32, conference 32, division 32, playoffs 25, points 32
 Player projections: 734 skaters
 Goalie projections: 73 goalies
-  awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
+  awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Oliver Bonk, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 15,442 player-games
-  history: game-by-game files for 730 players (3 seasons)
+  history: game-by-game files for 729 players (3 seasons)
   archive: 7 past dates published (2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10)
 Best picks record: 653 graded, 171 won, +7.43 units
 Triage ledger: 246 graded blocks bets: time to review whether blocks join the headline Solid record
