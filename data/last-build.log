@@ -7,15 +7,15 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 734 skaters and 72 goalies (careers + game logs) ...
 Fetching 513 recent box scores (hits, blocks) ...
-News: 121 injuries, likely starters for 32 games (+34 backup reports), line combinations for 32/32 teams, game-day lineups for 8 teams (2026-12-12, updated 2026-12-12T14:20:11.167Z)
+News: 121 injuries, likely starters for 31 games (+34 backup reports), line combinations for 32/32 teams, game-day lineups for 8 teams (2026-12-12, updated 2026-12-12T14:20:11.167Z)
   shot maps: 513 games, 58234 attempts
 Model built: 53 games, 734 skaters (571 expected to play)
-Odds: bookmaker prices for 13 games, 455 players
+Odds: bookmaker prices for 13 games, 457 players
 Odds: sharp-book prices for 13 games, 635 player markets
   Stoiximan sync: 4 games, 0 player prices (last push 2026-12-11T19:45:28.310309+00:00, hourly)
 Public betting: splits for 13 games
   season simulation: 10000 seasons, 831 games left, top Cup: CAR 42%, COL 16%, NJD 9%
-Futures odds: Cup 32, conference 32, division 32, playoffs 18, points 24
+Futures odds: Cup 32, conference 32, division 32, playoffs 24, points 32
 Player projections: 734 skaters
 Goalie projections: 72 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Oliver Bonk, Roger McQueen, Theo Lindstein
