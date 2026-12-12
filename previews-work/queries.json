@@ -1,6 +1,106 @@
 {
-  "2026-12-11-nyr-det": ["Detroit Red Wings hockey", "Dylan Larkin", "Lucas Raymond", "Moritz Seider", "New York Rangers hockey", "Mika Zibanejad"],
-  "2026-12-11-cgy-phi": ["Philadelphia Flyers hockey", "Travis Konecny", "Owen Tippett", "Calgary Flames hockey", "Nazem Kadri", "Jonathan Huberdeau"],
-  "2026-12-11-nyi-car": ["Carolina Hurricanes hockey", "Sebastian Aho", "Seth Jarvis", "New York Islanders hockey", "Bo Horvat", "Ilya Sorokin"],
-  "2026-12-11-lak-sjs": ["San Jose Sharks hockey", "Macklin Celebrini", "William Eklund", "Los Angeles Kings hockey", "Adrian Kempe", "Quinton Byfield"]
+ "2026-12-12-njd-bos": [
+  "Jack Hughes Devils",
+  "Nico Hischier",
+  "Connor Hellebuyck",
+  "Charlie McAvoy Bruins",
+  "Jeremy Swayman",
+  "Pavel Zacha Bruins"
+ ],
+ "2026-12-12-mtl-cbj": [
+  "Zach Werenski Blue Jackets",
+  "Adam Fantilli",
+  "Charlie Coyle",
+  "Nick Suzuki Canadiens",
+  "Lane Hutson",
+  "Dylan Larkin"
+ ],
+ "2026-12-12-pit-tbl": [
+  "Jake Guentzel Lightning",
+  "Andrei Vasilevskiy",
+  "Brayden Point",
+  "Evgeni Malkin Penguins",
+  "Sidney Crosby",
+  "Erik Karlsson Penguins"
+ ],
+ "2026-12-12-wpg-min": [
+  "Kirill Kaprizov",
+  "Quinn Hughes",
+  "Jesper Wallstedt",
+  "Kyle Connor",
+  "Mark Scheifele",
+  "Stuart Skinner"
+ ],
+ "2026-12-12-ana-buf": [
+  "Cutter Gauthier",
+  "Leo Carlsson",
+  "Mikael Granlund",
+  "Tage Thompson",
+  "Rasmus Dahlin",
+  "Ukko-Pekka Luukkonen"
+ ],
+ "2026-12-12-vgk-tor": [
+  "Jack Eichel",
+  "Mitch Marner",
+  "Adin Hill",
+  "Auston Matthews",
+  "William Nylander",
+  "Anthony Stolarz"
+ ],
+ "2026-12-12-edm-ott": [
+  "Connor McDavid Oilers",
+  "Leon Draisaitl",
+  "Evan Bouchard",
+  "Linus Ullmark Senators",
+  "Tim St\u00fctzle",
+  "Jake Sanderson"
+ ],
+ "2026-12-12-fla-det": [
+  "Matthew Tkachuk Panthers",
+  "Brady Tkachuk",
+  "Sam Reinhart",
+  "Lucas Raymond Red Wings",
+  "Moritz Seider",
+  "Alex DeBrincat Red Wings"
+ ],
+ "2026-12-12-uta-chi": [
+  "Clayton Keller",
+  "Logan Cooley",
+  "Vincent Trocheck",
+  "MacKenzie Weegar",
+  "Frank Nazar Blackhawks",
+  "Spencer Knight Blackhawks"
+ ],
+ "2026-12-12-stl-dal": [
+  "Jake Oettinger",
+  "Mikko Rantanen",
+  "Jason Robertson Stars",
+  "Robert Thomas Blues",
+  "Joel Hofer",
+  "Miro Heiskanen"
+ ],
+ "2026-12-12-wsh-col": [
+  "Cale Makar",
+  "Alex Ovechkin",
+  "Cole Hutson",
+  "Brock Nelson Avalanche",
+  "Alex Tuch",
+  "Martin Necas"
+ ],
+ "2026-12-12-van-lak": [
+  "Artemi Panarin",
+  "Adrian Kempe",
+  "Drew Doughty",
+  "Brock Boeser",
+  "Filip Hronek",
+  "Alex Laferriere"
+ ],
+ "2026-12-12-nsh-sea": [
+  "Filip Forsberg",
+  "Roman Josi",
+  "Juuse Saros",
+  "Steven Stamkos Predators",
+  "Matty Beniers",
+  "Brandon Montour"
+ ]
 }
