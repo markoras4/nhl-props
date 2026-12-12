@@ -1,0 +1,1827 @@
+{
+ "2026-12-12-njd-bos": [
+  [
+   "2026-12-12-njd-bos_0.jpg",
+   "File:New Jersey Devils at Seattle Kraken - 2023-12-07 - Vince Dunn and Jesper Bratt (53384406596).jpg",
+   "CC BY-SA 2.0",
+   4692,
+   "2023-12-07"
+  ],
+  [
+   "2026-12-12-njd-bos_1.jpg",
+   "File:New Jersey Devils at Seattle Kraken - 2023-12-07 - Jack Hughes and V\u00edtek Van\u011b\u010dek (53384406596) (cropped).jpg",
+   "CC BY-SA 2.0",
+   1881,
+   "2023-12-07"
+  ],
+  [
+   "2026-12-12-njd-bos_2.jpg",
+   "File:New Jersey Devils at Seattle Kraken - 2023-12-07 - Akira Schmid and Nico Hischier (53383206547).jpg",
+   "CC BY-SA 2.0",
+   5464,
+   "2023-12-07"
+  ],
+  [
+   "2026-12-12-njd-bos_3.jpg",
+   "File:New Jersey Devils at Seattle Kraken - 2023-12-07 - Nico Hischier and Akira Schmid (53384842440).jpg",
+   "CC BY-SA 2.0",
+   6905,
+   "2023-12-07"
+  ],
+  [
+   "2026-12-12-njd-bos_4.jpg",
+   "File:Nico Hischier scoring game winner vs Washington Capitals on Jan 2 2022.jpg",
+   "CC BY-SA 2.0",
+   4655,
+   "2022-01-02"
+  ],
+  [
+   "2026-12-12-njd-bos_5.jpg",
+   "File:2017 NHL Entry Draft (34703419283).jpg",
+   "CC BY-SA 2.0",
+   3264,
+   "2017-06-23"
+  ],
+  [
+   "2026-12-12-njd-bos_6.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Alexander Ovechkin, Josh Morrissey and Connor Hellebuyck (51833257858).jpg",
+   "CC BY-SA 2.0",
+   4019,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-12-njd-bos_7.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Alexander Ovechkin, Logan Stanley and Connor Hellebuyck (51833878645).jpg",
+   "CC BY-SA 2.0",
+   4051,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-12-njd-bos_8.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Aliaksei Protas, Dylan Samberg and Connor Hellebuyck (51833883190).jpg",
+   "CC BY-SA 2.0",
+   4533,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-12-njd-bos_9.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Aliaksei Protas, Logan Stanley and Connor Hellebuyck (51832201982).jpg",
+   "CC BY-SA 2.0",
+   4400,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-12-njd-bos_10.jpg",
+   "File:McAvoy.jpg",
+   "CC BY-SA 4.0",
+   3098,
+   "2017-04-23"
+  ],
+  [
+   "2026-12-12-njd-bos_11.jpg",
+   "File:Larsson swayman 2 23-2 (52709444625).jpg",
+   "CC BY-SA 2.0",
+   6672,
+   "2023-02-23"
+  ],
+  [
+   "2026-12-12-njd-bos_12.jpg",
+   "File:P20260224DT-3002.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-njd-bos_13.jpg",
+   "File:V20260224EH-2144.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-njd-bos_14.jpg",
+   "File:Wennberg 2 23 (52709083257).jpg",
+   "CC BY-SA 2.0",
+   6960,
+   "2023-02-23"
+  ]
+ ],
+ "2026-12-12-mtl-cbj": [
+  [
+   "2026-12-12-mtl-cbj_0.jpg",
+   "File:Columbus Blue Jackets at Seattle Kraken - 2024-01-28 - Alexander Wennberg, Andr\u00e9 Burakovsky, Erik Gudbranson and Daniil Tarasov (53498216381).jpg",
+   "CC BY-SA 2.0",
+   4831,
+   "2024-01-28"
+  ],
+  [
+   "2026-12-12-mtl-cbj_1.jpg",
+   "File:Columbus Blue Jackets at Seattle Kraken - 2024-01-28 - Brandon Tanev and Zach Werenski (53496790100).jpg",
+   "CC BY-SA 2.0",
+   4647,
+   "2024-01-28"
+  ],
+  [
+   "2026-12-12-mtl-cbj_2.jpg",
+   "File:Columbus Blue Jackets at Seattle Kraken - 2024-01-28 - Daniil Tarasov (53496668379).jpg",
+   "CC BY-SA 2.0",
+   5758,
+   "2024-01-28"
+  ],
+  [
+   "2026-12-12-mtl-cbj_3.jpg",
+   "File:Columbus Blue Jackets at Seattle Kraken - 2024-01-28 - Eeli Tolvanen and Zach Werenski (53498637055).jpg",
+   "CC BY-SA 2.0",
+   5255,
+   "2024-01-28"
+  ],
+  [
+   "2026-12-12-mtl-cbj_4.jpg",
+   "File:Columbus Blue Jackets at Seattle Kraken - 2024-01-28 - Alexander Wennberg (53498216441).jpg",
+   "CC BY-SA 2.0",
+   5171,
+   "2024-01-28"
+  ],
+  [
+   "2026-12-12-mtl-cbj_5.jpg",
+   "File:Michigan at Wisconsin IMG 7855.jpg",
+   "CC BY 4.0",
+   4032,
+   "2022-12-02"
+  ],
+  [
+   "2026-12-12-mtl-cbj_6.jpg",
+   "File:Michigan at Wisconsin IMG 7856.jpg",
+   "CC BY 4.0",
+   4032,
+   "2022-12-02"
+  ],
+  [
+   "2026-12-12-mtl-cbj_7.jpg",
+   "File:Michigan at Wisconsin IMG 7857.jpg",
+   "CC BY 4.0",
+   4032,
+   "2022-12-02"
+  ],
+  [
+   "2026-12-12-mtl-cbj_8.jpg",
+   "File:Devan Dubnyk, Charlie Coyle & Eric Staal at Minnesota Wild open practice at Tria Rink in St Paul, MN.jpg",
+   "CC BY-SA 2.0",
+   4556,
+   "2019-01-18"
+  ],
+  [
+   "2026-12-12-mtl-cbj_9.jpg",
+   "File:Charlie's County Market - panoramio.jpg",
+   "CC BY 3.0",
+   4599,
+   "Taken on 4"
+  ],
+  [
+   "2026-12-12-mtl-cbj_10.jpg",
+   "File:Charlie's Food Concessions - panoramio.jpg",
+   "CC BY 3.0",
+   4000,
+   "Taken on 2"
+  ],
+  [
+   "2026-12-12-mtl-cbj_11.jpg",
+   "File:Charlie Shortino's 2012 Christmas Lights - panoramio.jpg",
+   "CC BY 3.0",
+   4608,
+   "Taken on 2"
+  ],
+  [
+   "2026-12-12-mtl-cbj_12.jpg",
+   "File:Nick Suzuki and Jakub Dobe\u0161.jpg",
+   "CC BY-SA 2.0",
+   5314,
+   "2025-03-12"
+  ],
+  [
+   "2026-12-12-mtl-cbj_13.jpg",
+   "File:Canadiens Capitals Hockey (51706740221).jpg",
+   "CC BY-SA 2.0",
+   6700,
+   "2021-11-24"
+  ],
+  [
+   "2026-12-12-mtl-cbj_14.jpg",
+   "File:Canadiens Capitals Hockey (51707415014).jpg",
+   "CC BY-SA 2.0",
+   7343,
+   "2021-11-24"
+  ],
+  [
+   "2026-12-12-mtl-cbj_15.jpg",
+   "File:Canadiens Capitals Hockey (51707418809).jpg",
+   "CC BY-SA 2.0",
+   7835,
+   "2021-11-24"
+  ],
+  [
+   "2026-12-12-mtl-cbj_16.jpg",
+   "File:2023-05-09 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013092.jpg",
+   "CC BY-SA 4.0",
+   3451,
+   "2023-05-09"
+  ],
+  [
+   "2026-12-12-mtl-cbj_17.jpg",
+   "File:2020-01-18 Ice hockey at the 2020 Winter Youth Olympics \u2013 Men's tournament \u2013 Preliminary round \u2013 USA vs. Finland (Martin Rulsch) 106.jpg",
+   "CC BY-SA 4.0",
+   4709,
+   "2020-01-18"
+  ],
+  [
+   "2026-12-12-mtl-cbj_18.jpg",
+   "File:2020-01-18 Ice hockey at the 2020 Winter Youth Olympics \u2013 Men's tournament \u2013 Preliminary round \u2013 USA vs. Finland (Martin Rulsch) 135.jpg",
+   "CC BY-SA 4.0",
+   4089,
+   "2020-01-18"
+  ],
+  [
+   "2026-12-12-mtl-cbj_19.jpg",
+   "File:2020-01-18 Ice hockey at the 2020 Winter Youth Olympics \u2013 Men's tournament \u2013 Preliminary round \u2013 USA vs. Finland (Martin Rulsch) 154.jpg",
+   "CC BY-SA 4.0",
+   4570,
+   "2020-01-18"
+  ],
+  [
+   "2026-12-12-mtl-cbj_20.jpg",
+   "File:Blackhawks-Red Wings 20180125 204725(0).jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2018-01-25"
+  ],
+  [
+   "2026-12-12-mtl-cbj_21.jpg",
+   "File:Chicago Blackhawks at Detroit Red Wings 20180125 203020.jpg",
+   "CC BY 4.0",
+   5952,
+   "2018-01-25"
+  ],
+  [
+   "2026-12-12-mtl-cbj_22.jpg",
+   "File:Chicago Blackhawks at Detroit Red Wings 20180125 203521.jpg",
+   "CC BY 4.0",
+   4032,
+   "2018-01-25"
+  ],
+  [
+   "2026-12-12-mtl-cbj_23.jpg",
+   "File:Chicago Blackhawks at Detroit Red Wings 20180125 203527.jpg",
+   "CC BY 4.0",
+   4032,
+   "2018-01-25"
+  ]
+ ],
+ "2026-12-12-pit-tbl": [
+  [
+   "2026-12-12-pit-tbl_0.jpg",
+   "File:Lightning vs Canucks (25210897237).jpg",
+   "CC BY-SA 2.0",
+   4185,
+   "2018-02-03"
+  ],
+  [
+   "2026-12-12-pit-tbl_1.jpg",
+   "File:Syracuse Crunch vs. Utica Comets - November 22, 2014 (15838972256).jpg",
+   "CC BY-SA 2.0",
+   3264,
+   "2014-11-22"
+  ],
+  [
+   "2026-12-12-pit-tbl_2.jpg",
+   "File:Syracuse Crunch vs. Utica Comets - November 22, 2014 (15862843491).jpg",
+   "CC BY-SA 2.0",
+   3264,
+   "2014-11-22"
+  ],
+  [
+   "2026-12-12-pit-tbl_3.jpg",
+   "File:Syracuse Crunch vs. Utica Comets - November 22, 2014 (15862847521).jpg",
+   "CC BY-SA 2.0",
+   3264,
+   "2014-11-22"
+  ],
+  [
+   "2026-12-12-pit-tbl_4.jpg",
+   "File:Brayden Matthews - High Point.jpg",
+   "CC BY 4.0",
+   4661,
+   "2026-05-10"
+  ],
+  [
+   "2026-12-12-pit-tbl_5.jpg",
+   "File:3d Recon Live-Fire Bounding Range (8686804).jpg",
+   "Public domain",
+   8192,
+   "Taken on 3"
+  ],
+  [
+   "2026-12-12-pit-tbl_6.jpg",
+   "File:Brayden Point.jpg",
+   "CC BY-SA 2.0",
+   4696,
+   "2014-01-15"
+  ],
+  [
+   "2026-12-12-pit-tbl_7.jpg",
+   "File:Pittsburgh Penguins at Seattle Kraken - 2024-02-29 - Evgeni Malkin (53562156009).jpg",
+   "CC BY-SA 2.0",
+   4835,
+   "2024-02-29"
+  ],
+  [
+   "2026-12-12-pit-tbl_8.jpg",
+   "File:Evgeni Malkin 2018-12-19 1.jpg",
+   "CC BY-SA 4.0",
+   4036,
+   "2018-12-19"
+  ],
+  [
+   "2026-12-12-pit-tbl_9.jpg",
+   "File:Evgeni Malkin 2017-12-07 1.jpg",
+   "CC BY-SA 4.0",
+   4651,
+   "2017-12-07"
+  ],
+  [
+   "2026-12-12-pit-tbl_10.jpg",
+   "File:Sidney Crosby and Evgeni Malkin 2017-10-04 16978 (2).jpg",
+   "CC BY-SA 4.0",
+   3420,
+   "2017-10-04"
+  ],
+  [
+   "2026-12-12-pit-tbl_11.jpg",
+   "File:Sidney Crosby 2018-12-19 2.jpg",
+   "CC BY-SA 4.0",
+   4482,
+   "2018-12-19"
+  ],
+  [
+   "2026-12-12-pit-tbl_12.jpg",
+   "File:Sidney Crosby 2018-12-19 4.jpg",
+   "CC BY-SA 4.0",
+   4797,
+   "2018-12-19"
+  ],
+  [
+   "2026-12-12-pit-tbl_13.jpg",
+   "File:Sidney Crosby (27596105842).jpg",
+   "CC BY 2.0",
+   3456,
+   "2016-06-15"
+  ],
+  [
+   "2026-12-12-pit-tbl_14.jpg",
+   "File:Sidney Crosby (4457964794).jpg",
+   "CC BY 2.0",
+   3264,
+   "2010-03-18"
+  ],
+  [
+   "2026-12-12-pit-tbl_15.jpg",
+   "File:Joey Daccord and Erik Karlsson 2025-01-25.jpg",
+   "CC BY-SA 2.0",
+   4425,
+   "2025-01-25"
+  ],
+  [
+   "2026-12-12-pit-tbl_16.jpg",
+   "File:Pittsburgh Penguins at Seattle Kraken - 2024-02-29 - Eeli Tolvanen and Erik Karlsson (53560971592).jpg",
+   "CC BY-SA 2.0",
+   5082,
+   "2024-02-29"
+  ],
+  [
+   "2026-12-12-pit-tbl_17.jpg",
+   "File:Erik Karlsson Warmup.jpg",
+   "CC0",
+   1883,
+   "2023-11-09"
+  ],
+  [
+   "2026-12-12-pit-tbl_18.jpg",
+   "File:Erik Karlsson 2 2017-05-13.jpg",
+   "CC BY-SA 4.0",
+   3537,
+   "2017-05-13"
+  ]
+ ],
+ "2026-12-12-wpg-min": [
+  [
+   "2026-12-12-wpg-min_0.jpg",
+   "File:Grubauer dunn kaprisov 3rd 1 8 (55032834760).jpg",
+   "CC BY-SA 4.0",
+   4576,
+   "2026-01-08"
+  ],
+  [
+   "2026-12-12-wpg-min_1.jpg",
+   "File:Joel Eriksson Ek and Kirill Kaprizov.jpg",
+   "CC BY-SA 2.0",
+   6000,
+   "2023-12-10"
+  ],
+  [
+   "2026-12-12-wpg-min_2.jpg",
+   "File:Lindgren kaprizov 1st 1 8 (55031753010).jpg",
+   "CC BY-SA 4.0",
+   4361,
+   "2026-01-08"
+  ],
+  [
+   "2026-12-12-wpg-min_3.jpg",
+   "File:Vince Dunn and Kirill Kaprizov.jpg",
+   "CC BY-SA 2.0",
+   4438,
+   "2022-11-11"
+  ],
+  [
+   "2026-12-12-wpg-min_4.jpg",
+   "File:P20260224DT-2737.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-wpg-min_5.jpg",
+   "File:P20260224DT-2744.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-wpg-min_6.jpg",
+   "File:Melanson hughes 1 8 (55032537945).jpg",
+   "CC BY-SA 4.0",
+   5077,
+   "2026-01-08"
+  ],
+  [
+   "2026-12-12-wpg-min_7.jpg",
+   "File:Vermont Catamounts at Michigan Wolverines 20181006 (151).jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2018-10-06"
+  ],
+  [
+   "2026-12-12-wpg-min_8.jpg",
+   "File:Wallstedt beniers 3rd 1 8 (55032760414).jpg",
+   "CC BY-SA 4.0",
+   4903,
+   "2026-01-08"
+  ],
+  [
+   "2026-12-12-wpg-min_9.jpg",
+   "File:Wallstedt 2nd 1 8 (55032606594).jpg",
+   "CC BY-SA 4.0",
+   3900,
+   "2026-01-08"
+  ],
+  [
+   "2026-12-12-wpg-min_10.jpg",
+   "File:20240204 AHL Skills Competition (53508641592).jpg",
+   "CC BY 2.0",
+   6000,
+   "2024-02-04"
+  ],
+  [
+   "2026-12-12-wpg-min_11.jpg",
+   "File:20240204 AHL Skills Competition (53509808884).jpg",
+   "CC BY 2.0",
+   4426,
+   "2024-02-04"
+  ],
+  [
+   "2026-12-12-wpg-min_12.jpg",
+   "File:Winnipeg Jets at Seattle Kraken - 2024-03-08 - Joey Daccord, Kyle Connor and Brian Dumoulin (53581308527).jpg",
+   "CC BY-SA 2.0",
+   5051,
+   "2024-03-08"
+  ],
+  [
+   "2026-12-12-wpg-min_13.jpg",
+   "File:Aaron Pierre, Nathan Fillion, & Kyle Chandler at San Diego Comic Con 2026.jpg",
+   "CC BY 4.0",
+   3000,
+   "2026-07-24"
+  ],
+  [
+   "2026-12-12-wpg-min_14.jpg",
+   "File:Aaron Pierre & Kyle Chandler at San Diego Comic Con 2026-1.jpg",
+   "CC BY 4.0",
+   3000,
+   "2026-07-24"
+  ],
+  [
+   "2026-12-12-wpg-min_15.jpg",
+   "File:Aaron Pierre & Kyle Chandler at San Diego Comic Con 2026-2.jpg",
+   "CC BY 4.0",
+   3000,
+   "2026-07-24"
+  ],
+  [
+   "2026-12-12-wpg-min_16.jpg",
+   "File:Winnipeg Jets at Washington Capitals - January 18, 2022 - Nic Dowd and Mark Scheifele (51832204797).jpg",
+   "CC BY-SA 2.0",
+   3510,
+   "2022-01-18"
+  ],
+  [
+   "2026-12-12-wpg-min_17.jpg",
+   "File:Winnipeg Jets at Seattle Kraken - 2024-03-08 - Mark Scheifele and Brandon Tanev (53577594268).jpg",
+   "CC BY-SA 2.0",
+   3877,
+   "2024-03-08"
+  ],
+  [
+   "2026-12-12-wpg-min_18.jpg",
+   "File:7 Mark Scheifele Jersey.jpg",
+   "CC BY 2.0",
+   2896,
+   "2011-06-24"
+  ],
+  [
+   "2026-12-12-wpg-min_19.jpg",
+   "File:7 Mark Scheifele Photo (5868731090).jpg",
+   "CC BY 2.0",
+   2896,
+   "2011-06-24"
+  ],
+  [
+   "2026-12-12-wpg-min_20.jpg",
+   "File:Jaden Schwartz and Stuart Skinner.jpg",
+   "CC BY-SA 2.0",
+   4612,
+   "2023-03-18"
+  ],
+  [
+   "2026-12-12-wpg-min_21.jpg",
+   "File:Skinner, Dana Center Cemetery, lot 153, Dana, Mass., June 8, 1937 Adolph W. Skinner, Q-437-A - DPLA - 4831a8b02aba7375f26c83e168cf7c86.jpg",
+   "Public domain",
+   4946,
+   "8 June 193"
+  ],
+  [
+   "2026-12-12-wpg-min_22.jpg",
+   "File:Skinner, Dana Center Cemetery, lot 153, Dana, Mass., June 8, 1937 Adolph W. Skinner, Q-437-A - DPLA - 70029ae6594159df1e7c9040500536fb.jpg",
+   "Public domain",
+   5002,
+   "8 June 193"
+  ],
+  [
+   "2026-12-12-wpg-min_23.jpg",
+   "File:Vince Dunn goal 3 18.jpg",
+   "CC BY-SA 2.0",
+   6960,
+   "Taken on 1"
+  ]
+ ],
+ "2026-12-12-ana-buf": [
+  [
+   "2026-12-12-ana-buf_0.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013139.jpg",
+   "CC BY-SA 4.0",
+   4777,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-ana-buf_1.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013138.jpg",
+   "CC BY-SA 4.0",
+   3923,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-ana-buf_2.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013079.jpg",
+   "CC BY-SA 4.0",
+   3706,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-ana-buf_3.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013080.jpg",
+   "CC BY-SA 4.0",
+   3670,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-ana-buf_4.jpg",
+   "File:O\u00f9 allons-nous, o\u00f9 allons-nous? Nous marchons sur un volcan... - DPLA - 1401c212e4741186737022168fc0bd0c.jpg",
+   "Public domain",
+   4448,
+   ""
+  ],
+  [
+   "2026-12-12-ana-buf_5.jpg",
+   "File:Mikael Granlund at Minnesota Wild open practice at Tria Rink in St Paul, MN - 31850924787.jpg",
+   "CC BY-SA 2.0",
+   4661,
+   "2019-01-18"
+  ],
+  [
+   "2026-12-12-ana-buf_6.jpg",
+   "File:Mikael Granlund at Minnesota Wild open practice at Tria Rink in St Paul, MN.jpg",
+   "CC BY-SA 2.0",
+   4230,
+   "Taken on 1"
+  ],
+  [
+   "2026-12-12-ana-buf_7.jpg",
+   "File:2011 IIHF World Championship gold medal celebrations in Helsinki \u2013 Mikael Granlund.jpg",
+   "CC BY 2.0",
+   3768,
+   "2011-05-16"
+  ],
+  [
+   "2026-12-12-ana-buf_8.jpg",
+   "File:Mikael Granlund against Jokerit.JPG",
+   "CC BY-SA 3.0",
+   3264,
+   "10 Septemb"
+  ],
+  [
+   "2026-12-12-ana-buf_9.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013067.jpg",
+   "CC BY-SA 4.0",
+   4960,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-ana-buf_10.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013102.jpg",
+   "CC BY-SA 4.0",
+   4363,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-ana-buf_11.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013145.jpg",
+   "CC BY-SA 4.0",
+   5666,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-ana-buf_12.jpg",
+   "File:P20260224DT-2832.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-ana-buf_13.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Jaden Schwartz and Rasmus Dahlin (52457875392).jpg",
+   "CC BY-SA 2.0",
+   3888,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-12-ana-buf_14.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Rasmus Dahlin, Jordan Eberle, Matty Beniers, Jaden Schwartz and Eric Comrie (52458396886).jpg",
+   "CC BY-SA 2.0",
+   3054,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-12-ana-buf_15.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Rasmus Dahlin, Jordan Eberle, Eric Comrie and Casey Fitzgerald (52458926673).jpg",
+   "CC BY-SA 2.0",
+   4025,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-12-ana-buf_16.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Jaden Schwartz and Rasmus Dahlin (52458398866).jpg",
+   "CC BY-SA 2.0",
+   3844,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-12-ana-buf_17.jpg",
+   "File:UPL-jan-13-2024.jpg",
+   "CC BY-SA 4.0",
+   2048,
+   "2024-01-13"
+  ]
+ ],
+ "2026-12-12-vgk-tor": [
+  [
+   "2026-12-12-vgk-tor_0.jpg",
+   "File:P20260224DT-2744.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-vgk-tor_1.jpg",
+   "File:P20260224DT-2875.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-vgk-tor_2.jpg",
+   "File:Winter Classic - Vegas Golden Knights at Seattle Kraken - January 1, 2024 - Jamie Oleksiak, Jack Eichel and Joey Daccord save 1 1-2 (53438694909).jpg",
+   "CC BY-SA 2.0",
+   3982,
+   "2024-01-01"
+  ],
+  [
+   "2026-12-12-vgk-tor_3.jpg",
+   "File:On the Road (1957) dust jacket, first edition.jpg",
+   "Public domain",
+   3000,
+   "1957"
+  ],
+  [
+   "2026-12-12-vgk-tor_4.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Eeli Tolvanen and Mitchell Marner (53481029358).jpg",
+   "CC BY-SA 2.0",
+   4603,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_5.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Will Borgen and Mitch Marner (53481296465).jpg",
+   "CC BY-SA 2.0",
+   4253,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_6.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken (February 26, 2023) - Adam Larsson, Mitch Marner, and Michael Bunting (52716092116).jpg",
+   "CC BY-SA 2.0",
+   6254,
+   "2023-02-26"
+  ],
+  [
+   "2026-12-12-vgk-tor_7.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Oliver Bjorkstrand and Mitch Marner (53480826570).jpg",
+   "CC BY-SA 2.0",
+   3354,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_8.jpg",
+   "File:Adin Hill.jpg",
+   "CC BY-SA 2.0",
+   2293,
+   "2022-10-16"
+  ],
+  [
+   "2026-12-12-vgk-tor_9.jpg",
+   "File:Burlington, from College Hill, by Styles, A. F. (Adin French), 1832-1910.jpg",
+   "Public domain",
+   2614,
+   "Coverage: "
+  ],
+  [
+   "2026-12-12-vgk-tor_10.jpg",
+   "File:Burlington, from College Hill, by Styles, A. F. (Adin French), 1832-1910.png",
+   "Public domain",
+   2614,
+   "Coverage: "
+  ],
+  [
+   "2026-12-12-vgk-tor_11.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Jaden Schwartz, Auston Matthews and Eeli Tolvanen (53481296365).jpg",
+   "CC BY-SA 2.0",
+   4071,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_12.jpg",
+   "File:2022-02-28 Auston Matthews.jpeg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-28"
+  ],
+  [
+   "2026-12-12-vgk-tor_13.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Jaden Schwartz and Auston Matthews (53481297300).jpg",
+   "CC BY-SA 2.0",
+   3677,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_14.jpg",
+   "File:Auston Matthews 9.jpg",
+   "CC BY-SA 4.0",
+   3387,
+   "2020-01-09"
+  ],
+  [
+   "2026-12-12-vgk-tor_15.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Andr\u00e9 Burakovsky and William Nylander (53481195244).jpg",
+   "CC BY-SA 2.0",
+   6141,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_16.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Tomas Tatar, Jordan Eberle and William Nylander (53481029398).jpg",
+   "CC BY-SA 2.0",
+   5061,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_17.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - Jordan Eberle and William Nylander (53481195279).jpg",
+   "CC BY-SA 2.0",
+   3847,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_18.jpg",
+   "File:Toronto Maple Leafs at Seattle Kraken - 2024-01-21 - William Nylander (53480729074).jpg",
+   "CC BY-SA 2.0",
+   2848,
+   "2024-01-21"
+  ],
+  [
+   "2026-12-12-vgk-tor_19.jpg",
+   "File:Anthony Stolarz (25396455457).jpg",
+   "CC BY 2.0",
+   6016,
+   "2016-02-01"
+  ],
+  [
+   "2026-12-12-vgk-tor_20.jpg",
+   "File:Anthony Stolarz (39369874795).jpg",
+   "CC BY 2.0",
+   6016,
+   "2016-02-01"
+  ],
+  [
+   "2026-12-12-vgk-tor_21.jpg",
+   "File:Sharks vs Flyers (31195440014).jpg",
+   "CC BY 2.0",
+   4160,
+   "2016-12-30"
+  ],
+  [
+   "2026-12-12-vgk-tor_22.jpg",
+   "File:Sharks vs Flyers (31226473723).jpg",
+   "CC BY 2.0",
+   4296,
+   "2016-12-30"
+  ]
+ ],
+ "2026-12-12-edm-ott": [
+  [
+   "2026-12-12-edm-ott_0.jpg",
+   "File:Hockey Jerseys in a store.jpg",
+   "CC BY 4.0",
+   3906,
+   "2024-04-21"
+  ],
+  [
+   "2026-12-12-edm-ott_1.jpg",
+   "File:Schultz grubauer 10 2 (53231249962).jpg",
+   "CC BY-SA 2.0",
+   6586,
+   "2023-10-02"
+  ],
+  [
+   "2026-12-12-edm-ott_2.jpg",
+   "File:Connor McDavid of the Edmonton Oilers.jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-12-edm-ott_3.jpg",
+   "File:Garnet Hathaway fights Connor McDavid.jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-12-edm-ott_4.jpg",
+   "File:Leon Draisaitl with the Bakersfield Condors.jpg",
+   "CC BY 4.0",
+   4070,
+   "2025-07-01"
+  ],
+  [
+   "2026-12-12-edm-ott_5.jpg",
+   "File:Jaden Schwartz and Leon Draisaitl.jpg",
+   "CC BY-SA 2.0",
+   5934,
+   "2023-03-18"
+  ],
+  [
+   "2026-12-12-edm-ott_6.jpg",
+   "File:Shore 10 2 (53232139738).jpg",
+   "CC BY-SA 2.0",
+   4802,
+   "2023-10-02"
+  ],
+  [
+   "2026-12-12-edm-ott_7.jpg",
+   "File:Miscellaneous - 2019202180602 2019-07-21 Champions for Charity - 1095 - AK8I4876.jpg",
+   "CC BY-SA 4.0",
+   5472,
+   "2019-07-21"
+  ],
+  [
+   "2026-12-12-edm-ott_8.jpg",
+   "File:Edmonton Oilers at Washington Capitals - February 2, 2022 - Joe Snively, Evan Bouchard and Evgeny Kuznetsov (51860180751).jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-12-edm-ott_9.jpg",
+   "File:Edmonton Oilers at Washington Capitals - February 2, 2022 - Joe Snively, Evan Bouchard and Evgeny Kuznetsov (51860180916).jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-12-edm-ott_10.jpg",
+   "File:Edmonton Oilers at Washington Capitals - February 2, 2022 - Joe Snively, Evan Bouchard and Evgeny Kuznetsov (51860514319).jpg",
+   "CC BY-SA 2.0",
+   3000,
+   "2022-02-02"
+  ],
+  [
+   "2026-12-12-edm-ott_11.jpg",
+   "File:Bouchard, Evan (54720386096).jpg",
+   "CC BY 4.0",
+   3600,
+   "2020-01-03"
+  ],
+  [
+   "2026-12-12-edm-ott_12.jpg",
+   "File:Schwartz, St\u00fctzle, and Ullmark 2024-12-17.jpg",
+   "CC BY-SA 2.0",
+   5315,
+   "2024-12-17"
+  ],
+  [
+   "2026-12-12-edm-ott_13.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2023-03-09 - Jaden Schwartz goal, and Oliver Bjorkstrand (52739822494).jpg",
+   "CC BY-SA 2.0",
+   4827,
+   "2023-03-09"
+  ],
+  [
+   "2026-12-12-edm-ott_14.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2023-03-09 - Jaden Schwartz goal and Oliver Bjorkstrand (52739822619).jpg",
+   "CC BY-SA 2.0",
+   5049,
+   "2023-03-09"
+  ],
+  [
+   "2026-12-12-edm-ott_15.jpg",
+   "File:P20260224DT-3002.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-12-edm-ott_16.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Jordan Eberle and Jake Sanderson (53444853730).jpg",
+   "CC BY-SA 2.0",
+   4746,
+   "2024-01-04"
+  ]
+ ],
+ "2026-12-12-fla-det": [
+  [
+   "2026-12-12-fla-det_0.jpg",
+   "File:P20260115DT-1084 President Donald Trump hosts the 2025 Stanley Cup champion Florida Panthers.jpg",
+   "Public domain",
+   3000,
+   "2026-01-15"
+  ],
+  [
+   "2026-12-12-fla-det_1.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Eeli Tolvanen, Will Borgen, Brady Tkachuk (53450732337).jpg",
+   "CC BY-SA 2.0",
+   5076,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-12-fla-det_2.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Jared McCann, Brady Tkachuk, Eeli Tolvanen and Will Borgen (53451657956).jpg",
+   "CC BY-SA 2.0",
+   6138,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-12-fla-det_3.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Joey Daccord, Jamie Oleksiak, Brian Dumoulin and Brady Tkachuk (53444441936).jpg",
+   "CC BY-SA 2.0",
+   4856,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-12-fla-det_4.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2023-03-09 - Brady Tkachuk and Oliver Bjorkstrand (52739047017).jpg",
+   "CC BY-SA 2.0",
+   6046,
+   "2023-03-09"
+  ],
+  [
+   "2026-12-12-fla-det_5.jpg",
+   "File:Sam Reinhart - 2014 Top Prospect.jpg",
+   "CC BY-SA 2.0",
+   5184,
+   "2014-01-15"
+  ],
+  [
+   "2026-12-12-fla-det_6.jpg",
+   "File:Team Orr - 2014 Top Prospects (12113805564).jpg",
+   "CC BY-SA 2.0",
+   4397,
+   "2014-01-15"
+  ],
+  [
+   "2026-12-12-fla-det_7.jpg",
+   "File:TradeDollarCartoon.jpg",
+   "Public domain",
+   2336,
+   "1874"
+  ],
+  [
+   "2026-12-12-fla-det_8.jpg",
+   "File:Hendrix Lapierre.jpg",
+   "CC BY-SA 2.0",
+   5040,
+   "2021-10-27"
+  ],
+  [
+   "2026-12-12-fla-det_9.jpg",
+   "File:2026-05-10 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013203.jpg",
+   "CC BY-SA 4.0",
+   4430,
+   "2026-05-10"
+  ],
+  [
+   "2026-12-12-fla-det_10.jpg",
+   "File:2026-05-10 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013204.jpg",
+   "CC BY-SA 4.0",
+   5478,
+   "2026-05-10"
+  ],
+  [
+   "2026-12-12-fla-det_11.jpg",
+   "File:2026-05-10 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013205.jpg",
+   "CC BY-SA 4.0",
+   4672,
+   "2026-05-10"
+  ],
+  [
+   "2026-12-12-fla-det_12.jpg",
+   "File:2026-05-10 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013206.jpg",
+   "CC BY-SA 4.0",
+   4871,
+   "2026-05-10"
+  ]
+ ],
+ "2026-12-12-uta-chi": [
+  [
+   "2026-12-12-uta-chi_0.jpg",
+   "File:Arizona Coyotes at Seattle Kraken - 2023-04-06 - Ryan Donato, Eeli Tolvanen and Clayton Keller (52800938368).jpg",
+   "CC BY-SA 2.0",
+   6646,
+   "2023-04-06"
+  ],
+  [
+   "2026-12-12-uta-chi_1.jpg",
+   "File:Arizona Coyotes at Seattle Kraken - 2023-04-06 - Nick Schmaltz, Clayton Keller and Philipp Grubauer (52799391622).jpg",
+   "CC BY-SA 2.0",
+   4831,
+   "2023-04-06"
+  ],
+  [
+   "2026-12-12-uta-chi_2.jpg",
+   "File:1979 University of Michigan Football Team group photo.jpg",
+   "CC BY 4.0",
+   9612,
+   "1979"
+  ],
+  [
+   "2026-12-12-uta-chi_3.jpg",
+   "File:New York- KINGS County, Enumeration District 888, Sheet No. 2A - DPLA - 8b1e894d9cde95fba3fcdf263e66aee6.jpg",
+   "Public domain",
+   5816,
+   "1920-01-01"
+  ],
+  [
+   "2026-12-12-uta-chi_4.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013067.jpg",
+   "CC BY-SA 4.0",
+   4960,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-uta-chi_5.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013132.jpg",
+   "CC BY-SA 4.0",
+   4826,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-uta-chi_6.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013144.jpg",
+   "CC BY-SA 4.0",
+   4683,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-uta-chi_7.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013145.jpg",
+   "CC BY-SA 4.0",
+   5666,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-uta-chi_8.jpg",
+   "File:2024 Eastern Conference first round game 3.jpg",
+   "CC BY 2.0",
+   5018,
+   "2024-04-26"
+  ],
+  [
+   "2026-12-12-uta-chi_9.jpg",
+   "File:New York Rangers at Seattle Kraken - October 21, 2023 - Jared McCann and Vincent Trocheck fight (53275779056).jpg",
+   "CC BY-SA 2.0",
+   5011,
+   "2023-10-21"
+  ],
+  [
+   "2026-12-12-uta-chi_10.jpg",
+   "File:New York Rangers at Seattle Kraken - October 21, 2023 - Jared McCann and Vincent Trocheck fight (53275779066).jpg",
+   "CC BY-SA 2.0",
+   5561,
+   "2023-10-21"
+  ],
+  [
+   "2026-12-12-uta-chi_11.jpg",
+   "File:New York Rangers at Seattle Kraken - October 21, 2023 - Jared McCann and Vincent Trocheck fight (53275779116).jpg",
+   "CC BY-SA 2.0",
+   5547,
+   "2023-10-21"
+  ],
+  [
+   "2026-12-12-uta-chi_12.jpg",
+   "File:Calgary Flames at Seattle Kraken - January 27, 2023 - gourde (52655129925).jpg",
+   "CC BY-SA 2.0",
+   4992,
+   "2023-01-27"
+  ],
+  [
+   "2026-12-12-uta-chi_13.jpg",
+   "File:Calgary Flames at Seattle Kraken - November 4, 2023 - Jared McCann and Eeli Tolvanen (53312311608).jpg",
+   "CC BY-SA 2.0",
+   4085,
+   "2023-11-04"
+  ],
+  [
+   "2026-12-12-uta-chi_14.jpg",
+   "File:Calgary Flames at Seattle Kraken - November 4, 2023 - Jordan Eberle, Justin Schultz and MacKenzie Weegar (53316014167).jpg",
+   "CC BY-SA 2.0",
+   4550,
+   "2023-11-04"
+  ],
+  [
+   "2026-12-12-uta-chi_15.jpg",
+   "File:Calgary Flames at Seattle Kraken - November 4, 2023 - Tye Kartye, Matty Beniers, MacKenzie Weegar, and Daniel Vlada\u0159 (53317352240).jpg",
+   "CC BY-SA 2.0",
+   5981,
+   "2023-11-04"
+  ],
+  [
+   "2026-12-12-uta-chi_16.jpg",
+   "File:Spencerknight-blackhawks-2026.png",
+   "CC BY-SA 4.0",
+   1444,
+   "2026-11-25"
+  ]
+ ],
+ "2026-12-12-stl-dal": [
+  [
+   "2026-12-12-stl-dal_0.jpg",
+   "File:Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Jake Oettinger, Esa Lindell, Oliver Bjorkstrand, Eeli Tolvanen goal (52899795962).jpg",
+   "CC BY-SA 2.0",
+   5456,
+   "2023-05-13"
+  ],
+  [
+   "2026-12-12-stl-dal_1.jpg",
+   "File:Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Jake Oettinger, Esa Lindell, Oliver Bjorkstrand, Eeli Tolvanen goal (52900528959).jpg",
+   "CC BY-SA 2.0",
+   5953,
+   "2023-05-13"
+  ],
+  [
+   "2026-12-12-stl-dal_2.jpg",
+   "File:Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Jake Oettinger, Jani Hakanp\u00e4\u00e4, Matty Beniers, Tye Kartye goal (52897157772).jpg",
+   "CC BY-SA 2.0",
+   5384,
+   "2023-05-13"
+  ],
+  [
+   "2026-12-12-stl-dal_3.jpg",
+   "File:Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Jake Oettinger, Kraken goal (52900760250).jpg",
+   "CC BY-SA 2.0",
+   5229,
+   "2023-05-13"
+  ],
+  [
+   "2026-12-12-stl-dal_4.jpg",
+   "File:Grubauer during October 22, 2024 Colorado Avalanche at Seattle Kraken game (54086010012).jpg",
+   "CC BY-SA 2.0",
+   4977,
+   "2024-10-22"
+  ],
+  [
+   "2026-12-12-stl-dal_5.jpg",
+   "File:Grubauer during October 22, 2024 Colorado Avalanche at Seattle Kraken game (54089305219).jpg",
+   "CC BY-SA 2.0",
+   4601,
+   "2024-10-22"
+  ],
+  [
+   "2026-12-12-stl-dal_6.jpg",
+   "File:Colorado Avalanche Honors Military (8169189).jpg",
+   "Public domain",
+   8256,
+   "2023-12-09"
+  ],
+  [
+   "2026-12-12-stl-dal_7.jpg",
+   "File:Colorado Avalanche at Seattle Kraken - 2023-04-24 - Round 1 Game 4 - Matty Beniers (52852358919).jpg",
+   "CC BY-SA 2.0",
+   6960,
+   "2023-04-24"
+  ],
+  [
+   "2026-12-12-stl-dal_8.jpg",
+   "File:Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Philipp Grubauer and Jason Robertson (52900760470).jpg",
+   "CC BY-SA 2.0",
+   4316,
+   "2023-05-13"
+  ],
+  [
+   "2026-12-12-stl-dal_9.jpg",
+   "File:Medal of Honor Kyle Carpenter 140617-M-LI307-452.jpg",
+   "Public domain",
+   5616,
+   "Taken on 1"
+  ],
+  [
+   "2026-12-12-stl-dal_10.jpg",
+   "File:US Air Force (USAF) Air Mobility Command (AMC) Vice Commander Lieutenant General (LGEN) John Baker, left, presents MacDill Air Force base (AFB) members, Major (MAJ) Jeanette Voigt, - DPLA - 2fd7327125cb7869b058088c9d370799.jpeg",
+   "Public domain",
+   3000,
+   "22 October"
+  ],
+  [
+   "2026-12-12-stl-dal_11.jpg",
+   "File:Beale Street and Rufus Thomas Boulevard, Memphis, TN (53700619355).jpg",
+   "CC BY-SA 2.0",
+   3761,
+   "2023-07-25"
+  ],
+  [
+   "2026-12-12-stl-dal_12.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Jared McCann and Robert Thomas (53492181961).jpg",
+   "CC BY-SA 2.0",
+   4036,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-12-stl-dal_13.jpg",
+   "File:St. Louis Blues at Seattle Kraken - 2024-01-26 - Alexander Wennberg and Robert Thomas (53492182776).jpg",
+   "CC BY-SA 2.0",
+   3724,
+   "2024-01-26"
+  ],
+  [
+   "2026-12-12-stl-dal_14.jpg",
+   "File:Adam Larsson checking Robert Thomas.jpg",
+   "CC BY-SA 2.0",
+   4851,
+   "2022-12-20"
+  ],
+  [
+   "2026-12-12-stl-dal_15.jpg",
+   "File:2023 AHL All-Star Classic Game - Alex Belzile and Joel Hofer (52674838084).jpg",
+   "CC BY 2.0",
+   4257,
+   "2023-02-06"
+  ],
+  [
+   "2026-12-12-stl-dal_16.jpg",
+   "File:2023 AHL All-Star Classic Game - Anthony Richard and Joel Hofer (52674046377).jpg",
+   "CC BY 2.0",
+   4261,
+   "2023-02-06"
+  ],
+  [
+   "2026-12-12-stl-dal_17.jpg",
+   "File:2023 AHL All-Star Classic Game - Joel Hofer, Alexander Nylander, and Seth Griffith (52674078879).jpg",
+   "CC BY 2.0",
+   4977,
+   "2023-02-06"
+  ],
+  [
+   "2026-12-12-stl-dal_18.jpg",
+   "File:2023 AHL All-Star Classic Game - Joel Hofer, Nico Daws and Joseph Woll (52673042962).jpg",
+   "CC BY 2.0",
+   5614,
+   "2023-02-06"
+  ],
+  [
+   "2026-12-12-stl-dal_19.jpg",
+   "File:Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Jake Oettinger, Jared McCann,.and Miro Heiskanen (52898955919).jpg",
+   "CC BY-SA 2.0",
+   4671,
+   "2023-05-13"
+  ],
+  [
+   "2026-12-12-stl-dal_20.jpg",
+   "File:Dallas Stars at Seattle Kraken - May 13, 2023 - Round 2 Game 6 - Yanni Gourde, Mason Marchment and Miro Heiskanen (52898955679).jpg",
+   "CC BY-SA 2.0",
+   4896,
+   "2023-05-13"
+  ],
+  [
+   "2026-12-12-stl-dal_21.jpg",
+   "File:Yanni Gourde and Miro Heiskanen.jpg",
+   "CC BY-SA 2.0",
+   3986,
+   "2023-03-13"
+  ],
+  [
+   "2026-12-12-stl-dal_22.jpg",
+   "File:Teemu Laakso, Don Bigileone & Miro Heiskanen (26863228368).jpg",
+   "CC BY 2.0",
+   5152,
+   "2017-08-02"
+  ]
+ ],
+ "2026-12-12-wsh-col": [
+  [
+   "2026-12-12-wsh-col_0.jpg",
+   "File:Eberle makar during October 22, 2024 Colorado Avalanche at Seattle Kraken game (54091511721).jpg",
+   "CC BY-SA 2.0",
+   5777,
+   "2024-10-22"
+  ],
+  [
+   "2026-12-12-wsh-col_1.jpg",
+   "File:Mccann makar during Oct. 22, 2024 Colorado Avalanche at Seattle Kraken game (54091964400).jpg",
+   "CC BY-SA 2.0",
+   3934,
+   "2024-10-22"
+  ],
+  [
+   "2026-12-12-wsh-col_2.jpg",
+   "File:Colorado Avalanche at Seattle Kraken - 2023-04-24 - Round 1 Game 4 - Alexander Wennberg and Cale Makar (52847019529).jpg",
+   "CC BY-SA 2.0",
+   5990,
+   "2023-04-24"
+  ],
+  [
+   "2026-12-12-wsh-col_3.jpg",
+   "File:Colorado Avalanche at Seattle Kraken - 2023-04-24 - Round 1 Game 4 - Cale Makar, Jaden Schwartz, Matty Beniers, Jordan Eberle and Alexandar Georgiev (52846688469).jpg",
+   "CC BY-SA 2.0",
+   6323,
+   "2023-04-24"
+  ],
+  [
+   "2026-12-12-wsh-col_4.jpg",
+   "File:Alex Ovechkin 1.jpg",
+   "CC BY-SA 2.0",
+   4780,
+   "2022-01-02"
+  ],
+  [
+   "2026-12-12-wsh-col_5.jpg",
+   "File:Alex Ovechkin Standing in Front of Mackenzie Blackwood - Washington Capitals vs. New Jersey Devils 1-2-22.jpg",
+   "CC BY-SA 2.0",
+   4804,
+   "2022-01-02"
+  ],
+  [
+   "2026-12-12-wsh-col_6.jpg",
+   "File:Forward Alex Ovechkin.jpg",
+   "CC BY-SA 2.0",
+   4146,
+   "2022-01-02"
+  ],
+  [
+   "2026-12-12-wsh-col_7.jpg",
+   "File:Alex Ovechkin (51760235349).jpg",
+   "CC BY-SA 2.0",
+   4138,
+   "2021-12-19"
+  ],
+  [
+   "2026-12-12-wsh-col_8.jpg",
+   "File:2025-05-04 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013124.jpg",
+   "CC BY-SA 4.0",
+   4193,
+   "2025-05-04"
+  ],
+  [
+   "2026-12-12-wsh-col_9.jpg",
+   "File:Big Sur, United States (Unsplash h84te7OkAxs).jpg",
+   "CC0",
+   5472,
+   "2016-03-28"
+  ],
+  [
+   "2026-12-12-wsh-col_10.jpg",
+   "File:Blue kettle filled with herbs (Unsplash).jpg",
+   "CC0",
+   5472,
+   "2016-04-07"
+  ],
+  [
+   "2026-12-12-wsh-col_11.jpg",
+   "File:Laguna Beach, United States (Unsplash 0fX4vNEXTyw).jpg",
+   "CC0",
+   5472,
+   "2016-03-10"
+  ],
+  [
+   "2026-12-12-wsh-col_12.jpg",
+   "File:Brock Nelson with the Islanders vs Avalanche on January 6, 2020 (Quintin Soloviev).jpg",
+   "CC BY-SA 4.0",
+   3642,
+   "2020-01-06"
+  ],
+  [
+   "2026-12-12-wsh-col_13.jpg",
+   "File:2023-05-09 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013129.jpg",
+   "CC BY-SA 4.0",
+   4858,
+   "2023-05-09"
+  ],
+  [
+   "2026-12-12-wsh-col_14.jpg",
+   "File:2023-05-09 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013130.jpg",
+   "CC BY-SA 4.0",
+   4295,
+   "2023-05-09"
+  ],
+  [
+   "2026-12-12-wsh-col_15.jpg",
+   "File:Buffalo Sabres at Seattle Kraken - October 25, 2022 - Will Borgen and Alex Tuch bodyslam (52458846280).jpg",
+   "CC BY-SA 2.0",
+   4027,
+   "2022-10-25"
+  ],
+  [
+   "2026-12-12-wsh-col_16.jpg",
+   "File:2023-05-09 Deutschland gegen USA (Eishockey-L\u00e4nderspiel) by Sandro Halank\u2013106.jpg",
+   "CC BY-SA 4.0",
+   3100,
+   "2023-05-09"
+  ],
+  [
+   "2026-12-12-wsh-col_17.jpg",
+   "File:Match de pools Tch\u00e9quie-France 19.jpg",
+   "CC BY 4.0",
+   5184,
+   "2026-02-13"
+  ],
+  [
+   "2026-12-12-wsh-col_18.jpg",
+   "File:Canes-Kraken 2023-10-19 schultz 10 19 (53273337750).jpg",
+   "CC BY-SA 2.0",
+   4276,
+   "2023-10-19"
+  ],
+  [
+   "2026-12-12-wsh-col_19.jpg",
+   "File:Carolina Hurricanes at Seattle Kraken - October 17, 2022 - Oliver Bjorkstrand, Teuvo Ter\u00e4v\u00e4inen, Alexander Wennberg, Brett Pesce and Martin Ne\u010das (52438503593).jpg",
+   "CC BY-SA 2.0",
+   6960,
+   "2022-10-18"
+  ],
+  [
+   "2026-12-12-wsh-col_20.jpg",
+   "File:2019 Calder Cup Finals - Game 1 - Chicago Wolves at Charlotte Checkers - June 1, 2019 - Charlotte Checkers goal (48039011982).jpg",
+   "CC BY 2.0",
+   5322,
+   "2019-06-01"
+  ]
+ ],
+ "2026-12-12-van-lak": [
+  [
+   "2026-12-12-van-lak_0.jpg",
+   "File:New York Rangers at Seattle Kraken - October 21, 2023 - Artemi Panarin, Yanni Gourde, Justin Schultz and Alexis Lafreniere (53276887327).jpg",
+   "CC BY-SA 2.0",
+   5658,
+   "2023-10-21"
+  ],
+  [
+   "2026-12-12-van-lak_1.jpg",
+   "File:New York Rangers at Seattle Kraken - October 21, 2023 - Brian Dumoulin, Alexis Lafreniere and Artemi Panarin (53278125839).jpg",
+   "CC BY-SA 2.0",
+   6046,
+   "2023-10-21"
+  ],
+  [
+   "2026-12-12-van-lak_2.jpg",
+   "File:New York Rangers at Seattle Kraken - October 21, 2023 - Yanni Gourd, Justin Schultz, Filip Chytil and Artemi Panarin (53278125859).jpg",
+   "CC BY-SA 2.0",
+   4842,
+   "2023-10-21"
+  ],
+  [
+   "2026-12-12-van-lak_3.jpg",
+   "File:New York Rangers at Seattle Kraken - October 21, 2023 - Adam Larsson and Artemi Panarin (53283151425).jpg",
+   "CC BY-SA 2.0",
+   4827,
+   "2023-10-21"
+  ],
+  [
+   "2026-12-12-van-lak_4.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - April 1, 2023 - Adrian Kempe and Matt Roy (52787336957).jpg",
+   "CC BY-SA 2.0",
+   5819,
+   "2023-04-01"
+  ],
+  [
+   "2026-12-12-van-lak_5.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - November 19, 2022 - Adam Larsson, Adrian Kempe and Kevin Fiala (52519199959).jpg",
+   "CC BY-SA 2.0",
+   4401,
+   "2022-11-19"
+  ],
+  [
+   "2026-12-12-van-lak_6.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - November 19, 2022 - Yanni Gourde and Adrian Kempe (52517202329).jpg",
+   "CC BY-SA 2.0",
+   3957,
+   "2022-11-19"
+  ],
+  [
+   "2026-12-12-van-lak_7.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - November 19, 2022 - Carson Soucy, Martin Jones and Adrian Kempe (52516933811).jpg",
+   "CC BY-SA 2.0",
+   3897,
+   "2022-11-19"
+  ],
+  [
+   "2026-12-12-van-lak_8.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - April 1, 2023 - Drew Doughty (52788289915).jpg",
+   "CC BY-SA 2.0",
+   4251,
+   "2023-04-01"
+  ],
+  [
+   "2026-12-12-van-lak_9.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - April 1, 2023 - Drew Doughty and Pheonix Copley (52787891081).jpg",
+   "CC BY-SA 2.0",
+   5817,
+   "2023-04-01"
+  ],
+  [
+   "2026-12-12-van-lak_10.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - December 16, 2023 - Alexander Wennberg, Cam Talbot and Drew Doughty (53408803309).jpg",
+   "CC BY-SA 2.0",
+   6960,
+   "2023-12-16"
+  ],
+  [
+   "2026-12-12-van-lak_11.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - December 16, 2023 - Yanni Gourde, Drew Doughty and Trevor Moore (53404717000).jpg",
+   "CC BY-SA 2.0",
+   4730,
+   "2023-12-16"
+  ],
+  [
+   "2026-12-12-van-lak_12.jpg",
+   "File:Brock Boeser 11 24-2023.jpg",
+   "CC BY-SA 2.0",
+   4581,
+   "2023-11-24"
+  ],
+  [
+   "2026-12-12-van-lak_13.jpg",
+   "File:Devin Shore and Pierre-\u00c9douard Bellemare (Seattle Kraken players); Brock Boeser and J. T. Miller (Vancouver Canucks players) during September 28, 2023 NHL pre-season game at Climate Pledge Arena in Seattle, Washington (53221981417).jpg",
+   "CC BY-SA 2.0",
+   4384,
+   "2023-09-28"
+  ],
+  [
+   "2026-12-12-van-lak_14.jpg",
+   "File:'Nucks vs Knights (38472277432).jpg",
+   "CC BY-SA 2.0",
+   4293,
+   "2017-11-16"
+  ],
+  [
+   "2026-12-12-van-lak_15.jpg",
+   "File:Brock Boeser watching a replay of his third period goal (25328597415).jpg",
+   "CC BY 2.0",
+   5472,
+   "2016-02-27"
+  ],
+  [
+   "2026-12-12-van-lak_16.jpg",
+   "File:Czechia-France pools game at the 2026 Olympics 18.jpg",
+   "CC BY 4.0",
+   5184,
+   "2026-02-13"
+  ],
+  [
+   "2026-12-12-van-lak_17.jpg",
+   "File:Match de pools Tch\u00e9quie-France 12.jpg",
+   "CC BY 4.0",
+   5184,
+   "2026-02-13"
+  ],
+  [
+   "2026-12-12-van-lak_18.jpg",
+   "File:MV\u010c 100 let hokeje v Hradci Kr\u00e1lov\u00e9 v\u00fdstava 35.jpg",
+   "CC BY-SA 4.0",
+   4608,
+   "2025-11-13"
+  ],
+  [
+   "2026-12-12-van-lak_19.jpg",
+   "File:Dunn 11 24.jpg",
+   "CC BY-SA 2.5",
+   4320,
+   "2024-05-17"
+  ],
+  [
+   "2026-12-12-van-lak_20.jpg",
+   "File:Los Angeles Kings at Seattle Kraken - December 16, 2023 - Yanni Gourde, Eeli Tolvanen and Alex Laferriere (53408803599).jpg",
+   "CC BY-SA 2.0",
+   4675,
+   "2023-12-16"
+  ],
+  [
+   "2026-12-12-van-lak_21.jpg",
+   "File:Tanev 12 16-3 (53408907865).jpg",
+   "CC BY-SA 2.0",
+   5201,
+   "2023-12-16"
+  ],
+  [
+   "2026-12-12-van-lak_22.jpg",
+   "File:The Citadelle Laferri\u00e8re, Haiti (7761638618).jpg",
+   "CC BY 2.0",
+   4185,
+   "2012-08-06"
+  ]
+ ],
+ "2026-12-12-nsh-sea": [
+  [
+   "2026-12-12-nsh-sea_0.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Will Borgen, Oliver Bjorkstrand, Vince Dunn and Filip Forsberg (53307604116).jpg",
+   "CC BY-SA 2.0",
+   6475,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_1.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Will Borgen, Vince Dunn and Filip Forsberg (53306740762).jpg",
+   "CC BY-SA 2.0",
+   4996,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_2.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Will Borgen and Filip Forsberg (53307848873).jpg",
+   "CC BY-SA 2.0",
+   4176,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_3.jpg",
+   "File:Vince Dunn and Filip Forsberg November 8, 2023.jpg",
+   "CC BY-SA 2.0",
+   4093,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_4.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Jaden Schwartz and Roman Josi (53307604216).jpg",
+   "CC BY-SA 2.0",
+   6509,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_5.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Tye Kartye, Dante Fabbro and Roman Josi (53308068313).jpg",
+   "CC BY-SA 2.0",
+   4079,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_6.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Will Borgen, Roman Josi and Luke Evangelista (53306740787).jpg",
+   "CC BY-SA 2.0",
+   6960,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_7.jpg",
+   "File:Roman Josi 11 2 2023.jpg",
+   "CC BY-SA 2.0",
+   3955,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_8.jpg",
+   "File:Juuse Saros 2023.jpg",
+   "CC BY-SA 2.0",
+   4687,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_9.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Alexander Wennberg and Juuse Saros (53308295110).jpg",
+   "CC BY-SA 2.0",
+   5755,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_10.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Jaden Schwartz, Ryan McDonagh, Cole Smith and Juuse Saros (53306960187).jpg",
+   "CC BY-SA 2.0",
+   5007,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_11.jpg",
+   "File:Nashville Predators at Seattle Kraken - November 3, 2023 - Juuse Saros (53306960217).jpg",
+   "CC BY-SA 2.0",
+   4945,
+   "2023-11-02"
+  ],
+  [
+   "2026-12-12-nsh-sea_12.jpg",
+   "File:Calgary Flames at Seattle Kraken - 2024-09-22 - Matty Beniers (54017423673).jpg",
+   "CC BY-SA 2.0",
+   5997,
+   "2024-09-22"
+  ],
+  [
+   "2026-12-12-nsh-sea_13.jpg",
+   "File:Calgary Flames at Seattle Kraken - 2024-09-22 - Matty Beniers (54017517814).jpg",
+   "CC BY-SA 2.0",
+   5997,
+   "2024-09-22"
+  ],
+  [
+   "2026-12-12-nsh-sea_14.jpg",
+   "File:2023-10-17 pre-game Matty Beniers-1.jpg",
+   "CC BY-SA 2.0",
+   5910,
+   "2023-10-17"
+  ],
+  [
+   "2026-12-12-nsh-sea_15.jpg",
+   "File:Arizona Coyotes at Seattle Kraken - 2023-04-06 - Matty Beniers and Barrett Hayton (52800892695).jpg",
+   "CC BY-SA 2.0",
+   5677,
+   "2023-04-06"
+  ],
+  [
+   "2026-12-12-nsh-sea_16.jpg",
+   "File:Montour 3rd 3 12 (54384567874).jpg",
+   "CC BY-SA 2.0",
+   4226,
+   "2025-03-12"
+  ],
+  [
+   "2026-12-12-nsh-sea_17.jpg",
+   "File:Montour 10 17 (54076457761).jpg",
+   "CC BY-SA 2.0",
+   5131,
+   "2024-10-17"
+  ],
+  [
+   "2026-12-12-nsh-sea_18.jpg",
+   "File:Brandon Montour and Nino Niederreiter 3-16-2025.jpg",
+   "CC BY-SA 2.0",
+   4034,
+   "2025-03-16"
+  ],
+  [
+   "2026-12-12-nsh-sea_19.jpg",
+   "File:Brandon Montour and Jared Spurgeon.jpg",
+   "CC BY-SA 2.0",
+   3678,
+   "2025-03-04"
+  ]
+ ]
+}
