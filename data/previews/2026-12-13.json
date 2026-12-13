@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-13",
+ "written": "2026-12-13T07:55+01:00",
+ "previews": [
+  {
+   "id": 2026020527,
+   "slug": "2026-12-13-bos-car",
+   "photo": {
+    "src": "assets/previews/2026-12-13-bos-car.webp",
+    "alt": "Charlie McAvoy of the Boston Bruins during warmup",
+    "author": "Puffycoombes",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:McAvoy.jpg",
+    "pos": "center 20%"
+   },
+   "en": {
+    "kicker": "Bruins at Hurricanes",
+    "title": "Short-handed Bruins face the NHL's best team on a back-to-back",
+    "deck": "Carolina is 24-4-3 and has taken points in 13 of its last 14 games, with the league's best defence and the most shots per game. Boston arrives a day after a 5-3 home loss to New Jersey and without David Pastrnak, Elias Lindholm and now Nikita Zadorov. The market makes the Hurricanes heavy favourites; the model agrees but gives the Bruins a little more of a chance.",
+    "news": [
+     "Zadorov had surgery on a fractured right forearm and is out at least two months. Boston recalled defenceman Jordan Harris from Providence on an emergency basis after Saturday's game.",
+     "Pastrnak (lower body) went back on injured reserve on Wednesday after playing two games. Lindholm is out for about four months after wrist surgery.",
+     "Jeremy Swayman played Saturday, so Michael DiPietro (.925 save percentage) is the likely Boston starter. Pyotr Kochetkov (1.78 goals-against average) is expected in the Carolina net after Brandon Bussi played Friday.",
+     "Carolina's Nikolaj Ehlers is day-to-day with a lower-body injury."
+    ],
+    "records": [
+     "Carolina became only the fourth team to reach 50 points in 31 games or fewer in the season after winning the Stanley Cup, after the 1929-30 Bruins and two Montreal teams.",
+     "Sebastian Aho's overtime winner on Friday was his 19th career OT goal, tying Jaromir Jagr for sixth in NHL history. Jackson Blake has points in nine straight games.",
+     "Bussi became the fastest goalie in NHL history to 40 wins, in 52 games, passing Bill Durnan's mark from 1944.",
+     "Boston has scored a power-play goal in 10 straight games but has allowed 4.4 goals a game over its last five. The Hurricanes are 23-0-1 when they score more than two goals."
+    ],
+    "betting": [
+     "Market: Hurricanes 1.27, Bruins 3.90, about 75–25 without the margin. The model has it 69–31, so it is warmer on Boston than the price.",
+     "Total: over 5.5 is 1.60 (about 60 %) and the model says 61 %; at 6.5 the market has about 48 % and the model 50 %. The model projects 3.9–2.6, while the last ten meetings averaged 5.7 goals.",
+     "Player chances (model): Aho 1+ point 71 % and goal 39 % (market about 42 %), Charlie McAvoy 1+ point 44 % (market 41 %), Pavel Zacha 1+ point 46 % (market 48 %)."
+    ]
+   },
+   "sv": {
+    "kicker": "Bruins mot Hurricanes",
+    "title": "Skadedrabbade Bruins möter ligans bästa lag på andra raka dagen",
+    "deck": "Carolina står på 24-4-3 och har tagit poäng i 13 av de senaste 14 matcherna, med ligans bästa försvar och flest skott per match. Boston kommer ett dygn efter 3-5 hemma mot New Jersey och saknar David Pastrnak, Elias Lindholm och nu även Nikita Zadorov. Marknaden gör Hurricanes till klara favoriter, och modellen håller med men ger Bruins lite större chans.",
+    "news": [
+     "Zadorov har opererats för ett brutet höger underarm och är borta minst två månader. Boston kallade upp backen Jordan Harris från Providence efter lördagens match.",
+     "Pastrnak (underkroppen) placerades på skadelistan igen i onsdags efter två matcher. Lindholm är borta i ungefär fyra månader efter en handledsoperation.",
+     "Jeremy Swayman spelade i lördags, så Michael DiPietro (räddningsprocent 92,5) väntas starta för Boston. Pyotr Kochetkov (1,78 insläppta mål per match) väntas stå för Carolina efter att Brandon Bussi spelade i fredags.",
+     "Carolinas Nikolaj Ehlers är osäker med en skada i underkroppen."
+    ],
+    "records": [
+     "Carolina blev bara det fjärde laget att nå 50 poäng på högst 31 matcher säsongen efter en Stanley Cup-seger, efter Bruins 1929-30 och två Montreal-lag.",
+     "Sebastian Ahos avgörande mål i förlängningen i fredags var hans 19:e i karriären, lika många som Jaromir Jagr och delad sjätteplats i NHL-historien. Jackson Blake har gjort poäng i nio raka matcher.",
+     "Bussi blev den snabbaste målvakten i NHL-historien till 40 segrar, på 52 matcher, före Bill Durnans rekord från 1944.",
+     "Boston har gjort powerplaymål i tio raka matcher men släppt in 4,4 mål per match de senaste fem. Hurricanes är 23-0-1 när de gör fler än två mål."
+    ],
+    "betting": [
+     "Marknaden: Hurricanes 1,27, Bruins 3,90, ungefär 75–25 utan marginal. Modellen säger 69–31 och tror alltså mer på Boston än oddsen.",
+     "Totalt: över 5,5 ligger på 1,60 (cirka 60 %) och modellen säger 61 %; på 6,5 ger marknaden cirka 48 % och modellen 50 %. Modellen räknar med 3,9–2,6, medan de tio senaste mötena hade i snitt 5,7 mål.",
+     "Spelarchanser (modellen): Aho 1+ poäng 71 % och mål 39 % (marknaden cirka 42 %), Charlie McAvoy 1+ poäng 44 % (marknaden 41 %), Pavel Zacha 1+ poäng 46 % (marknaden 48 %)."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NHL.com: Hurricanes beat Islanders in OT",
+     "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026"
+    },
+    {
+     "name": "NHL.com: Devils beat Bruins",
+     "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
+    },
+    {
+     "name": "CBS Sports: Bruins at Hurricanes preview",
+     "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261213_BOS@CAR/"
+    }
+   ]
+  },
+  {
+   "id": 2026020528,
+   "slug": "2026-12-13-cbj-nyr",
+   "photo": {
+    "src": "assets/previews/2026-12-13-cbj-nyr.webp",
+    "alt": "Rangers taking a faceoff at Madison Square Garden",
+    "author": "Daniel Hartwig",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rangers_vs._Caps_(38689570584).jpg",
+    "pos": "center 25%"
+   },
+   "en": {
+    "kicker": "Blue Jackets at Rangers",
+    "title": "Bowness returns as Columbus tries to restart in New York",
+    "deck": "Columbus had its five-game winning streak snapped by Montreal on Saturday, and coach Rick Bowness is back behind the bench after missing six games. The Rangers come in off a wild 5-4 overtime win in Detroit, where they blew a 4-0 lead. Model and market both see the Rangers as modest favourites.",
+    "news": [
+     "Bowness said he will return for this game; assistant Don Granato ran the team while he was away.",
+     "Cam Talbot played Saturday, so Jet Greaves is expected to start for Columbus. Joonas Korpisalo made 27 saves in Detroit and is the likely Rangers starter, with Igor Shesterkin injured.",
+     "The Rangers are missing several forwards, including Eeli Tolvanen, Pavel Dorofeyev and Gabe Perreault. Perreault has resumed skating but is expected to be out four to six weeks.",
+     "Columbus is playing the second half of a back-to-back."
+    ],
+    "records": [
+     "The win in Detroit was only the third time in Rangers history that they won after blowing a four-goal lead. Will Cuylle scored twice, including the winner, and J.T. Miller had three assists.",
+     "Before that, the Rangers had lost three straight, including 9-2 to New Jersey and 6-0 in Carolina.",
+     "Columbus scores 2.57 goals a game, 29th in the league, and its power play ranks 26th.",
+     "Charlie Coyle has played 1,062 NHL games. Adam Fox has 30 assists in 31 games."
+    ],
+    "betting": [
+     "Market: Rangers 1.70, Blue Jackets 2.20, about 56–44 without the margin. The model has it 56–44 as well, so the two agree.",
+     "Total: over 5.5 is 1.73 (about 55 %); the model says 58 %. At 6.5 the market has 44 % and the model 48 %. The last 12 meetings averaged 5.8 goals.",
+     "Player chances (model): Zach Werenski 1+ point 62 % (market 60 %), Mika Zibanejad 1+ point 60 % (market 62 %), Charlie Coyle 1+ point 52 % (market 48 %)."
+    ]
+   },
+   "sv": {
+    "kicker": "Blue Jackets mot Rangers",
+    "title": "Bowness tillbaka när Columbus vill komma igång igen i New York",
+    "deck": "Columbus fick sin segersvit på fem matcher bruten av Montreal i lördags, och tränaren Rick Bowness är tillbaka bakom bänken efter sex missade matcher. Rangers kommer från en vild 5-4-seger efter förlängning i Detroit, där de tappade en 4-0-ledning. Både modellen och marknaden ser Rangers som små favoriter.",
+    "news": [
+     "Bowness sa att han är tillbaka till den här matchen; assisterande Don Granato ledde laget under hans frånvaro.",
+     "Cam Talbot spelade i lördags, så Jet Greaves väntas starta för Columbus. Joonas Korpisalo gjorde 27 räddningar i Detroit och väntas stå för Rangers, eftersom Igor Shesterkin är skadad.",
+     "Rangers saknar flera forwards, bland dem Eeli Tolvanen, Pavel Dorofeyev och Gabe Perreault. Perreault har börjat åka skridskor igen men väntas vara borta fyra till sex veckor.",
+     "Columbus spelar andra matchen på två dagar."
+    ],
+    "records": [
+     "Segern i Detroit var bara tredje gången i Rangers historia som laget vunnit efter att ha tappat en fyramålsledning. Will Cuylle gjorde två mål, bland dem det avgörande, och J.T. Miller hade tre assist.",
+     "Innan dess hade Rangers förlorat tre raka, bland annat 2-9 mot New Jersey och 0-6 i Carolina.",
+     "Columbus gör 2,57 mål per match, 29:e i ligan, och powerplay ligger 26:e.",
+     "Charlie Coyle har spelat 1 062 NHL-matcher. Adam Fox har 30 assist på 31 matcher."
+    ],
+    "betting": [
+     "Marknaden: Rangers 1,70, Blue Jackets 2,20, ungefär 56–44 utan marginal. Modellen säger också 56–44, så de är överens.",
+     "Totalt: över 5,5 ligger på 1,73 (cirka 55 %); modellen säger 58 %. På 6,5 ger marknaden 44 % och modellen 48 %. De 12 senaste mötena hade i snitt 5,8 mål.",
+     "Spelarchanser (modellen): Zach Werenski 1+ poäng 62 % (marknaden 60 %), Mika Zibanejad 1+ poäng 60 % (marknaden 62 %), Charlie Coyle 1+ poäng 52 % (marknaden 48 %)."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NHL.com: Blue Jackets at Rangers projected lineups",
+     "url": "https://www.nhl.com/news/columbus-blue-jackets-new-york-rangers-game-preview-december-13-2026"
+    },
+    {
+     "name": "NHL.com: Canadiens beat Blue Jackets",
+     "url": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-game-recap-december-12-2026"
+    },
+    {
+     "name": "NHL.com: Rangers beat Red Wings in OT",
+     "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026"
+    }
+   ]
+  },
+  {
+   "id": 2026020529,
+   "slug": "2026-12-13-ana-tor",
+   "photo": {
+    "src": "assets/previews/2026-12-13-ana-tor.webp",
+    "alt": "Auston Matthews carries the puck for the Maple Leafs",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022-02-28_Auston_Matthews.jpeg",
+    "pos": "center 25%"
+   },
+   "en": {
+    "kicker": "Ducks at Maple Leafs",
+    "title": "Gauthier's Ducks close a road trip against the struggling Leafs",
+    "deck": "Cutter Gauthier has 27 goals, second in the NHL, and Anaheim's games are among the highest-scoring in the league. Toronto is 12-16-5 and has won only four of its last 17, but it beat Vegas in overtime on Saturday as William Nylander ended a long drought. Both teams played Saturday, and model and market both lean slightly to Toronto.",
+    "news": [
+     "Anaheim lost 3-2 in overtime in Buffalo on Saturday with Ville Husso in goal, so Lukas Dostal (.847 save percentage) is the likely starter. The trip went through Ottawa, Montreal and Buffalo before Toronto.",
+     "Anthony Stolarz made 31 saves against Vegas, which points to Sergei Bobrovsky (3-10-3, .880) for Toronto.",
+     "No. 1 pick Gavin McKenna, 18, returned from an upper-body injury on Saturday and had an assist. Chris Tanev remains on injured reserve.",
+     "Ducks forward Troy Terry is out with a lower-body injury."
+    ],
+    "records": [
+     "Gauthier became the fastest Duck to 25 goals, in 29 games, beating Teemu Selanne's 33 from 1997-98. Only Leon Draisaitl has more goals this season.",
+     "Nylander's goal on Saturday ended a career-long 14-game drought, and John Tavares won it in overtime.",
+     "79 % of Anaheim's games have gone over 5.5 goals, and the Ducks' power play was converting about 35 % of its chances in early December.",
+     "Toronto won both meetings last season, 6-4 and 5-4. The last six games between the teams averaged 7.2 goals."
+    ],
+    "betting": [
+     "Market: Maple Leafs 1.75, Ducks 2.14, about 55–45 without the margin. The model has 54–46, so they are close.",
+     "Total: the market rates over 5.5 at 1.48 (about 64 %) and over 6.5 at about 54 %. The model is lower at 60 % and 50 %, even with two shaky goalies expected.",
+     "Player chances (model): Auston Matthews 1+ point 71 % (market 70 %), Mikael Granlund 1+ point 60 % (market 54 %), Jackson LaCombe 1+ point 50 % (market 54 %)."
+    ]
+   },
+   "sv": {
+    "kicker": "Ducks mot Maple Leafs",
+    "title": "Gauthiers Ducks avslutar bortaresan mot tyngda Leafs",
+    "deck": "Cutter Gauthier har 27 mål, näst flest i NHL, och Anaheims matcher hör till de målrikaste i ligan. Toronto står på 12-16-5 och har bara vunnit fyra av de senaste 17, men slog Vegas efter förlängning i lördags när William Nylander bröt en lång måltorka. Båda lagen spelade i lördags, och både modellen och marknaden lutar svagt åt Toronto.",
+    "news": [
+     "Anaheim förlorade med 2-3 efter förlängning i Buffalo i lördags med Ville Husso i målet, så Lukas Dostal (räddningsprocent 84,7) väntas starta. Resan har gått via Ottawa, Montreal och Buffalo innan Toronto.",
+     "Anthony Stolarz gjorde 31 räddningar mot Vegas, vilket pekar på Sergei Bobrovsky (3-10-3, räddningsprocent 88,0) för Toronto.",
+     "Draftettan Gavin McKenna, 18, gjorde comeback efter en skada i överkroppen i lördags och noterades för en assist. Chris Tanev är fortfarande på skadelistan.",
+     "Ducks forward Troy Terry är borta med en skada i underkroppen."
+    ],
+    "records": [
+     "Gauthier blev den snabbaste i Ducks historia till 25 mål, på 29 matcher, före Teemu Selännes 33 från 1997-98. Bara Leon Draisaitl har gjort fler mål den här säsongen.",
+     "Nylanders mål i lördags bröt hans längsta måltorka i karriären, 14 matcher, och John Tavares avgjorde i förlängningen.",
+     "79 % av Anaheims matcher har gått över 5,5 mål, och Ducks powerplay låg på cirka 35 % i början av december.",
+     "Toronto vann båda mötena förra säsongen, 6-4 och 5-4. De sex senaste mötena hade i snitt 7,2 mål."
+    ],
+    "betting": [
+     "Marknaden: Maple Leafs 1,75, Ducks 2,14, ungefär 55–45 utan marginal. Modellen säger 54–46, alltså nära.",
+     "Totalt: marknaden ger över 5,5 på 1,48 (cirka 64 %) och över 6,5 cirka 54 %. Modellen ligger lägre, 60 % och 50 %, trots två svajiga målvakter.",
+     "Spelarchanser (modellen): Auston Matthews 1+ poäng 71 % (marknaden 70 %), Mikael Granlund 1+ poäng 60 % (marknaden 54 %), Jackson LaCombe 1+ poäng 50 % (marknaden 54 %)."
+    ]
+   },
+   "sources": [
+    {
+     "name": "ESPN: Maple Leafs beat Golden Knights in OT",
+     "url": "https://www.espn.com/nhl/recap?gameId=401892914"
+    },
+    {
+     "name": "NHL.com: Sabres beat Ducks in OT",
+     "url": "https://www.nhl.com/ducks/news/anaheim-ducks-buffalo-sabres-game-recap-december-12-2026-x0991"
+    },
+    {
+     "name": "Inside the Rink: Gauthier fastest Duck to 25 goals",
+     "url": "https://insidetherink.com/cutter-gauthier-becomes-fastest-duck-to-reach-25-goals/"
+    }
+   ]
+  },
+  {
+   "id": 2026020530,
+   "slug": "2026-12-13-tbl-stl",
+   "photo": {
+    "src": "assets/previews/2026-12-13-tbl-stl.webp",
+    "alt": "Jordan Binnington and Blues defenders in front of the St. Louis net",
+    "author": "Jenn G",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Louis_Blues_at_Seattle_Kraken_-_2024-01-26_-_Alexander_Wennberg,_Torey_Krug,_Kevin_Hayes_and_Jordan_Binnington_(53491289242).jpg",
+    "pos": "center 30%"
+   },
+   "en": {
+    "kicker": "Lightning at Blues",
+    "title": "Banged-up Lightning try to stop a four-game slide in St. Louis",
+    "deck": "Tampa Bay has lost four straight and seven of nine, scoring six goals in its last five games while playing without Nikita Kucherov, Brandon Hagel and Anthony Cirelli. St. Louis is coming off an 8-4 loss in Dallas in which Joel Hofer was pulled. Both teams played Saturday, and the model sees a closer game than the market.",
+    "news": [
+     "Kucherov (upper body) and Cirelli (lower body) are not expected to play, according to the Lightning's website, and Hagel is on injured reserve.",
+     "Hofer allowed seven goals on 33 shots in Dallas before Jordan Binnington replaced him. Hofer is still listed as the likely starter. Andrei Vasilevskiy played Saturday against Pittsburgh.",
+     "Robert Thomas, the Blues' points leader with 35, missed Saturday's game with a lower-body injury.",
+     "Jimmy Snuggerud, the Blues' top goal scorer, had a goal and two assists in Dallas."
+    ],
+    "records": [
+     "The Lightning lost 2-1 to Pittsburgh in a shootout on Saturday. They are 0-2-2 in their current skid.",
+     "St. Louis was 12-5-1 at home before this game.",
+     "John Carlson has played 1,190 NHL games.",
+     "Hofer made 34 saves when the Blues won the last meeting in St. Louis 3-2 in a shootout in January. The last six meetings averaged 5.2 goals."
+    ],
+    "betting": [
+     "Market: Lightning 1.75, Blues 2.14, about 55–45 to Tampa Bay without the margin. The model has 52–48, so it is warmer on the Blues.",
+     "Total: over 5.5 is 1.70 (about 56 %), and the model says 52 %. The low-scoring head-to-head history and Tampa's recent scoring also lean under.",
+     "Player chances (model): Jake Guentzel 1+ point 61 % (market 71 %), Snuggerud goal 34 % (odds 2.55), John Carlson 1+ point 41 % (market 55 %)."
+    ]
+   },
+   "sv": {
+    "kicker": "Lightning mot Blues",
+    "title": "Skadedrabbade Lightning vill bryta förlustsviten i St. Louis",
+    "deck": "Tampa Bay har förlorat fyra raka och sju av nio, med bara sex gjorda mål på de senaste fem matcherna utan Nikita Kucherov, Brandon Hagel och Anthony Cirelli. St. Louis kommer från 4-8 i Dallas, där Joel Hofer byttes ut. Båda lagen spelade i lördags, och modellen ser en jämnare match än marknaden.",
+    "news": [
+     "Kucherov (överkroppen) och Cirelli (underkroppen) väntas inte spela enligt Lightnings hemsida, och Hagel är på skadelistan.",
+     "Hofer släppte in sju mål på 33 skott i Dallas innan Jordan Binnington ersatte honom. Hofer listas ändå som trolig startare. Andrei Vasilevskiy spelade mot Pittsburgh i lördags.",
+     "Robert Thomas, Blues poängetta med 35, missade lördagens match med en skada i underkroppen.",
+     "Jimmy Snuggerud, Blues bäste målskytt, gjorde ett mål och två assist i Dallas."
+    ],
+    "records": [
+     "Lightning förlorade med 1-2 mot Pittsburgh efter straffar i lördags. Sviten står på 0-2-2.",
+     "St. Louis var 12-5-1 hemma inför matchen.",
+     "John Carlson har spelat 1 190 NHL-matcher.",
+     "Hofer gjorde 34 räddningar när Blues vann senaste mötet i St. Louis med 3-2 efter straffar i januari. De sex senaste mötena hade i snitt 5,2 mål."
+    ],
+    "betting": [
+     "Marknaden: Lightning 1,75, Blues 2,14, ungefär 55–45 till Tampa Bay utan marginal. Modellen säger 52–48 och tror alltså mer på Blues.",
+     "Totalt: över 5,5 ligger på 1,70 (cirka 56 %) och modellen säger 52 %. De målsnåla inbördes mötena och Tampas svaga målproduktion talar också för under.",
+     "Spelarchanser (modellen): Jake Guentzel 1+ poäng 61 % (marknaden 71 %), Snuggerud mål 34 % (odds 2,55), John Carlson 1+ poäng 41 % (marknaden 55 %)."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NHL.com: Penguins beat Lightning in shootout",
+     "url": "https://www.nhl.com/news/pittsburgh-penguins-tampa-bay-lightning-game-recap-december-12-2026"
+    },
+    {
+     "name": "NHL.com: Stars beat Blues",
+     "url": "https://www.nhl.com/news/st-louis-blues-dallas-stars-game-recap-december-12-2026"
+    },
+    {
+     "name": "ESPN: Lightning at Blues game page",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892925/lightning-blues"
+    }
+   ]
+  }
+ ]
+}
