@@ -1,0 +1,19 @@
+{
+ "slug": "house-money",
+ "section": "betting",
+ "title": "House Money: The Week Our Winnings Felt Free",
+ "deck": "Our best picks climbed 32.88 units in four nights to their high point of the season, then gave back 20.54 in the next four. What betting bigger with the winnings would have done, and why profit is never free money.",
+ "date": "2026-12-13",
+ "date_label": "December 13, 2026",
+ "read_min": 6,
+ "hero": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Capitals-Maple_Leafs_%2833394930223%29.jpg/1920px-Capitals-Maple_Leafs_%2833394930223%29.jpg",
+  "alt": "Capitals and Maple Leafs players crowd the crease during a 2017 playoff game in Washington",
+  "credit": "Capitals vs Maple Leafs, 2017 playoffs · David from Washington, DC · CC BY 2.0"
+ },
+ "credits": [
+  "Hero: <a href=\"https://commons.wikimedia.org/wiki/File:Capitals-Maple_Leafs_(33394930223).jpg\" rel=\"noopener\">Capitals vs Maple Leafs, 2017 playoffs</a> by David from Washington, DC, CC BY 2.0",
+  "Numbers: evenout track record, data/bestpicks.json on the site branch as built December 13, 2026, covering October 25 to December 12 (687 graded picks on the All tab, five voids left out), one unit per pick at the price at the lock. The two-unit line and the after-a-win and after-a-loss splits are recalculated from the same picks; the noise ranges use the sportsbook prices with no edge assumed. Charts: evenout.",
+  "Research: Richard H. Thaler and Eric J. Johnson, <a href=\"https://pubsonline.informs.org/doi/10.1287/mnsc.36.6.643\" rel=\"noopener\">Gambling with the House Money and Trying to Break Even: The Effects of Prior Outcomes on Risky Choice</a>, Management Science 36(6), 1990."
+ ]
+}

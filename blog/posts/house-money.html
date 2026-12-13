@@ -1,0 +1,69 @@
+<p>On Tuesday night our best picks reached their high point of the season: 18.07 units up. Four nights earlier they had been 14.80 down. Somewhere in between, any bettor following along would have started to feel that the winnings weren't quite real money. They were a cushion. Something to play with.</p>
+
+<p>By Saturday the record was 2.47 units down again. That week is a clean example of one of the oldest traps in gambling, and it's the mirror image of chasing losses. Behavioural economists call it the house money effect.</p>
+
+<h2>Where the numbers come from</h2>
+
+<p>Everything here comes from our own track record: the All tab of the best picks, <code>data/bestpicks.json</code> on the site branch as built December 13, 2026. It covers October 25 to December 12, 687 graded picks (five voids left out), one unit per pick at the price when the pick locked, five minutes before puck drop. Nothing has been removed or re-graded.</p>
+
+<h2>The week</h2>
+
+<p>From December 5 to December 8, the picks went 22 for 64 and made 32.88 units. A good part of that came from long prices: an assist at 9.00, a goal at 8.00, another assist at 7.70. From December 9 to December 12 they went 11 for 62 and lost 20.54 units. Same model, same rules, same kind of prices.</p>
+
+<div class="viz reveal"><h4>Our record, December 4 to 12</h4><p>Running total in units. Green: flat one-unit stakes, what actually happened. Dashed orange: the same picks, staked at two units from December 9.</p>
+<svg viewBox="0 0 700 250" role="img" aria-label="Running total rises from minus 14.8 to plus 18.1 units by December 8, then falls to minus 2.5; doubling stakes after the peak would have ended at minus 23.0">
+<line x1="60" y1="120" x2="660" y2="120" stroke="#22303f"/>
+<g font-family="Exo 2,sans-serif" font-size="12" fill="#8796a8"><text x="0" y="124">0</text><text x="60" y="244" text-anchor="middle">Dec 4</text><text x="210" y="244" text-anchor="middle">Dec 6</text><text x="360" y="244" text-anchor="middle">Dec 8</text><text x="510" y="244" text-anchor="middle">Dec 10</text><text x="660" y="244" text-anchor="middle">Dec 12</text></g>
+<polyline fill="none" stroke="#e3a33b" stroke-width="3" stroke-dasharray="7 6" points="360,47.7 435,53.3 510,132.8 585,117.6 660,212"/>
+<polyline fill="none" stroke="#3ddc97" stroke-width="3.5" points="60,179.2 135,134.5 210,84.2 285,85.4 360,47.7 435,50.5 510,90.3 585,82.7 660,129.9"/>
+<circle cx="360" cy="47.7" r="5" fill="#3ddc97"/><circle cx="660" cy="129.9" r="5" fill="#3ddc97"/><circle cx="660" cy="212" r="5" fill="#e3a33b"/>
+<g font-family="Oxanium,sans-serif" font-weight="800" font-size="14" fill="currentColor"><text x="360" y="34" text-anchor="middle">+18.07</text><text x="60" y="200" text-anchor="middle">−14.80</text><text x="640" y="150" text-anchor="end">−2.47</text><text x="640" y="216" text-anchor="end">−23.01</text></g>
+</svg></div>
+
+<h2>Why winnings feel different</h2>
+
+<p>In 1990, Richard Thaler and Eric Johnson published a study with a title that says it all: <em>Gambling with the House Money and Trying to Break Even</em>. They found that people who had just won money were more willing to take risks they would normally turn down. The winnings sat in a separate mental account. Losing some of them didn't feel like losing your own money. It felt like giving back money that was never really yours.</p>
+
+<p>For a bettor this usually shows up in one of three ways. The stakes go up ("I'm playing with their money now"). The standards go down, and bets you would have skipped last week suddenly look fine. Or the bankroll gets split in two, with the original deposit treated carefully and the profit treated as free.</p>
+
+<blockquote>A unit you won on Tuesday buys exactly as much as a unit you deposited in October.</blockquote>
+
+<h2>What doubling up would have done</h2>
+
+<p>Take a bettor who followed every pick at one unit and, after Tuesday night, decided to play the profit harder: two units per pick from December 9. They didn't change which picks they took. They only changed the size.</p>
+
+<p>Those four nights lost 20.54 units at one unit. At two units they lose 41.08. The bettor who was 18.07 up on Tuesday finishes Saturday <b>23.01 units down</b>, instead of 2.47. The profit that felt free was gone by Thursday, and after that the doubled stakes were eating into their own money.</p>
+
+<p>Of course, in a week where the next four nights had gone well, the same bettor would have looked clever. That's the problem with the decision: it was made because of what had already happened, and what had already happened says nothing about what comes next.</p>
+
+<h2>The picks don't know the score</h2>
+
+<p>Whether our picks won or lost on Tuesday plays no part in Wednesday's picks. But you don't have to take that on faith; the record itself can show whether good nights tend to follow good nights.</p>
+
+<p>Across the season there were 20 nights that came right after a winning night. Their picks went 72 for 278 and made 4.73 units, a return of +1.7%. The 26 nights that came after a losing night went 101 for 399 and lost 14.84 units, −3.7%.</p>
+
+<div class="stat reveal"><div><b>+1.7%</b><span>Return on nights after a winning night</span></div><div><b>−3.7%</b><span>Return on nights after a losing night</span></div><div><b>±10–11</b><span>Points of normal noise on samples this size</span></div></div>
+
+<p>A gap of about five points looks like something until you set it against the noise. At the prices we bet, mostly between 2.00 and 8.00, one standard deviation on a sample of 278 picks is around 11 percentage points of return, and on 399 picks around 10. The difference between the two groups is half of that. It is exactly what you'd expect to see if yesterday's result had no effect on today's, which is what you should assume.</p>
+
+<h2>How big a normal week is</h2>
+
+<p>The swing itself also needs perspective. With these prices, the typical spread of results over four nights of picks, about 62 to 64 bets, is roughly 15 to 17 units either way. The 32.88-unit run was a little under twice that. The 20.54-unit drop was a little under one and a half times. Both are big, but a season of player props will produce several stretches like them. They are what variance looks like at average odds of 4.60, not a sign that anything changed in between.</p>
+
+<p>That matters because the house money effect is strongest right after the kind of run that is mostly luck. Long prices make the record jump, the jump feels like proof, and the proof feels like permission to bet bigger. We wrote about how much of our record rests on a handful of longshots in <a href="/blog/seven-longshots">Seven Tickets</a>. That same lumpiness is what produces weeks like this one.</p>
+
+<h2>The other half: the peak</h2>
+
+<p>Thaler and Johnson's title has a second half, and it's the one that bites on the way down. After a fall from a high point, many bettors stop measuring from where they started and start measuring from the peak. Our record on Saturday was 2.47 units down. Measured from Tuesday it was 20.54 down, and that version hurts far more. It is also the version that tempts people to raise stakes to "get back to where I was," which is chasing under another name. We looked at what that does in <a href="/blog/chasing-losses">Double or Nothing</a>.</p>
+
+<p>The peak is not a balance you lost. It is one point on a line that moves every night.</p>
+
+<h2>What to do with a good week</h2>
+<ul>
+<li><b>Size stakes from the bankroll, not the mood.</b> Pick a unit as a small, fixed share of money you can afford to lose, and change it on a schedule you set in advance, not after a hot weekend.</li>
+<li><b>Keep one bankroll.</b> Winnings and deposits are the same money. If you want to protect profit, withdraw it. Don't relabel it.</li>
+<li><b>Keep your standards.</b> If you wouldn't have made the bet last week, a good run is not a reason to make it now.</li>
+<li><b>Measure from the start.</b> Judge your record from your first bet, not from your best day.</li>
+</ul>
+
+<p>Our own stakes stay at one unit per pick, through good weeks and bad. It is not exciting. It is the only way the record means anything.</p>
