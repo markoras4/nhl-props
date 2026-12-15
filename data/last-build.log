@@ -1,29 +1,31 @@
-Season 2026-2027. Fetching schedule from 2026-12-14 ...
-  53 upcoming games over 7 days
+Season 2026-2027. Fetching schedule from 2026-12-15 ...
+  54 upcoming games over 7 days
 Fetching MoneyPuck season summaries ...
   seasons loaded: skaters [2021, 2022, 2023, 2024, 2025, 2026], teams [2021, 2022, 2023, 2024, 2025, 2026]
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
   5280 league games
 Fetching rosters for 32 teams ...
 Fetching 736 skaters and 74 goalies (careers + game logs) ...
-Fetching 531 recent box scores (hits, blocks) ...
-News: 104 injuries, likely starters for 23 games (+32 backup reports), line combinations for 32/32 teams, game-day lineups for 8 teams (2026-12-14, updated 2026-12-14T22:05:51.434Z)
-  shot maps: 531 games, 60186 attempts
-Model built: 53 games, 736 skaters (567 expected to play)
-Odds: bookmaker prices for 12 games, 424 players
-Odds: sharp-book prices for 1 games, 58 player markets
+Fetching 534 recent box scores (hits, blocks) ...
+News: 105 injuries, likely starters for 23 games (+30 backup reports), line combinations for 32/32 teams, game-day lineups for 8 teams (2026-12-14, updated 2026-12-14T22:05:51.434Z)
+Shot maps: downloading play-by-play for 3 new games ...
+  shot maps: 534 games, 60492 attempts
+Model built: 54 games, 736 skaters (569 expected to play)
+Odds: bookmaker prices for 11 games, 390 players
+Odds: sharp-book prices for 0 games, 0 player markets
   Stoiximan sync: 0 games, 0 player prices (last push 2026-12-13T12:58:07.421044+00:00, hourly)
-Public betting: splits for 12 games
-  season simulation: 10000 seasons, 813 games left, top Cup: CAR 44%, COL 13%, NJD 9%
+Public betting: splits for 11 games
+  season simulation: 10000 seasons, 810 games left, top Cup: CAR 45%, COL 14%, NJD 10%
 Futures odds: Cup 32, conference 32, division 8, playoffs 18, points 24
 Player projections: 736 skaters
 Goalie projections: 74 goalies
   awards: no player match for Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
-  history: MoneyPuck xG for 2026: 16,091 player-games
+  history: MoneyPuck xG for 2026: 16,176 player-games
+  history: 3 box scores for hits/blocks (2026)
   history: game-by-game files for 732 players (3 seasons)
-  archive: 7 past dates published (2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13)
-Best picks record: 697 graded, 179 won, -6.97 units
+  archive: 7 past dates published (2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14)
+Best picks record: 703 graded, 179 won, -12.97 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 3432 bets -36.3u, L 7183 bets -272.8u, F 4976 bets -201.1u
-Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-14.html
+Triage ledger: S 3468 bets -38.3u, L 7236 bets -293.6u, F 5004 bets -207.4u
+Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-15.html
