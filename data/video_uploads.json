@@ -75,6 +75,13 @@
     "url": "https://www.youtube.com/shorts/ZHqhrgh2Z0s",
     "video_id": "ZHqhrgh2Z0s"
   },
+  "board-2026-12-17:youtube": {
+    "file": "video/out/2026-12-17/board-2026-12-17-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:55:05Z",
+    "url": "https://www.youtube.com/shorts/ug8JqnvAf1w",
+    "video_id": "ug8JqnvAf1w"
+  },
   "hot-2026-11-16-van-uta:tiktok": {
     "file": "video/out/2026-11-17/hot-2026-11-17.mp4",
     "note": "Boeser/DeBrusk, replaces the ANA/WSH post",
@@ -122,6 +129,27 @@
     "uploaded_at": "2026-11-24T14:42:45Z",
     "url": "https://www.youtube.com/shorts/Fe-7SfjaHu4",
     "video_id": "Fe-7SfjaHu4"
+  },
+  "hot-2026-12-17:youtube": {
+    "file": "video/out/2026-12-17/hot-2026-12-17-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:55:09Z",
+    "url": "https://www.youtube.com/shorts/7qMMTqVY11E",
+    "video_id": "7qMMTqVY11E"
+  },
+  "lens-2026-12-17-ehlers:youtube": {
+    "file": "video/out/2026-12-17/lens-2026-12-17-ehlers-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:55:33Z",
+    "url": "https://www.youtube.com/shorts/61d6eLXrveg",
+    "video_id": "61d6eLXrveg"
+  },
+  "matchup-2026-12-17-car-uta:youtube": {
+    "file": "video/out/2026-12-17/matchup-2026-12-17-car-uta-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:55:29Z",
+    "url": "https://www.youtube.com/shorts/p8eahwusIZs",
+    "video_id": "p8eahwusIZs"
   },
   "night-2026-11-17:tiktok": {
     "file": "video/out/2026-11-17/night-2026-11-17.mp4",
@@ -191,6 +219,27 @@
     "uploaded_at": "2026-12-03T10:30:10Z",
     "url": "https://www.youtube.com/shorts/iykiRjpF-rs",
     "video_id": "iykiRjpF-rs"
+  },
+  "preview-CAR-UTA-2026-12-17:youtube": {
+    "file": "video/out/2026-12-17/preview-CAR-UTA-2026-12-17-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:55:24Z",
+    "url": "https://www.youtube.com/shorts/fp_5oKqCzFs",
+    "video_id": "fp_5oKqCzFs"
+  },
+  "preview-DAL-EDM-2026-12-17:youtube": {
+    "file": "video/out/2026-12-17/preview-DAL-EDM-2026-12-17-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:55:19Z",
+    "url": "https://www.youtube.com/shorts/k7ofsykcr80",
+    "video_id": "k7ofsykcr80"
+  },
+  "preview-LAK-PIT-2026-12-17:youtube": {
+    "file": "video/out/2026-12-17/preview-LAK-PIT-2026-12-17-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:55:14Z",
+    "url": "https://www.youtube.com/shorts/yfXkaTZn7bI",
+    "video_id": "yfXkaTZn7bI"
   },
   "report-2026-11-23:youtube": {
     "file": "video/out/2026-11-23/report-2026-11-23.mp4",

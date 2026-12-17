@@ -198,5 +198,34 @@
    "p": 0.641,
    "od": 1.7
   }
+ ],
+ "2026-12-17": [
+  {
+   "g": 2026020556,
+   "pid": 8478460,
+   "n": "Zach Werenski",
+   "market": "No Assist",
+   "grade": "S",
+   "p": 0.481,
+   "od": 2.3
+  },
+  {
+   "g": 2026020554,
+   "pid": 8476483,
+   "n": "Rickard Rakell",
+   "market": "Under 2.5 shots",
+   "grade": "S",
+   "p": 0.607,
+   "od": 1.78
+  },
+  {
+   "g": 2026020553,
+   "pid": 8481559,
+   "n": "Jack Hughes",
+   "market": "Over 3.5 shots",
+   "grade": "S",
+   "p": 0.562,
+   "od": 1.9
+  }
  ]
 }
