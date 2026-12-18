@@ -82,6 +82,13 @@
     "url": "https://www.youtube.com/shorts/ug8JqnvAf1w",
     "video_id": "ug8JqnvAf1w"
   },
+  "board-2026-12-18:youtube": {
+    "file": "video/out/2026-12-18/board-2026-12-18-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T15:10:47Z",
+    "url": "https://www.youtube.com/shorts/HKRGktqJgB4",
+    "video_id": "HKRGktqJgB4"
+  },
   "hot-2026-11-16-van-uta:tiktok": {
     "file": "video/out/2026-11-17/hot-2026-11-17.mp4",
     "note": "Boeser/DeBrusk, replaces the ANA/WSH post",
@@ -137,6 +144,13 @@
     "url": "https://www.youtube.com/shorts/7qMMTqVY11E",
     "video_id": "7qMMTqVY11E"
   },
+  "lab-2026-12-18-teams-luck:youtube": {
+    "file": "video/out/2026-12-18/lab-2026-12-18-teams-luck-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T15:11:06Z",
+    "url": "https://www.youtube.com/shorts/BDIfXig8g2I",
+    "video_id": "BDIfXig8g2I"
+  },
   "lens-2026-12-17-ehlers:youtube": {
     "file": "video/out/2026-12-17/lens-2026-12-17-ehlers-yt.mp4",
     "privacy": "public",
@@ -150,6 +164,13 @@
     "uploaded_at": "2026-12-17T15:55:29Z",
     "url": "https://www.youtube.com/shorts/p8eahwusIZs",
     "video_id": "p8eahwusIZs"
+  },
+  "matchup-2026-12-18-car-col:youtube": {
+    "file": "video/out/2026-12-18/matchup-2026-12-18-car-col-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T15:11:03Z",
+    "url": "https://www.youtube.com/shorts/AZg6tTKekIc",
+    "video_id": "AZg6tTKekIc"
   },
   "night-2026-11-17:tiktok": {
     "file": "video/out/2026-11-17/night-2026-11-17.mp4",
@@ -220,6 +241,13 @@
     "url": "https://www.youtube.com/shorts/iykiRjpF-rs",
     "video_id": "iykiRjpF-rs"
   },
+  "preview-CAR-COL-2026-12-18:youtube": {
+    "file": "video/out/2026-12-18/preview-CAR-COL-2026-12-18-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T15:10:58Z",
+    "url": "https://www.youtube.com/shorts/KSx9fpVpUR8",
+    "video_id": "KSx9fpVpUR8"
+  },
   "preview-CAR-UTA-2026-12-17:youtube": {
     "file": "video/out/2026-12-17/preview-CAR-UTA-2026-12-17-yt.mp4",
     "privacy": "public",
@@ -240,6 +268,20 @@
     "uploaded_at": "2026-12-17T15:55:14Z",
     "url": "https://www.youtube.com/shorts/yfXkaTZn7bI",
     "video_id": "yfXkaTZn7bI"
+  },
+  "preview-MTL-BUF-2026-12-18:youtube": {
+    "file": "video/out/2026-12-18/preview-MTL-BUF-2026-12-18-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T15:10:55Z",
+    "url": "https://www.youtube.com/shorts/m6FZxB22pkk",
+    "video_id": "m6FZxB22pkk"
+  },
+  "preview-NSH-NYR-2026-12-18:youtube": {
+    "file": "video/out/2026-12-18/preview-NSH-NYR-2026-12-18-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T15:10:51Z",
+    "url": "https://www.youtube.com/shorts/6X8FWs9NkRA",
+    "video_id": "6X8FWs9NkRA"
   },
   "report-2026-11-23:youtube": {
     "file": "video/out/2026-11-23/report-2026-11-23.mp4",
