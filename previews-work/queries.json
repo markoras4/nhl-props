@@ -1,10 +1,10 @@
 {
- "2026-12-17-stl-bos": ["David Pastrnak Bruins", "TD Garden Boston Bruins game", "Robert Thomas Blues", "Jordan Kyrou St. Louis Blues", "Charlie McAvoy Bruins"],
- "2026-12-17-cgy-tbl": ["Nikita Kucherov Lightning", "Amalie Arena Tampa Bay Lightning game", "Brayden Point Lightning", "Andrei Vasilevskiy", "Nazem Kadri Calgary Flames", "Scotiabank Saddledome Flames game"],
- "2026-12-17-lak-pit": ["Sidney Crosby Penguins", "PPG Paints Arena Penguins game", "Evgeni Malkin Penguins", "Adrian Kempe Kings", "Los Angeles Kings Crypto.com Arena game"],
- "2026-12-17-det-wsh": ["Alex Ovechkin Capitals", "Capital One Arena Capitals game", "Dylan Larkin Red Wings", "Lucas Raymond Red Wings", "Tom Wilson Capitals"],
- "2026-12-17-sea-cbj": ["Zach Werenski Blue Jackets", "Nationwide Arena Blue Jackets game", "Matty Beniers Kraken", "Jared McCann Kraken", "Kirill Marchenko"],
- "2026-12-17-tor-njd": ["Jack Hughes Devils", "Prudential Center Devils game", "Auston Matthews Maple Leafs", "William Nylander", "Nico Hischier Devils", "Jesper Bratt Devils"],
- "2026-12-17-dal-edm": ["Connor McDavid Oilers", "Leon Draisaitl Oilers", "Rogers Place Oilers game", "Jason Robertson Stars", "Miro Heiskanen Stars", "Mikko Rantanen Stars"],
- "2026-12-17-car-uta": ["Clayton Keller Utah", "Delta Center Utah hockey", "Sebastian Aho Hurricanes", "Andrei Svechnikov Hurricanes", "Logan Cooley", "Seth Jarvis Hurricanes"]
+ "2026-12-18-chi-ott": ["Tim Stutzle Senators", "Ottawa Senators game Canadian Tire Centre", "Brady Tkachuk Senators", "Connor Bedard Blackhawks", "Chicago Blackhawks United Center game", "Linus Ullmark"],
+ "2026-12-18-nsh-nyr": ["Mika Zibanejad Rangers", "Madison Square Garden Rangers game", "Adam Fox Rangers", "Filip Forsberg Predators", "Roman Josi Predators", "Steven Stamkos Predators"],
+ "2026-12-18-det-phi": ["Travis Konecny Flyers", "Philadelphia Flyers Wells Fargo Center game", "Matvei Michkov", "Dylan Larkin Red Wings", "Lucas Raymond Red Wings", "Moritz Seider"],
+ "2026-12-18-sea-pit": ["Sidney Crosby Penguins", "Evgeni Malkin Penguins", "Erik Karlsson Penguins", "Matty Beniers Kraken", "Jordan Eberle Kraken", "Seattle Kraken Climate Pledge Arena"],
+ "2026-12-18-mtl-buf": ["Tage Thompson Sabres", "Rasmus Dahlin Sabres", "Buffalo Sabres KeyBank Center game", "Nick Suzuki Canadiens", "Cole Caufield Canadiens", "Lane Hutson"],
+ "2026-12-18-ana-min": ["Matt Boldy Wild", "Joel Eriksson Ek", "Minnesota Wild Xcel Energy Center game", "Quinn Hughes", "Cutter Gauthier Ducks", "Anaheim Ducks Honda Center game"],
+ "2026-12-18-car-col": ["Cale Makar Avalanche", "Colorado Avalanche Ball Arena game", "Martin Necas", "Sebastian Aho Hurricanes", "Seth Jarvis Hurricanes", "Carolina Hurricanes PNC Arena game"],
+ "2026-12-18-nyi-vgk": ["Jack Eichel Golden Knights", "Vegas Golden Knights T-Mobile Arena game", "Mark Stone Golden Knights", "Bo Horvat Islanders", "Mathew Barzal Islanders", "Ilya Sorokin"]
 }
