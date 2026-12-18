@@ -1,10 +1,5 @@
 {
- "2026-12-18-chi-ott": ["Tim Stutzle Senators", "Ottawa Senators game Canadian Tire Centre", "Brady Tkachuk Senators", "Connor Bedard Blackhawks", "Chicago Blackhawks United Center game", "Linus Ullmark"],
- "2026-12-18-nsh-nyr": ["Mika Zibanejad Rangers", "Madison Square Garden Rangers game", "Adam Fox Rangers", "Filip Forsberg Predators", "Roman Josi Predators", "Steven Stamkos Predators"],
- "2026-12-18-det-phi": ["Travis Konecny Flyers", "Philadelphia Flyers Wells Fargo Center game", "Matvei Michkov", "Dylan Larkin Red Wings", "Lucas Raymond Red Wings", "Moritz Seider"],
- "2026-12-18-sea-pit": ["Sidney Crosby Penguins", "Evgeni Malkin Penguins", "Erik Karlsson Penguins", "Matty Beniers Kraken", "Jordan Eberle Kraken", "Seattle Kraken Climate Pledge Arena"],
- "2026-12-18-mtl-buf": ["Tage Thompson Sabres", "Rasmus Dahlin Sabres", "Buffalo Sabres KeyBank Center game", "Nick Suzuki Canadiens", "Cole Caufield Canadiens", "Lane Hutson"],
- "2026-12-18-ana-min": ["Matt Boldy Wild", "Joel Eriksson Ek", "Minnesota Wild Xcel Energy Center game", "Quinn Hughes", "Cutter Gauthier Ducks", "Anaheim Ducks Honda Center game"],
- "2026-12-18-car-col": ["Cale Makar Avalanche", "Colorado Avalanche Ball Arena game", "Martin Necas", "Sebastian Aho Hurricanes", "Seth Jarvis Hurricanes", "Carolina Hurricanes PNC Arena game"],
- "2026-12-18-nyi-vgk": ["Jack Eichel Golden Knights", "Vegas Golden Knights T-Mobile Arena game", "Mark Stone Golden Knights", "Bo Horvat Islanders", "Mathew Barzal Islanders", "Ilya Sorokin"]
+ "2026-12-18-mtl-buf": ["Buffalo Sabres", "Montreal Canadiens hockey game", "Sabres Canadiens", "Rasmus Dahlin", "Tage Thompson", "Nick Suzuki", "Bell Centre hockey", "KeyBank Center hockey"],
+ "2026-12-18-nsh-nyr": ["Nashville Predators hockey game", "Bridgestone Arena hockey", "Juuse Saros", "Filip Forsberg", "New York Rangers hockey game", "Vladimir Tarasenko Rangers"],
+ "2026-12-18-det-phi": ["Philadelphia Flyers hockey game", "Travis Konecny", "Sean Couturier", "Detroit Red Wings Little Caesars Arena game", "Alex DeBrincat Red Wings", "Lucas Raymond"]
 }
