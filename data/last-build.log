@@ -8,13 +8,14 @@ Fetching rosters for 32 teams ...
 Fetching 728 skaters and 75 goalies (careers + game logs) ...
 Fetching 566 recent box scores (hits, blocks) ...
 News: 107 injuries, likely starters for 27 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 18 teams (2026-12-19, updated 2026-12-19T18:12:36.279Z)
+  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-19 -> HTTP 403)
   shot maps: 566 games, 64112 attempts
 Model built: 34 games, 728 skaters (570 expected to play)
-Odds: bookmaker prices for 15 games, 250 players
+Odds: bookmaker prices for 15 games, 286 players
 Odds: sharp-book prices for 7 games, 350 player markets
-Public betting: splits for 8 games
+Public betting: splits for 14 games
   season simulation: 10000 seasons, 778 games left, top Cup: CAR 45%, COL 13%, NJD 9%
-Futures odds: Cup 32, conference 32, division 32, playoffs 22, points 32
+Futures odds: Cup 32, conference 32, division 16, playoffs 19, points 28
 Player projections: 728 skaters
 Goalie projections: 75 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
@@ -22,7 +23,8 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 17,179 player-games
   history: game-by-game files for 726 players (3 seasons)
   archive: 7 past dates published (2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18)
-Best picks record: 766 graded, 197 won, -22.65 units
+Best picks record: 768 graded, 197 won, -24.65 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 3706 bets -68.8u, L 7786 bets -316.5u, F 5335 bets -278.5u
+Triage ledger: S 3712 bets -70.9u, L 7802 bets -320.5u, F 5342 bets -280.8u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-19.html
+Note: 2 downloads failed - see data/errors.log
