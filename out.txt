@@ -1,0 +1,195 @@
+{
+ "2026-12-19-cgy-fla": [
+  [
+   "2026-12-19-cgy-fla_0.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Eeli Tolvanen, Will Borgen, Brady Tkachuk (53450732337).jpg",
+   "CC BY-SA 2.0",
+   5076,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-19-cgy-fla_1.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Jared McCann, Brady Tkachuk, Eeli Tolvanen and Will Borgen (53451657956).jpg",
+   "CC BY-SA 2.0",
+   6138,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-19-cgy-fla_2.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2024-01-04 - Joey Daccord, Jamie Oleksiak, Brian Dumoulin and Brady Tkachuk (53444441936).jpg",
+   "CC BY-SA 2.0",
+   4856,
+   "2024-01-04"
+  ],
+  [
+   "2026-12-19-cgy-fla_3.jpg",
+   "File:Ottawa Senators at Seattle Kraken - 2023-03-09 - Brady Tkachuk and Oliver Bjorkstrand (52739047017).jpg",
+   "CC BY-SA 2.0",
+   6046,
+   "2023-03-09"
+  ],
+  [
+   "2026-12-19-cgy-fla_4.jpg",
+   "File:P20260115DT-1084 President Donald Trump hosts the 2025 Stanley Cup champion Florida Panthers.jpg",
+   "Public domain",
+   3000,
+   "2026-01-15"
+  ],
+  [
+   "2026-12-19-cgy-fla_5.jpg",
+   "File:P20260224DT-2832.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-19-cgy-fla_6.jpg",
+   "File:P20260224DT-3002.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-19-cgy-fla_7.jpg",
+   "File:V20260224EH-2144.jpg",
+   "Public domain",
+   3000,
+   "2026-02-24"
+  ],
+  [
+   "2026-12-19-cgy-fla_8.jpg",
+   "File:Amerant Bank Arena during a game in November 2025 between the Panthers and Canucks.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2026-01-11"
+  ],
+  [
+   "2026-12-19-cgy-fla_9.jpg",
+   "File:Amerant Bank Arena during a Stanley Cup Playoffs game between the Panthers and Lightning on April 26, 2025.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2025-04-26"
+  ],
+  [
+   "2026-12-19-cgy-fla_10.jpg",
+   "File:Amerant Bank Arena before a first-round playoff game against the Tampa Bay Lightning during the 2023-24 season.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2024-05-13"
+  ],
+  [
+   "2026-12-19-cgy-fla_11.jpg",
+   "File:FLA Live Arena before a Florida Panthers playoff game.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2022-06-06"
+  ],
+  [
+   "2026-12-19-cgy-fla_12.jpg",
+   "File:Scotiabank Saddledome Intermission.jpg",
+   "CC BY-SA 4.0",
+   4624,
+   "2021-11-09"
+  ],
+  [
+   "2026-12-19-cgy-fla_13.jpg",
+   "File:Scotiabank Saddledome Pregame(1).jpg",
+   "CC BY-SA 4.0",
+   4624,
+   "2021-11-09"
+  ],
+  [
+   "2026-12-19-cgy-fla_14.jpg",
+   "File:Scotiabank Saddledome Pregame.jpg",
+   "CC BY-SA 4.0",
+   4624,
+   "2021-11-09"
+  ],
+  [
+   "2026-12-19-cgy-fla_15.jpg",
+   "File:Scotiabank Saddledome before the Flames and Oilers prospects (48714509332).jpg",
+   "CC BY 2.0",
+   4032,
+   "2019-09-10"
+  ]
+ ],
+ "2026-12-19-sjs-van": [
+  [
+   "2026-12-19-sjs-van_0.jpg",
+   "File:Macklin Celebrini San Jose Sharks Practice 2 Oct 2026 01.jpg",
+   "CC BY-SA 4.0",
+   4907,
+   "2026-10-02"
+  ],
+  [
+   "2026-12-19-sjs-van_1.jpg",
+   "File:Tyler Toffoli with the Manchester Monarchs.jpg",
+   "CC BY 4.0",
+   5120,
+   "2025-07-14"
+  ],
+  [
+   "2026-12-19-sjs-van_2.jpg",
+   "File:New Jersey Devils at Seattle Kraken - 2023-12-07 - Andr\u00e9 Burakovsky and Tyler Toffoli (53383487707).jpg",
+   "CC BY-SA 2.0",
+   4021,
+   "2023-12-07"
+  ],
+  [
+   "2026-12-19-sjs-van_3.jpg",
+   "File:New Jersey Devils at Seattle Kraken - 2023-12-07 - Yanni Gourde and Devil's Bench (53384563665).jpg",
+   "CC BY-SA 2.0",
+   3899,
+   "2023-12-07"
+  ],
+  [
+   "2026-12-19-sjs-van_4.jpg",
+   "File:Calgary Flames at Seattle Kraken - December 28, 2022 - soucy 12 28-4 (52596425370).jpg",
+   "CC BY-SA 2.0",
+   4356,
+   "2022-12-28"
+  ],
+  [
+   "2026-12-19-sjs-van_5.jpg",
+   "File:Kraken\u2013Canucks opening faceoff.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2026-02-28"
+  ],
+  [
+   "2026-12-19-sjs-van_6.jpg",
+   "File:Kraken\u2013Canucks opening faceoff 2026-09-19.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2026-09-19"
+  ],
+  [
+   "2026-12-19-sjs-van_7.jpg",
+   "File:Kraken\u2013Canucks warmups 2026-09-19.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2026-09-19"
+  ],
+  [
+   "2026-12-19-sjs-van_8.jpg",
+   "File:Canucks Warmups 9-27-24.jpg",
+   "CC BY-SA 4.0",
+   4032,
+   "2024-09-27"
+  ],
+  [
+   "2026-12-19-sjs-van_9.jpg",
+   "File:Sam Reinhart stands next to Quinn Hughes during a game against the Vancouver Canucks in November 2025.jpg",
+   "CC BY-SA 4.0",
+   3024,
+   "2025-11-17"
+  ],
+  [
+   "2026-12-19-sjs-van_10.jpg",
+   "File:Quinn Hughes in 2020 (1).jpg",
+   "CC BY-SA 4.0",
+   1241,
+   "2020-03-01"
+  ]
+ ]
+}
