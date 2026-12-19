@@ -7,14 +7,12 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 728 skaters and 75 goalies (careers + game logs) ...
 Fetching 566 recent box scores (hits, blocks) ...
-News: 107 injuries, likely starters for 26 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 20 teams (2026-12-19, updated 2026-12-19T20:19:40.661Z)
-  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-19 -> HTTP 403)
+News: 107 injuries, likely starters for 26 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 21 teams (2026-12-19, updated 2026-12-19T20:53:48.47Z)
   shot maps: 566 games, 64112 attempts
 Model built: 33 games, 728 skaters (570 expected to play)
-Odds: bookmaker prices for 15 games, 464 players
+Odds: bookmaker prices for 14 games, 499 players
 Odds: sharp-book prices for 6 games, 300 player markets
 Public betting: splits for 14 games
-Public betting: saved 1 locked splits (324 this season)
   season simulation: 10000 seasons, 778 games left, top Cup: CAR 45%, COL 13%, NJD 9%
 Futures odds: Cup 32, conference 32, division 16, playoffs 19, points 28
 Player projections: 728 skaters
@@ -28,4 +26,3 @@ Best picks record: 770 graded, 197 won, -26.65 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 3717 bets -72.8u, L 7817 bets -322.6u, F 5353 bets -283.3u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-19.html
-Note: 2 downloads failed - see data/errors.log
