@@ -7,12 +7,12 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 30 teams ...
 Fetching 676 skaters and 70 goalies (careers + game logs) ...
 Fetching 574 recent box scores (hits, blocks) ...
-News: 98 injuries, likely starters for 22 games (+28 backup reports), line combinations for 30/30 teams, game-day lineups for 16 teams (2026-12-20, updated 2026-12-20T18:37:26.204Z)
+News: 98 injuries, likely starters for 22 games (+28 backup reports), line combinations for 30/30 teams, game-day lineups for 18 teams (2026-12-20, updated 2026-12-20T20:29:23.337Z)
   shot maps: 576 games, 65296 attempts
 Model built: 35 games, 676 skaters (532 expected to play)
 Odds: bookmaker prices for 12 games, 248 players
 Odds: sharp-book prices for 7 games, 367 player markets
-Public betting: splits for 7 games
+Public betting: splits for 8 games
   season simulation: 10000 seasons, 768 games left, top Cup: CAR 44%, COL 13%, MIN 9%
 Futures odds: Cup 32, conference 32, division 16, playoffs 7, points 11
 Player projections: 676 skaters
@@ -22,7 +22,7 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 17,466 player-games
   history: game-by-game files for 674 players (3 seasons)
   archive: 7 past dates published (2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19)
-Best picks record: 786 graded, 203 won, -22.28 units
+Best picks record: 788 graded, 205 won, -11.78 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 3777 bets -75.9u, L 7963 bets -340.4u, F 5440 bets -270.6u
+Triage ledger: S 3784 bets -70.3u, L 7979 bets -338.7u, F 5448 bets -267.4u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-20.html
