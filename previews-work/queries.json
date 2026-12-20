@@ -1,4 +1,11 @@
 {
- "2026-12-19-cgy-fla": ["Brady Tkachuk", "Matthew Tkachuk", "Carter Verhaeghe", "Florida Panthers Amerant Bank Arena", "Jonathan Huberdeau", "Nazem Kadri Flames", "Calgary Flames Scotiabank Saddledome"],
- "2026-12-19-sjs-van": ["Macklin Celebrini Sharks", "San Jose Sharks SAP Center", "Tyler Toffoli", "Elias Pettersson Canucks", "Vancouver Canucks game", "Quinn Hughes Canucks"]
+ "2026-12-20-ott-chi": ["Tim Stutzle Senators", "Brady Tkachuk Senators", "Ottawa Senators Canadian Tire Centre", "Chicago Blackhawks United Center", "Frank Nazar Blackhawks", "Jake Sanderson"],
+ "2026-12-20-phi-bos": ["Matvei Michkov Flyers", "Travis Konecny Flyers", "David Pastrnak Bruins", "Boston Bruins TD Garden", "Charlie McAvoy", "Philadelphia Flyers Wells Fargo Center"],
+ "2026-12-20-tbl-det": ["Nikita Kucherov Lightning", "Jake Guentzel", "Lucas Raymond Red Wings", "Dylan Larkin", "Detroit Red Wings Little Caesars Arena", "Moritz Seider"],
+ "2026-12-20-dal-wpg": ["Jason Robertson Stars", "Mikko Rantanen Stars", "Kyle Connor Jets", "Mark Scheifele", "Winnipeg Jets Canada Life Centre", "Jake Oettinger"],
+ "2026-12-20-lak-buf": ["Tage Thompson Sabres", "Rasmus Dahlin", "Buffalo Sabres KeyBank Center", "Adrian Kempe Kings", "Quinton Byfield", "Los Angeles Kings Crypto.com Arena"],
+ "2026-12-20-nsh-njd": ["Jack Hughes Devils", "Nico Hischier", "New Jersey Devils Prudential Center", "Filip Forsberg Predators", "Roman Josi", "Juuse Saros"],
+ "2026-12-20-nyr-nyi": ["Ilya Sorokin Islanders", "Mathew Barzal", "New York Islanders UBS Arena", "Mika Zibanejad Rangers", "Artemi Panarin", "Rangers Islanders game"],
+ "2026-12-20-ana-edm": ["Connor McDavid Oilers", "Leon Draisaitl", "Evan Bouchard", "Edmonton Oilers Rogers Place", "Leo Carlsson Ducks", "Cutter Gauthier"],
+ "2026-12-20-sea-col": ["Cale Makar Avalanche", "Colorado Avalanche Ball Arena", "Matty Beniers Kraken", "Seattle Kraken Avalanche", "Brock Nelson", "Martin Necas"]
 }
