@@ -1,0 +1,87 @@
+<p>It's the holidays, the schedule is packed, and every betting app has the same button front and centre: add another leg. Three picks you like on their own become one ticket at 60 to 1. If each pick has an edge, the thinking goes, stacking them should stack the edge. And on paper, it does.</p>
+
+<p>Paper is the problem. A parlay doesn't just multiply your edge. It multiplies whatever is wrong with your numbers too, and it does that faster. Our own track record shows exactly how.</p>
+
+<h2>Where the numbers come from</h2>
+
+<p>Everything here comes from the All tab of our best picks, <code>data/bestpicks.json</code> on the site branch as built December 20, 2026. It covers October 25 to December 19: 54 nights and 784 graded picks (six voids left out), one unit per pick at the price when the pick locked. Nobody actually bet these as parlays. For this article we rebuilt every possible two-, three- and four-leg parlay from picks on the same night, using only picks from different games, and settled each ticket at one unit. That's 6,592 two-leg tickets, 39,424 three-leg tickets and 174,792 four-leg tickets. Nothing was filtered or re-graded.</p>
+
+<h2>What the picks promised</h2>
+
+<p>When a pick goes on the list, the model gives it a probability and the book gives it a price. Put those together and the average best pick promised a return of about 19% per bet. The model thought these picks would win 32.1% of the time, which over 784 picks comes to about 252 wins.</p>
+
+<p>They won 201. That's 25.6% of the time, about 80% of the wins the model expected. At the prices taken, the singles lost 25.09 units, or 3.2% per bet. Not a disaster, and over a sample this size not far from flat, but nowhere near 19%. We've written before about why the biggest edges on paper tend to be the biggest misses. The short version: the model's numbers are estimates, and the picks that look best are partly the ones where it guessed too high.</p>
+
+<h2>Now multiply</h2>
+
+<p>Here's what happens to those same picks when you tie them together. A parlay pays the product of the prices, so the model's promised edge compounds: about 41% on a two-leg ticket, 68% on three legs, 99% on four. Doubling your money on average, every ticket. That's what the maths says if every probability is right.</p>
+
+<div class="viz reveal"><h4>Promised against real</h4><p>Average return per one-unit ticket. Green: what the model's probabilities promised. Orange: what actually happened.</p>
+<svg viewBox="0 0 700 250" role="img" aria-label="Promised versus actual return for singles and parlays">
+<line x1="40" y1="160" x2="680" y2="160" stroke="#22303f"/>
+<g>
+<rect class="bar" x="80" y="137" width="50" height="23" rx="5" fill="#3ddc97"/><rect class="bar" style="transform-origin:top" x="136" y="160" width="50" height="4" rx="2" fill="#e3a33b"/>
+<rect class="bar" style="animation-delay:.08s" x="240" y="111" width="50" height="49" rx="5" fill="#3ddc97"/><rect class="bar" style="transform-origin:top;animation-delay:.08s" x="296" y="160" width="50" height="3" rx="2" fill="#e3a33b"/>
+<rect class="bar" style="animation-delay:.16s" x="400" y="79" width="50" height="81" rx="5" fill="#3ddc97"/><rect class="bar" style="transform-origin:top;animation-delay:.16s" x="456" y="160" width="50" height="7" rx="2" fill="#e3a33b"/>
+<rect class="bar" style="animation-delay:.24s" x="560" y="41" width="50" height="119" rx="5" fill="#3ddc97"/><rect class="bar" style="transform-origin:top;animation-delay:.24s" x="616" y="160" width="50" height="18" rx="3" fill="#e3a33b"/>
+</g>
+<g font-family="Oxanium,sans-serif" font-weight="800" font-size="14" fill="currentColor" text-anchor="middle">
+<text x="105" y="130">+19%</text><text x="161" y="181">−3.2%</text>
+<text x="265" y="104">+41%</text><text x="321" y="181">−2.6%</text>
+<text x="425" y="72">+68%</text><text x="481" y="185">−6.1%</text>
+<text x="585" y="34">+99%</text><text x="641" y="196">−15.4%</text>
+</g>
+<g font-family="Exo 2,sans-serif" font-size="13" fill="#8796a8" text-anchor="middle">
+<text x="133" y="232">Singles</text><text x="293" y="232">2 legs</text><text x="453" y="232">3 legs</text><text x="613" y="232">4 legs</text>
+</g></svg></div>
+
+<p>Real life went the other way. The two-leg tickets lost 2.6% per ticket, close to the singles, which over a sample like this can land either side by luck. Then the pattern shows up: three legs lost 6.1%, and four legs lost 15.4%. The more legs, the bigger the gap between what the paper said and what the scoreboard did.</p>
+
+<blockquote>The model's edge compounded on paper. Its errors compounded in real life.</blockquote>
+
+<h2>Why the gap grows</h2>
+
+<p>The reason is almost embarrassingly simple. Our picks won about 80% as often as the model thought they would. A two-leg ticket needs two of those picks to win, so it should come in about 80% × 80%, or 64%, as often as the model expects. Three legs: about 51%. Four legs: about 41%.</p>
+
+<div class="viz reveal"><h4>Share of promised wins that came in</h4><p>Real wins as a share of the wins the model expected. The marks show 80%, multiplied once for each leg.</p>
+<svg viewBox="0 0 700 200" role="img" aria-label="Actual wins as a share of model-expected wins">
+<g font-family="Exo 2,sans-serif" font-size="13" fill="#8796a8"><text x="0" y="37">Singles</text><text x="0" y="82">2 legs</text><text x="0" y="127">3 legs</text><text x="0" y="172">4 legs</text></g>
+<g>
+<rect x="110" y="20" width="500" height="26" rx="7" fill="#22303f" opacity=".5"/><rect class="bar" style="transform-origin:left;animation-name:growx" x="110" y="20" width="400" height="26" rx="7" fill="#3ddc97"/>
+<rect x="110" y="65" width="500" height="26" rx="7" fill="#22303f" opacity=".5"/><rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.1s" x="110" y="65" width="325" height="26" rx="7" fill="#3ddc97" opacity=".8"/>
+<rect x="110" y="110" width="500" height="26" rx="7" fill="#22303f" opacity=".5"/><rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.2s" x="110" y="110" width="245" height="26" rx="7" fill="#e3a33b" opacity=".85"/>
+<rect x="110" y="155" width="500" height="26" rx="7" fill="#22303f" opacity=".5"/><rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:.3s" x="110" y="155" width="170" height="26" rx="7" fill="#e3a33b"/>
+</g>
+<g stroke="currentColor" stroke-width="2.5"><line x1="510" y1="14" x2="510" y2="52"/><line x1="430" y1="59" x2="430" y2="97"/><line x1="365" y1="104" x2="365" y2="142"/><line x1="315" y1="149" x2="315" y2="187"/></g>
+<g font-family="Oxanium,sans-serif" font-weight="800" font-size="15" fill="currentColor"><text x="622" y="39">80%</text><text x="622" y="84">65%</text><text x="622" y="129">49%</text><text x="622" y="174">34%</text></g>
+<style>@keyframes growx{from{transform:scaleX(0)}}</style></svg></div>
+
+<p>That's very nearly what happened: 65%, 49% and 34%. A single pick that's a little too optimistic loses a little. Tie four of them together and the optimism gets multiplied four times. The model expected about 1,813 winning four-leg tickets out of 174,792. There were 610.</p>
+
+<p>And this is a model that was only modestly off. If your own read on a player is a bit more hopeful than the truth, which is how most of us bet, the same multiplication works on you.</p>
+
+<h2>The book's cut multiplies too</h2>
+
+<p>There's a second force, and it doesn't need any model at all. Every price carries the bookmaker's margin. Take a pure coin flip offered at 1.91 on both sides. A single bet on it loses about 4.5% on average. Put two of them in a parlay at 3.65 (a fair price would be 4.00) and you lose about 8.8%. Three legs pay 6.97 against a fair 8.00: about 12.9% gone. Four legs: about 16.8%.</p>
+
+<p>Nothing about the coin changed. The book's cut was taken once per leg, and the parlay stacks every cut into one ticket. That's why sportsbooks promote parlays so hard, and why the boosted parlay of the day is rarely the gift it looks like.</p>
+
+<h2>What it feels like from the inside</h2>
+
+<p>The averages hide how a parlay bettor actually lives. A four-leg ticket built from our picks won 0.35% of the time, about once every 287 tickets, at a typical price around 268. You can go a very long time without a winner and still be "due" nothing. Then one lands, and it feels like proof the method works. It isn't. It's the one ticket that paid for a stack of losers, and on average it didn't quite pay for all of them.</p>
+
+<p>That's the trap in its friendliest form. A big payout is memorable. The 286 quiet losses before it aren't.</p>
+
+<h2>When stacking is just arithmetic</h2>
+
+<p>None of this means a parlay is wrong by definition. If every leg truly has an edge, and the prices are fair, the edge does compound. And some same-game combinations are related in ways a book can misprice. But that's a high bar: every single leg has to be right, not just the average one, because one optimistic leg drags the whole ticket down. For most bettors, most of the time, a parlay is the fastest way to turn a small mistake into a big one.</p>
+
+<h2>Before you add a leg</h2>
+<ul>
+<li><b>Check the singles first.</b> If your picks don't make money one at a time, tying them together won't fix it. It will make it worse.</li>
+<li><b>Count the margin.</b> Every leg carries the book's cut. Four legs means paying it four times on one ticket.</li>
+<li><b>Expect long droughts.</b> A ticket at 60 to 1 or 260 to 1 can lose for months while doing exactly what the maths says.</li>
+<li><b>Size it like a longshot.</b> A parlay is one very unlikely bet, not several good ones. Stake it that way, or not at all.</li>
+</ul>
+
+<p>On the site, every best pick is shown and graded as a single, at the price when it locked. That's deliberate. It's the only way to see whether the picks themselves are any good, before anything multiplies the answer.</p>

@@ -1,0 +1,18 @@
+{
+ "slug": "parlay-math",
+ "section": "betting",
+ "title": "One Ticket, Four Legs: What Parlays Do to an Edge",
+ "deck": "On paper, our best picks promised about 19% per bet, and a four-leg parlay of them promised 99%. In real life the singles lost 3.2% and the four-leggers lost 15.4%. Why stacking picks multiplies the mistakes faster than the edge.",
+ "date": "2026-12-20",
+ "date_label": "December 20, 2026",
+ "read_min": 6,
+ "hero": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Winter_Classic_-_Vegas_Golden_Knights_at_Seattle_Kraken_-_January_1,_2024_-_Jonathan_Marchessault,_Vince_Dunn_and_Joey_Daccord_%2853441245715%29.jpg/1920px-Winter_Classic_-_Vegas_Golden_Knights_at_Seattle_Kraken_-_January_1,_2024_-_Jonathan_Marchessault,_Vince_Dunn_and_Joey_Daccord_%2853441245715%29.jpg",
+  "alt": "Jonathan Marchessault at the Seattle net as goaltender Joey Daccord and Vince Dunn dive across the ice at the 2024 Winter Classic",
+  "credit": "Golden Knights at Kraken, 2024 Winter Classic · Jenn G from Seattle, WA · CC BY-SA 2.0"
+ },
+ "credits": [
+  "Hero: <a href=\"https://commons.wikimedia.org/wiki/File:Winter_Classic_-_Vegas_Golden_Knights_at_Seattle_Kraken_-_January_1,_2024_-_Jonathan_Marchessault,_Vince_Dunn_and_Joey_Daccord_(53441245715).jpg\" rel=\"noopener\">Winter Classic, Vegas Golden Knights at Seattle Kraken, January 1, 2024</a> by Jenn G from Seattle, WA, CC BY-SA 2.0",
+  "Numbers: evenout track record, data/bestpicks.json on the site branch as built December 20, 2026, covering October 25 to December 19 (784 graded picks on the All tab over 54 nights, six voids left out), one unit per pick at the price at the lock. Parlays: every combination of two, three or four same-night picks from different games, rebuilt from those picks and prices for this article (6,592, 39,424 and 174,792 tickets), one unit per ticket. Model figures: each pick's model probability, multiplied across the legs. The coin-flip example is arithmetic, not data. Charts: evenout."
+ ]
+}
