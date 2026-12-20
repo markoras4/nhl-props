@@ -7,19 +7,20 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 725 skaters and 74 goalies (careers + game logs) ...
 Fetching 575 recent box scores (hits, blocks) ...
-News: 98 injuries, likely starters for 25 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 18 teams (2026-12-19, updated 2026-12-19T22:46:30.453Z)
+News: 111 injuries, likely starters for 24 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 4 teams (2026-12-19, updated 2026-12-20T09:58:54.159Z)
   shot maps: 575 games, 65166 attempts
 Model built: 36 games, 725 skaters (574 expected to play)
-Odds: bookmaker prices for 8 games, 285 players
-Odds: sharp-book prices for 8 games, 133 player markets
-Public betting: splits for 9 games
+Odds: bookmaker prices for 8 games, 284 players
+Odds: sharp-book prices for 7 games, 84 player markets
+Public betting: splits for 8 games
+Public betting: saved 1 locked splits (330 this season)
   season simulation: 10000 seasons, 769 games left, top Cup: CAR 45%, COL 13%, NJD 10%
-Futures odds: Cup 32, conference 32, division 0, playoffs 8, points 14
+Futures odds: Cup 32, conference 32, division 0, playoffs 8, points 12
 Player projections: 725 skaters
 Goalie projections: 74 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
-  history: MoneyPuck xG for 2026: 17,434 player-games
+  history: MoneyPuck xG for 2026: 17,466 player-games
   history: game-by-game files for 723 players (3 seasons)
   archive: 7 past dates published (2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19)
 Best picks record: 784 graded, 201 won, -25.09 units
