@@ -7,24 +7,23 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 30 teams ...
 Fetching 676 skaters and 70 goalies (careers + game logs) ...
 Fetching 576 recent box scores (hits, blocks) ...
-News: 106 injuries, likely starters for 17 games (+28 backup reports), line combinations for 30/30 teams, game-day lineups for 18 teams (2026-12-20, updated 2026-12-20T22:27:01.779Z)
-Shot maps: downloading play-by-play for 1 new games ...
+News: 105 injuries, likely starters for 16 games (+28 backup reports), line combinations for 30/30 teams, game-day lineups for 18 teams (2026-12-20, updated 2026-12-20T22:27:01.779Z)
   shot maps: 578 games, 65524 attempts
 Model built: 33 games, 676 skaters (535 expected to play)
-Odds: bookmaker prices for 6 games, 212 players
-Odds: sharp-book prices for 1 games, 60 player markets
-Public betting: splits for 6 games
+Odds: bookmaker prices for 5 games, 176 players
+Odds: sharp-book prices for 0 games, 0 player markets
+Public betting: splits for 5 games
+Public betting: saved 1 locked splits (338 this season)
   season simulation: 10000 seasons, 766 games left, top Cup: CAR 45%, COL 12%, NJD 9%
 Futures odds: Cup 32, conference 32, division 0, playoffs 6, points 10
 Player projections: 676 skaters
 Goalie projections: 70 goalies
   awards: no player match for Anton Frondell, Artur Akhtyamov, Artyom Levshunov, Bradley Nadeau, Carter Yakemchuk, Connor Bedard, Connor Ingram, Drake Batherson, Elvis Merzlikins, Felix Unger Sörum
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
-  history: MoneyPuck xG for 2026: 17,466 player-games
-  history: 1 box scores for hits/blocks (2026)
+  history: MoneyPuck xG for 2026: 17,529 player-games
   history: game-by-game files for 674 players (3 seasons)
   archive: 7 past dates published (2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19)
-Best picks record: 790 graded, 205 won, -13.78 units
+Best picks record: 792 graded, 206 won, -13.66 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 3798 bets -75.3u, L 7993 bets -342.6u, F 5450 bets -266.1u
+Triage ledger: S 3808 bets -69.9u, L 8009 bets -343.3u, F 5461 bets -261.9u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-20.html
