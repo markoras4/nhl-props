@@ -13,9 +13,8 @@ Model built: 33 games, 721 skaters (570 expected to play)
 Odds: bookmaker prices for 12 games, 429 players
 Odds: sharp-book prices for 1 games, 59 player markets
 Public betting: splits for 12 games
-Public betting: saved 1 locked splits (342 this season)
   season simulation: 10000 seasons, 759 games left, top Cup: CAR 45%, COL 13%, MIN 10%
-Futures odds: Cup 32, conference 32, division 32, playoffs 23, points 29
+Futures odds: Cup 32, conference 32, division 16, playoffs 18, points 23
 Player projections: 721 skaters
 Goalie projections: 76 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
@@ -23,7 +22,7 @@ Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 17,754 player-games
   history: game-by-game files for 719 players (3 seasons)
   archive: 7 past dates published (2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20)
-Best picks record: 804 graded, 209 won, -17.03 units
+Best picks record: 806 graded, 209 won, -19.03 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 3860 bets -78.1u, L 8116 bets -354.5u, F 5528 bets -264.2u
+Triage ledger: S 3870 bets -86.7u, L 8135 bets -359.0u, F 5537 bets -263.2u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-21.html
