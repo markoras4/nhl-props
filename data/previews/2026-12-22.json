@@ -1,0 +1,784 @@
+{
+ "date": "2026-12-22",
+ "written": "2026-12-22T08:30+01:00",
+ "previews": [
+  {
+   "id": 2026020590,
+   "slug": "2026-12-22-stl-tbl",
+   "photo": {
+    "src": "assets/previews/2026-12-22-stl-tbl.webp",
+    "alt": "Robert Thomas of the Blues skating up ice",
+    "author": "Jenn G from Seattle, WA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Louis_Blues_at_Seattle_Kraken_-_2024-01-26_-_Jared_McCann_and_Robert_Thomas_(53492181961).jpg",
+    "pos": "center 20%"
+   },
+   "en": {
+    "kicker": "Blues at Lightning",
+    "title": "Robert Thomas and the hot Blues test a Lightning side short on bodies",
+    "deck": "St. Louis has won three straight road games and scored 17 goals on the trip, but plays the second half of a back-to-back. Tampa Bay won the first meeting 7-2 in St. Louis on Dec. 13, though it's missing Andrei Vasilevskiy and several forwards. The model makes the Lightning favourites, just less clearly than the market does.",
+    "news": [
+     "Joel Hofer starts for St. Louis after Jordan Binnington made 34 saves in Monday's 7-5 win in Florida. Hofer is 15-9-3 with a .918 save percentage and three shutouts.",
+     "Vasilevskiy (upper body) missed the Lightning's weekend back-to-back in Toronto and Detroit, and Tampa's starter for Tuesday is not confirmed.",
+     "Yanni Gourde (lower body) is out for an extended period, and the Lightning list several other forwards on injured reserve.",
+     "Blues: Torey Krug (ankle) is out for the season, Dillon Dubé is out, and Pavel Buchnevich played through a lower-body injury on Monday."
+    ],
+    "records": [
+     "Robert Thomas passed 500 career points on Monday, sixth in Blues history.",
+     "Jimmy Snuggerud has 21 goals in 35 games.",
+     "The Blues' three straight road wins are their longest winning run of the season.",
+     "Tampa Bay is 11-5-2 at home but lost 4-1 in Detroit on Sunday."
+    ],
+    "betting": [
+     "Market: Lightning 1.41, Blues 3.00, about 68–32 without the margin. The model has Tampa at 64%, a little warmer on the Blues.",
+     "Total: over 5.5 is priced at 1.68 (about 57%). The model says 53%, and the last seven meetings averaged 5.7 goals.",
+     "Player chances (model): Guentzel 1+ point 65% (market about 69%), Thomas 1+ point 56% (market 53%), Broberg 1+ point 38%."
+    ]
+   },
+   "sv": {
+    "kicker": "Blues mot Lightning",
+    "title": "Robert Thomas och heta Blues utmanar ett tunnat Lightning",
+    "deck": "St. Louis har vunnit tre raka bortamatcher och gjort 17 mål på resan, men spelar andra matchen på två dagar. Tampa Bay vann första mötet med 7-2 i St. Louis den 13 december, men saknar Andrei Vasilevskiy och flera forwards. Modellen har Lightning som favorit, bara inte lika tydligt som marknaden.",
+    "news": [
+     "Joel Hofer startar för St. Louis efter att Jordan Binnington gjorde 34 räddningar i måndagens 7-5-seger i Florida. Hofer står på 15-9-3 med 91,8 % räddningar och tre nollor.",
+     "Vasilevskiy (överkroppen) missade Lightnings dubbelmatch i Toronto och Detroit i helgen, och Tampas målvakt på tisdag är inte bekräftad.",
+     "Yanni Gourde (underkroppen) är borta en längre tid, och Lightning har flera andra forwards på skadelistan.",
+     "Blues: Torey Krug (fotled) är borta resten av säsongen, Dillon Dubé är borta och Pavel Buchnevich spelade med en skada i underkroppen i måndags."
+    ],
+    "records": [
+     "Robert Thomas passerade 500 poäng i karriären i måndags, sjätte bäst i Blues historia.",
+     "Jimmy Snuggerud har 21 mål på 35 matcher.",
+     "Blues tre raka bortasegrar är säsongens längsta segerrad.",
+     "Tampa Bay har 11-5-2 hemma men förlorade med 4-1 i Detroit i söndags."
+    ],
+    "betting": [
+     "Marknaden: Lightning 1,41, Blues 3,00, ungefär 68–32 utan marginal. Modellen ger Tampa 64 %, lite mer för Blues.",
+     "Totalt: över 5,5 kostar 1,68 (cirka 57 %). Modellen säger 53 %, och de sju senaste mötena hade i snitt 5,7 mål.",
+     "Spelarchanser (modellen): Guentzel 1+ poäng 65 % (marknaden cirka 69 %), Thomas 1+ poäng 56 % (marknaden 53 %), Broberg 1+ poäng 38 %."
+    ]
+   },
+   "sources": [
+    {
+     "name": "ESPN preview",
+     "url": "https://www.espn.com/nhl/preview/_/gameId/401892983"
+    },
+    {
+     "name": "Yahoo: Blues win third straight",
+     "url": "https://sports.yahoo.com/general/articles/instant-analysis-blues-win-third-033623036.html"
+    },
+    {
+     "name": "Tampa Bay Times: injuries",
+     "url": "https://www.tampabay.com/sports/lightning/2026/12/19/andrei-vasilevskiy-yanni-gourde-jakob-pelletier-victor-hedman-brandon-hagel-nhl-tampa-bay-lightning/"
+    }
+   ]
+  },
+  {
+   "id": 2026020591,
+   "slug": "2026-12-22-bos-nyi",
+   "photo": {
+    "src": "assets/previews/2026-12-22-bos-nyi.webp",
+    "alt": "Brad Marchand in a Bruins jersey in 2016",
+    "author": "Lisa Gansky from New York, NY, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brad_Marchand_(25743189054).jpg",
+    "pos": "center 20%"
+   },
+   "en": {
+    "kicker": "Bruins at Islanders",
+    "title": "Schaefer's record-setting Islanders host a Bruins team under pressure",
+    "deck": "Matthew Schaefer scored twice on Sunday, including the overtime winner against the Rangers, and now has the most goals by a teenager in Islanders history. Boston arrives on a three-game skid, and the Boston Globe has floated a coaching change as the GM's one big move. The market sees a coin flip; the model leans slightly to the home side.",
+    "news": [
+     "Ilya Sorokin left Sunday's game with a lower-body injury and is day-to-day. Semyon Varlamov is the other option, and the Islanders recalled Josh Kotai.",
+     "Islanders: Bo Horvat (lower body) is out four to six weeks and Ryan Pulock is on injured reserve.",
+     "Bruins: Hampus Lindholm and Nikita Zadorov are on injured reserve, and Elias Lindholm is out at least four months after wrist surgery. David Pastrnak has played the last three games after a lower-body injury.",
+     "It's both teams' last game before the Christmas break, and they meet again on Dec. 26 in Boston."
+    ],
+    "records": [
+     "Schaefer has 34 goals, passing Bryan Trottier for the most goals by a teenager in franchise history.",
+     "Boston has lost three straight, is 3-7-0 in its last 10 and led for under five minutes in total over its last six games.",
+     "Jeremy Swayman is 13-12-1 with a .886 save percentage, the worst numbers of his career so far.",
+     "Bruins rookie James Hagens, who grew up in Hauppauge, plays his first NHL game on Long Island."
+    ],
+    "betting": [
+     "Market: Islanders 1.94, Bruins 1.90, about 49–51 without the margin. The model has the Islanders at 53%.",
+     "Total: over 5.5 is priced at 1.62 (about 59%). The model says 55%, though the last nine meetings averaged 6.8 goals.",
+     "Player chances (model): Schaefer 1+ point 60% and goal 27% (market about 29%), Zacha 1+ point 51% (market 56%), McAvoy 1+ point 49%."
+    ]
+   },
+   "sv": {
+    "kicker": "Bruins mot Islanders",
+    "title": "Rekordmannen Schaefers Islanders tar emot pressat Boston",
+    "deck": "Matthew Schaefer gjorde två mål i söndags, däribland segermålet i förlängningen mot Rangers, och har nu flest mål av en tonåring i Islanders historia. Boston kommer med tre raka förluster, och Boston Globe har lyft ett tränarbyte som general managerns stora drag. Marknaden ser en slantsingling, modellen lutar lite åt hemmalaget.",
+    "news": [
+     "Ilja Sorokin lämnade söndagens match med en skada i underkroppen och är osäker. Semjon Varlamov är alternativet, och Islanders har kallat upp Josh Kotai.",
+     "Islanders: Bo Horvat (underkroppen) är borta fyra till sex veckor och Ryan Pulock är skadad.",
+     "Bruins: Hampus Lindholm och Nikita Zadorov är skadade, och Elias Lindholm är borta minst fyra månader efter en handledsoperation. David Pastrnak har spelat de tre senaste matcherna efter en skada.",
+     "Det är båda lagens sista match före juluppehållet, och de möts igen den 26 december i Boston."
+    ],
+    "records": [
+     "Schaefer har 34 mål och har gått förbi Bryan Trottier som den tonåring som gjort flest mål i klubbens historia.",
+     "Boston har förlorat tre raka, har 3-7-0 på de tio senaste och har totalt lett under mindre än fem minuter på de sex senaste matcherna.",
+     "Jeremy Swayman har 13-12-1 och 88,6 % räddningar, hans sämsta siffror hittills i karriären.",
+     "Bruins rookie James Hagens, uppvuxen i Hauppauge, spelar sin första NHL-match på Long Island."
+    ],
+    "betting": [
+     "Marknaden: Islanders 1,94, Bruins 1,90, ungefär 49–51 utan marginal. Modellen ger Islanders 53 %.",
+     "Totalt: över 5,5 kostar 1,62 (cirka 59 %). Modellen säger 55 %, men de nio senaste mötena hade i snitt 6,8 mål.",
+     "Spelarchanser (modellen): Schaefer 1+ poäng 60 % och mål 27 % (marknaden cirka 29 %), Zacha 1+ poäng 51 % (marknaden 56 %), McAvoy 1+ poäng 49 %."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NHL.com: Islanders preview",
+     "url": "https://www.nhl.com/islanders/news/game-preview-islanders-vs-bruins-dec-22-2026"
+    },
+    {
+     "name": "Boston Globe: Sweeney and Sturm",
+     "url": "https://bostonglobe.com/2026/12/21/sports/nhl-bruins-analysis-don-sweeney-marco-sturm"
+    },
+    {
+     "name": "98.5 Sports Hub: Bruins-Flyers recap",
+     "url": "https://985thesportshub.com/2026/12/20/bruins-flyers-recap-4-1-loss/"
+    }
+   ]
+  },
+  {
+   "id": 2026020592,
+   "slug": "2026-12-22-njd-nyr",
+   "photo": {
+    "src": "assets/previews/2026-12-22-njd-nyr.webp",
+    "alt": "Rangers players including Alexis Lafrenière and Adam Fox during a stoppage",
+    "author": "Jenn G from Seattle, WA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_York_Rangers_at_Seattle_Kraken_-_October_21,_2023_-_Yanni_Gourde,_Alexis_Lafreniere,_Ryan_Lindgren,_Adam_Fox_(53283151520).jpg",
+    "pos": "center 25%"
+   },
+   "en": {
+    "kicker": "Devils at Rangers",
+    "title": "Jack Hughes brings 50 points to Broadway as the Devils look to bounce back",
+    "deck": "New Jersey is 27-10-0 and has outscored the Rangers 16-3 in two of the three meetings this season, but it has let third-period leads slip twice in a week. The Rangers took the last meeting 3-2 on a late Mika Zibanejad goal. The market likes the Devils clearly; the model sees a closer game.",
+    "news": [
+     "Connor Hellebuyck is the Devils' projected starter at 16-3-0 with a .912 save percentage. Dylan Garand (9-11-2, .901) is expected for the Rangers; neither is confirmed.",
+     "Igor Shesterkin is on season-ending injured reserve, so Garand and Jonathan Korpisalo carry the Rangers' net.",
+     "Devils: Brett Pesce (neck) and Johnathan Kovacevic (ankle) are expected out until the new year. Cody Glass returned on Sunday.",
+     "Rangers: Eeli Tolvanen, Oliver Bjorkstrand and Alberts Smits are on injured reserve; Gabe Perreault and Pavel Dorofeyev were activated on Dec. 19."
+    ],
+    "records": [
+     "Jack Hughes has 50 points (17 goals, 33 assists) in 37 games, the first Devil to reach 50 before the holiday break.",
+     "The Devils won 7-1 in October and 9-2 at the Garden on Dec. 7; the Rangers won 3-2 on Dec. 15 with 13 seconds left.",
+     "New Jersey is 8-2-0 in its last 10, but lost 3-2 to Nashville on Sunday after leading through two periods.",
+     "Nico Hischier leads the Devils with 19 goals; Alexis Lafrenière has 16 for the Rangers."
+    ],
+    "betting": [
+     "Market: Devils 1.63, Rangers 2.33, about 59–41 without the margin. The model has it 54–46, warmer on the Rangers.",
+     "Total: over 5.5 is priced at 1.60 (about 59%). The model says 54%, while the last 14 meetings averaged 6.6 goals.",
+     "Player chances (model): Jack Hughes 1+ point 70% (market about the same), Zibanejad 1+ point 56%, Fox 1+ point 54%. The model flags Luke Hughes' scoring as running hot."
+    ]
+   },
+   "sv": {
+    "kicker": "Devils mot Rangers",
+    "title": "Jack Hughes tar med sig 50 poäng till Broadway när Devils vill resa sig",
+    "deck": "New Jersey har 27-10-0 och har vunnit två av säsongens tre möten med sammanlagt 16-3, men har tappat ledningar i tredje perioden två gånger på en vecka. Rangers vann senaste mötet med 3-2 på ett sent mål av Mika Zibanejad. Marknaden gillar Devils tydligt, modellen ser en jämnare match.",
+    "news": [
+     "Connor Hellebuyck väntas starta för Devils med 16-3-0 och 91,2 % räddningar. Dylan Garand (9-11-2, 90,1 %) väntas stå för Rangers; ingen av dem är bekräftad.",
+     "Igor Shesterkin är skadad resten av säsongen, så Garand och Jonathan Korpisalo delar på Rangers mål.",
+     "Devils: Brett Pesce (nacke) och Johnathan Kovacevic (fotled) väntas vara borta till efter nyår. Cody Glass kom tillbaka i söndags.",
+     "Rangers: Eeli Tolvanen, Oliver Bjorkstrand och Alberts Smits är skadade, medan Gabe Perreault och Pavel Dorofejev aktiverades den 19 december."
+    ],
+    "records": [
+     "Jack Hughes har 50 poäng (17 mål, 33 assist) på 37 matcher, förste Devils-spelaren att nå 50 före juluppehållet.",
+     "Devils vann med 7-1 i oktober och 9-2 i Madison Square Garden den 7 december; Rangers vann med 3-2 den 15 december med 13 sekunder kvar.",
+     "New Jersey har 8-2-0 på de tio senaste, men förlorade med 3-2 mot Nashville i söndags efter att ha lett efter två perioder.",
+     "Nico Hischier leder Devils med 19 mål; Alexis Lafrenière har 16 för Rangers."
+    ],
+    "betting": [
+     "Marknaden: Devils 1,63, Rangers 2,33, ungefär 59–41 utan marginal. Modellen säger 54–46, mer för Rangers.",
+     "Totalt: över 5,5 kostar 1,60 (cirka 59 %). Modellen säger 54 %, medan de 14 senaste mötena hade i snitt 6,6 mål.",
+     "Spelarchanser (modellen): Jack Hughes 1+ poäng 70 % (ungefär som marknaden), Zibanejad 1+ poäng 56 %, Fox 1+ poäng 54 %. Modellen flaggar att Luke Hughes poängproduktion går varmt."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NJ Hockey Now: Devils vs Rangers",
+     "url": "https://newjerseyhockeynow.com/devils-game-38-projected-lines-how-to-watch-vs-rangers/"
+    },
+    {
+     "name": "Hudson River Blue: Devils rout Rangers 9-2",
+     "url": "https://www.hudsonriverblue.com/devils-rout-rangers-9-2-tolvanen-hurt-as-garand-gets-the-call-against-carolina/"
+    },
+    {
+     "name": "Forever Blueshirts: Shesterkin on season-ending IR",
+     "url": "https://www.foreverblueshirts.com/new-york-rangers-news/igor-shesterkin-done-for-2026-27-placed-on-season-ending-ir"
+    }
+   ]
+  },
+  {
+   "id": 2026020593,
+   "slug": "2026-12-22-buf-pit",
+   "photo": {
+    "src": "assets/previews/2026-12-22-buf-pit.webp",
+    "alt": "Penguins players celebrating a goal",
+    "author": "Keith Allison from Hanover, MD, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Penguins_(33775573563).jpg",
+    "pos": "center 30%"
+   },
+   "en": {
+    "kicker": "Sabres at Penguins",
+    "title": "Five-game winning streak meets a banged-up Penguins lineup",
+    "deck": "Buffalo has won five straight and Ukko-Pekka Luukkonen has won three starts in a row, but the injuries are piling up. Pittsburgh is without Rickard Rakell and may be without Evgeni Malkin again. The market makes the Sabres slight favourites; the model tips it slightly the other way.",
+    "news": [
+     "Sabres: Jiri Kulich got banged up on Sunday and is questionable. Jason Zucker (upper body) is on injured reserve, and Noah Ostlund and Mattias Samuelsson could be back in late December or early January.",
+     "Penguins: Rakell is on injured reserve and Malkin (upper body) is day-to-day after missing Saturday's game.",
+     "Pittsburgh's starting goalie has not been announced.",
+     "Erik Karlsson scored twice in the Penguins' 5-4 overtime win over Seattle on Saturday."
+    ],
+    "records": [
+     "Buffalo is 7-2-1 in its last 10, and Luukkonen is 4-1-0 with a .920 save percentage in December.",
+     "Zach Benson has 12 goals and 38 points in 34 games, and Rasmus Dahlin has a six-game point streak.",
+     "Pittsburgh won the first meeting 6-3 on Nov. 27.",
+     "The last 10 meetings averaged 6.9 goals."
+    ],
+    "betting": [
+     "Market: Sabres 1.84, Penguins 2.02, about 52–48 without the margin. The model has the Penguins at 52%.",
+     "Total: over 5.5 is priced at 1.50 (about 63%). The model is close at 61%, in line with these teams' scoring history.",
+     "Player chances (model): Crosby 1+ point 65%, Benson 1+ point 65% (market about 62%), Dahlin 1+ point 62%."
+    ]
+   },
+   "sv": {
+    "kicker": "Sabres mot Penguins",
+    "title": "Fem raka segrar möter ett skadedrabbat Pittsburgh",
+    "deck": "Buffalo har vunnit fem raka och Ukko-Pekka Luukkonen har vunnit tre starter i följd, men skadorna hopar sig. Pittsburgh saknar Rickard Rakell och kan bli utan Jevgenij Malkin igen. Marknaden har Sabres som knappa favoriter, modellen lutar åt andra hållet.",
+    "news": [
+     "Sabres: Jiri Kulich fick en smäll i söndags och är osäker. Jason Zucker (överkroppen) är skadad, och Noah Östlund och Mattias Samuelsson kan vara tillbaka i slutet av december eller början av januari.",
+     "Penguins: Rakell är skadad och Malkin (överkroppen) är osäker efter att ha missat lördagens match.",
+     "Pittsburghs målvakt är inte klar.",
+     "Erik Karlsson gjorde två mål när Penguins vann med 5-4 efter förlängning mot Seattle i lördags."
+    ],
+    "records": [
+     "Buffalo har 7-2-1 på de tio senaste, och Luukkonen har 4-1-0 med 92,0 % räddningar i december.",
+     "Zach Benson har 12 mål och 38 poäng på 34 matcher, och Rasmus Dahlin har gjort poäng i sex raka.",
+     "Pittsburgh vann första mötet med 6-3 den 27 november.",
+     "De tio senaste mötena hade i snitt 6,9 mål."
+    ],
+    "betting": [
+     "Marknaden: Sabres 1,84, Penguins 2,02, ungefär 52–48 utan marginal. Modellen ger Penguins 52 %.",
+     "Totalt: över 5,5 kostar 1,50 (cirka 63 %). Modellen ligger nära med 61 %, i linje med lagens målhistorik.",
+     "Spelarchanser (modellen): Crosby 1+ poäng 65 %, Benson 1+ poäng 65 % (marknaden cirka 62 %), Dahlin 1+ poäng 62 %."
+    ]
+   },
+   "sources": [
+    {
+     "name": "AP via ABC News",
+     "url": "https://abcnews.com/Sports/wireStory/penguins-host-sabres-karlssons-2-goal-performance-139085256"
+    },
+    {
+     "name": "The Hockey News: Sabres injuries",
+     "url": "https://thehockeynews.com/nhl/buffalo-sabres/latest-news/streaking-sabres-seeing-injuries-piling-up"
+    },
+    {
+     "name": "Finger Lakes 1: Sabres beat Kings",
+     "url": "https://www.fingerlakes1.com/2026/12/20/sabres-look-for-fifth-straight-win-as-kings-visit-buffalo-sunday/"
+    }
+   ]
+  },
+  {
+   "id": 2026020594,
+   "slug": "2026-12-22-mtl-cbj",
+   "photo": {
+    "src": "assets/previews/2026-12-22-mtl-cbj.webp",
+    "alt": "The Bell Centre lit up for a Canadiens game",
+    "author": "Danclahane",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell_Centre_Montreal_April_2016.JPG"
+   },
+   "en": {
+    "kicker": "Canadiens at Blue Jackets",
+    "title": "Blue Jackets ride a three-game streak into a quick rematch with Montreal",
+    "deck": "Columbus won in overtime in Philadelphia on Monday and plays again 24 hours later, chasing a fourth straight win. Montreal won 5-2 in Columbus 10 days ago and comes off an overtime win in Minnesota. The market leans clearly to the Canadiens; the model has it level.",
+    "news": [
+     "Adam Fantilli scored twice on Monday, including the overtime winner, and Sean Monahan tied it with 36.6 seconds left. Cam Talbot played, so Jet Greaves is the likely starter, though it isn't confirmed.",
+     "Jacob Fowler made 42 saves in the Canadiens' 4-3 overtime win in Minnesota on Saturday, Montreal's first win there since 2011.",
+     "Chris Kreider, Kaiden Guhle and Ivan Demidov all travelled with Montreal; Demidov has been dealing with ankle discomfort and his status is unclear.",
+     "Valeri Nichushkin had four points when Columbus beat Los Angeles 6-5 in a shootout on Saturday."
+    ],
+    "records": [
+     "Columbus has won three straight and is 7-3-0 in its last 10.",
+     "Montreal is 4-3-3 in its last 10; Fowler is 12-6-4 with a .909 save percentage.",
+     "Greaves is 6-11-0 with a .888 save percentage.",
+     "Montreal last played on Saturday, while Columbus is on the second night of a back-to-back."
+    ],
+    "betting": [
+     "Market: Canadiens 1.61, Blue Jackets 2.38, about 60–40 without the margin. The model has it 50–50, one of the bigger gaps of the night.",
+     "Total: over 5.5 is priced at 1.71 (about 55%). The model says 56%, and the last 10 meetings averaged 6.2 goals.",
+     "Player chances (model): Suzuki 1+ point 66%, Werenski 1+ point 62%, Coyle 1+ point 52% (market about 45%)."
+    ]
+   },
+   "sv": {
+    "kicker": "Canadiens mot Blue Jackets",
+    "title": "Blue Jackets tar med sig tre raka segrar in i snabbt returmöte med Montreal",
+    "deck": "Columbus vann efter förlängning i Philadelphia i måndags och spelar igen ett dygn senare, på jakt efter fjärde raka segern. Montreal vann med 5-2 i Columbus för tio dagar sedan och kommer från en seger efter förlängning i Minnesota. Marknaden lutar tydligt åt Canadiens, modellen ser det som helt jämnt.",
+    "news": [
+     "Adam Fantilli gjorde två mål i måndags, däribland segermålet i förlängningen, och Sean Monahan kvitterade med 36,6 sekunder kvar. Cam Talbot stod, så Jet Greaves väntas starta, men det är inte bekräftat.",
+     "Jacob Fowler gjorde 42 räddningar när Canadiens vann med 4-3 efter förlängning i Minnesota i lördags, Montreals första seger där sedan 2011.",
+     "Chris Kreider, Kaiden Guhle och Ivan Demidov reste alla med Montreal; Demidov har haft känningar i fotleden och hans status är oklar.",
+     "Valeri Nitjusjkin gjorde fyra poäng när Columbus slog Los Angeles med 6-5 efter straffar i lördags."
+    ],
+    "records": [
+     "Columbus har vunnit tre raka och har 7-3-0 på de tio senaste.",
+     "Montreal har 4-3-3 på de tio senaste; Fowler har 12-6-4 och 90,9 % räddningar.",
+     "Greaves har 6-11-0 och 88,8 % räddningar.",
+     "Montreal spelade senast i lördags, medan Columbus spelar andra matchen på två dagar."
+    ],
+    "betting": [
+     "Marknaden: Canadiens 1,61, Blue Jackets 2,38, ungefär 60–40 utan marginal. Modellen säger 50–50, en av kvällens större skillnader.",
+     "Totalt: över 5,5 kostar 1,71 (cirka 55 %). Modellen säger 56 %, och de tio senaste mötena hade i snitt 6,2 mål.",
+     "Spelarchanser (modellen): Suzuki 1+ poäng 66 %, Werenski 1+ poäng 62 %, Coyle 1+ poäng 52 % (marknaden cirka 45 %)."
+    ]
+   },
+   "sources": [
+    {
+     "name": "ESPN: Blue Jackets at Flyers recap",
+     "url": "https://www.espn.com/nhl/recap?gameId=401892980"
+    },
+    {
+     "name": "TSN: Canadiens win in Minnesota",
+     "url": "https://www.tsn.ca/nhl/article/canadiens-win-in-minnesota-for-first-time-in-15-years-beating-wild-in-ot/"
+    },
+    {
+     "name": "TSN: Kreider, Guhle, Demidov travel",
+     "url": "https://www.tsn.ca/nhl/article/canadiens-kreider-guhle-demidov-to-travel-with-team-on-three-game-road-trip/"
+    }
+   ]
+  },
+  {
+   "id": 2026020595,
+   "slug": "2026-12-22-tor-det",
+   "photo": {
+    "src": "assets/previews/2026-12-22-tor-det.webp",
+    "alt": "Wide view of Little Caesars Arena during a Red Wings game",
+    "author": "SecretName101",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicago_Blackhawks_at_Detroit_Red_Wings_20180125_203020.jpg"
+   },
+   "en": {
+    "kicker": "Maple Leafs at Red Wings",
+    "title": "Hiller's sinking Leafs run into Detroit's unbeaten rookie goalie",
+    "deck": "Toronto has lost five straight, sits last in the Atlantic at 12-20-6 and plays the night after a 3-0 home loss to Washington, with fans chanting for coach Jim Hiller's job. Detroit has found a lift in Michal Postava, who has not lost in regulation in his first six NHL games. Model and market both favour the Red Wings by a similar margin.",
+    "news": [
+     "Hiller benched William Nylander for the whole third period on Monday. John Tavares publicly backed the coach after Saturday's loss.",
+     "Postava is the expected starter for Detroit after going 4-0-1 with a 1.23 goals-against average and a .948 save percentage.",
+     "Max Domi remains out indefinitely after complications from off-season back surgery.",
+     "Toronto's starting goalie for the back-to-back has not been confirmed."
+    ],
+    "records": [
+     "The Leafs are 2-6-2 in their last 10 and scored 1.4 goals a game over the last five.",
+     "Postava is the fourth goalie to win his first four starts with Detroit, which is 0-6-2 in its last eight games started by John Gibson or Daniil Tarasov.",
+     "Detroit beat Tampa Bay 4-1 on Sunday, with Simon Edvinsson scoring his first goal of the season.",
+     "Nylander has 304 goals and 719 points in 788 career games."
+    ],
+    "betting": [
+     "Market: Red Wings 1.66, Leafs 2.28, about 58–42 without the margin. The model agrees and has Detroit at 60%.",
+     "Total: over 5.5 is priced at 1.73 (about 55%). The model says 53%; only 47% of Detroit's games have gone over.",
+     "Player chances (model): Raymond 1+ point 66% (market about 62%), Matthews 1+ point 57% (market 63%), Seider 1+ point 50%."
+    ]
+   },
+   "sv": {
+    "kicker": "Maple Leafs mot Red Wings",
+    "title": "Hillers rasande Leafs möter Detroits obesegrade rookiemålvakt",
+    "deck": "Toronto har förlorat fem raka, ligger sist i Atlantic med 12-20-6 och spelar kvällen efter en 0-3-förlust hemma mot Washington, medan fansen ropar efter tränaren Jim Hillers huvud. Detroit har fått en skjuts av Michal Postava, som inte förlorat under full tid på sina sex första NHL-matcher. Modell och marknad har Red Wings som favorit med ungefär samma marginal.",
+    "news": [
+     "Hiller petade William Nylander hela tredje perioden i måndags. John Tavares ställde sig offentligt bakom tränaren efter lördagens förlust.",
+     "Postava väntas starta för Detroit efter 4-0-1, 1,23 insläppta mål per match och 94,8 % räddningar.",
+     "Max Domi är borta på obestämd tid efter komplikationer från en ryggoperation i somras.",
+     "Torontos målvakt i andra matchen på två dagar är inte bekräftad."
+    ],
+    "records": [
+     "Leafs har 2-6-2 på de tio senaste och gjorde 1,4 mål per match de senaste fem.",
+     "Postava är den fjärde målvakten som vunnit sina fyra första starter för Detroit, som har 0-6-2 i de åtta senaste matcherna där John Gibson eller Daniil Tarasov startat.",
+     "Detroit slog Tampa Bay med 4-1 i söndags, där Simon Edvinsson gjorde säsongens första mål.",
+     "Nylander har 304 mål och 719 poäng på 788 matcher i karriären."
+    ],
+    "betting": [
+     "Marknaden: Red Wings 1,66, Leafs 2,28, ungefär 58–42 utan marginal. Modellen håller med och ger Detroit 60 %.",
+     "Totalt: över 5,5 kostar 1,73 (cirka 55 %). Modellen säger 53 %; bara 47 % av Detroits matcher har gått över.",
+     "Spelarchanser (modellen): Raymond 1+ poäng 66 % (marknaden cirka 62 %), Matthews 1+ poäng 57 % (marknaden 63 %), Seider 1+ poäng 50 %."
+    ]
+   },
+   "sources": [
+    {
+     "name": "TSN: Nylander benched in loss to Capitals",
+     "url": "https://www.tsn.ca/nhl/article/nylander-doesnt-play-a-shift-in-third-period-as-maple-leafs-get-shut-out-by-capitals-extending-winless-streak-to-five-games/"
+    },
+    {
+     "name": "NHL.com: Lightning at Red Wings recap",
+     "url": "https://www.nhl.com/news/tampa-bay-lightning-detroit-red-wings-game-recap-december-20-2026"
+    },
+    {
+     "name": "TSN: fans call for Hiller's firing",
+     "url": "https://www.tsn.ca/nhl/article/maple-leafs-in-search-of-answers-after-another-loss-fans-calling-for-hillers-firing/"
+    }
+   ]
+  },
+  {
+   "id": 2026020596,
+   "slug": "2026-12-22-wpg-nsh",
+   "photo": {
+    "src": "assets/previews/2026-12-22-wpg-nsh.webp",
+    "alt": "Mark Scheifele of the Jets battling for the puck",
+    "author": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Winnipeg_Jets_at_Washington_Capitals_-_January_18,_2022_-_Nic_Dowd_and_Mark_Scheifele_(51832204797).jpg",
+    "pos": "center 25%"
+   },
+   "en": {
+    "kicker": "Jets at Predators",
+    "title": "Mark Scheifele plays game 1,000, all of them for the Jets",
+    "deck": "Scheifele becomes the first player to reach 1,000 games entirely in a Jets uniform, and he already holds the franchise records for goals, assists and points. Winnipeg is chasing a wild-card spot and may be without Kyle Connor, while Nashville has won two straight. The market and the model both lean to the Predators, the market a bit more.",
+    "news": [
+     "Connor was hit by a teammate's shot late on Sunday, and Elias Salomonsson left after blocking a shot. Both were to be decided at the morning skate.",
+     "Goalie Nico Daws is ill and did not travel, per coach Scott Arniel.",
+     "Morgan Barron plays his first game since signing a seven-year extension.",
+     "Nino Niederreiter faces Winnipeg for the first time since his trade to Nashville this month."
+    ],
+    "records": [
+     "Scheifele has 385 goals, 564 assists and 949 points, all Jets records.",
+     "Nashville has the league's best penalty kill at 90%; Winnipeg's ranks 23rd.",
+     "The Predators beat the Rangers 5-1 and the Devils 3-2 in their last two games.",
+     "Winnipeg is three points behind Dallas for the last wild card and four behind Nashville."
+    ],
+    "betting": [
+     "Market: Predators 1.67, Jets 2.25, about 57–43 without the margin. The model has Nashville at 54%.",
+     "Total: over 5.5 is priced at 1.66 (about 57%). The model is at 58%, so the two agree.",
+     "Player chances (model): Connor 1+ point 68% if he plays, Forsberg 1+ point 66%, Josi 1+ point 61%."
+    ]
+   },
+   "sv": {
+    "kicker": "Jets mot Predators",
+    "title": "Mark Scheifele spelar match 1 000, alla för Jets",
+    "deck": "Scheifele blir den förste att nå 1 000 matcher helt i Jets-tröjan, och han äger redan klubbrekorden i mål, assist och poäng. Winnipeg jagar en wildcard-plats och kan bli utan Kyle Connor, medan Nashville har vunnit två raka. Både marknad och modell lutar åt Predators, marknaden lite mer.",
+    "news": [
+     "Connor träffades av en lagkamrats skott sent i söndags, och Elias Salomonsson gick av efter en skottblockering. Båda skulle avgöras på morgonträningen.",
+     "Målvakten Nico Daws är sjuk och reste inte med laget, enligt tränaren Scott Arniel.",
+     "Morgan Barron spelar sin första match sedan han skrev på en sjuårig förlängning.",
+     "Nino Niederreiter möter Winnipeg för första gången sedan han tradades till Nashville den här månaden."
+    ],
+    "records": [
+     "Scheifele har 385 mål, 564 assist och 949 poäng, alla Jets-rekord.",
+     "Nashville har ligans bästa boxplay på 90 %; Winnipegs är 23:e.",
+     "Predators slog Rangers med 5-1 och Devils med 3-2 i sina två senaste matcher.",
+     "Winnipeg ligger tre poäng bakom Dallas om sista wildcard-platsen och fyra bakom Nashville."
+    ],
+    "betting": [
+     "Marknaden: Predators 1,67, Jets 2,25, ungefär 57–43 utan marginal. Modellen ger Nashville 54 %.",
+     "Totalt: över 5,5 kostar 1,66 (cirka 57 %). Modellen ligger på 58 %, så de är överens.",
+     "Spelarchanser (modellen): Connor 1+ poäng 68 % om han spelar, Forsberg 1+ poäng 66 %, Josi 1+ poäng 61 %."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NHL.com: Jets gameday",
+     "url": "https://www.nhl.com/jets/news/gameday-jets-at-predators-x4775"
+    },
+    {
+     "name": "NHL.com: Scheifele's 1,000-game journey",
+     "url": "https://www.nhl.com/jets/news/mark-scheifele-s-1-000-game-journey"
+    },
+    {
+     "name": "theScore: Jets at Predators",
+     "url": "https://www.thescore.com/nhl/event/35576"
+    }
+   ]
+  },
+  {
+   "id": 2026020597,
+   "slug": "2026-12-22-cgy-dal",
+   "photo": {
+    "src": "assets/previews/2026-12-22-cgy-dal.webp",
+    "alt": "Jake Oettinger in the Stars net during a playoff game",
+    "author": "Jenn G from Seattle, WA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dallas_Stars_at_Seattle_Kraken_-_May_13,_2023_-_Round_2_Game_6_-_Jake_Oettinger,_Esa_Lindell,_Oliver_Bjorkstrand,_Eeli_Tolvanen_goal_(52899795962).jpg",
+    "pos": "center 25%"
+   },
+   "en": {
+    "kicker": "Flames at Stars",
+    "title": "Stars without Rantanen host the league's lowest-scoring team",
+    "deck": "Dallas lost Mikko Rantanen to a hand injury its coach called pretty serious, and Tyler Seguin is also out. Calgary has lost four straight and scores the fewest goals in the NHL. The market rates Dallas a big favourite; the model agrees on the direction but gives the Flames more of a chance.",
+    "news": [
+     "Rantanen went on injured reserve after being hit by a Wyatt Johnston shot. Seguin (lower body) has missed two games, while Lian Bichsel returned after missing 16.",
+     "Matt Duchene and Radek Faksa are also out for the Stars.",
+     "Flames: Devin Cooley was pulled in Saturday's 4-1 loss in Florida and Dustin Wolf stopped 16 of 17 in relief. Zayne Parekh's status after a hard hit last week is unclear.",
+     "Kevin Bahl (Achilles) is out for the season."
+    ],
+    "records": [
+     "Calgary is 32nd in goals per game (2.49) and 4-8-3 in its last 15.",
+     "Jake Oettinger is 18-7-1 with a 2.17 goals-against average and six shutouts.",
+     "Martin Pospisil leads the NHL with 167 hits.",
+     "The last nine meetings averaged 7.1 goals."
+    ],
+    "betting": [
+     "Market: Stars 1.41, Flames 3.00, about 68–32 without the margin. The model has Dallas at 62%, warmer on Calgary.",
+     "Total: over 5.5 is priced at 1.85 (about 51%). The model says 55%, so it leans a little more to goals than the market.",
+     "Player chances (model): Robertson 1+ point 75% (market about 72%), Heiskanen 1+ point 56%, Farabee 1+ point 43%. The model flags Heiskanen's finishing as running hot."
+    ]
+   },
+   "sv": {
+    "kicker": "Flames mot Stars",
+    "title": "Stars utan Rantanen tar emot ligans målsnålaste lag",
+    "deck": "Dallas har förlorat Mikko Rantanen med en handskada som tränaren kallade ganska allvarlig, och Tyler Seguin är också borta. Calgary har förlorat fyra raka och gör minst mål i NHL. Marknaden har Dallas som stor favorit; modellen håller med om riktningen men ger Flames större chans.",
+    "news": [
+     "Rantanen placerades på skadelistan efter att ha träffats av ett skott från Wyatt Johnston. Seguin (underkroppen) har missat två matcher, medan Lian Bichsel kom tillbaka efter 16 missade.",
+     "Matt Duchene och Radek Faksa är också borta för Stars.",
+     "Flames: Devin Cooley byttes ut i lördagens 1-4-förlust i Florida och Dustin Wolf räddade 16 av 17 skott som ersättare. Zayne Parekhs status efter en hård tackling förra veckan är oklar.",
+     "Kevin Bahl (hälsena) är borta resten av säsongen."
+    ],
+    "records": [
+     "Calgary är 32:a i mål per match (2,49) och har 4-8-3 på de 15 senaste.",
+     "Jake Oettinger har 18-7-1, 2,17 insläppta mål per match och sex nollor.",
+     "Martin Pospisil leder NHL med 167 tacklingar.",
+     "De nio senaste mötena hade i snitt 7,1 mål."
+    ],
+    "betting": [
+     "Marknaden: Stars 1,41, Flames 3,00, ungefär 68–32 utan marginal. Modellen ger Dallas 62 %, mer för Calgary.",
+     "Totalt: över 5,5 kostar 1,85 (cirka 51 %). Modellen säger 55 %, så den lutar lite mer åt mål än marknaden.",
+     "Spelarchanser (modellen): Robertson 1+ poäng 75 % (marknaden cirka 72 %), Heiskanen 1+ poäng 56 %, Farabee 1+ poäng 43 %. Modellen flaggar att Heiskanens avslut går varmt."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NHL.com: status report Dec. 20",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026"
+    },
+    {
+     "name": "ESPN: Flames at Panthers recap",
+     "url": "https://www.espn.com.au/nhl/recap?gameId=401892962"
+    },
+    {
+     "name": "theScore: Flames at Stars",
+     "url": "https://www.thescore.com/nhl/event/35577"
+    }
+   ]
+  },
+  {
+   "id": 2026020598,
+   "slug": "2026-12-22-lak-min",
+   "photo": {
+    "src": "assets/previews/2026-12-22-lak-min.webp",
+    "alt": "Joel Eriksson Ek and Kirill Kaprizov of the Wild before a faceoff",
+    "author": "Jenn G",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Joel_Eriksson_Ek_and_Kirill_Kaprizov.jpg",
+    "pos": "center 20%"
+   },
+   "en": {
+    "kicker": "Kings at Wild",
+    "title": "Kings call it a must-win in Minnesota, where the Wild rarely lose",
+    "deck": "Los Angeles has lost two straight, is 1-2-1 on its five-game road trip and keeps dropping one-goal games late, by coach Peter Laviolette's own account. Minnesota is 10-2-4 at home and has Kirill Kaprizov back. The market makes the Wild clear favourites; the model sees a tighter game.",
+    "news": [
+     "Kaprizov returned from a three-game absence on Saturday and scored twice on the power play, both set up by Quinn Hughes.",
+     "Jesper Wallstedt starts for Minnesota; he is 20-5-6 with a 2.33 goals-against average.",
+     "Darcy Kuemper is out until at least Dec. 26. Carter George, 20, made 26 saves in his NHL debut on Sunday, so the Kings' starter is not settled.",
+     "After Sunday's 5-2 loss in Buffalo, the Kings called Tuesday a must-win."
+    ],
+    "records": [
+     "Minnesota is 24-7-7, among the best records in the league.",
+     "Wallstedt scored an empty-net goal against the Kings on Dec. 3, the second goalie goal in Wild history.",
+     "The Wild won that meeting 5-3.",
+     "Los Angeles is 14-17-3 in Laviolette's first season."
+    ],
+    "betting": [
+     "Market: Wild 1.52, Kings 2.63, about 63–37 without the margin. The model has Minnesota at 55%, one of the larger gaps of the night.",
+     "Total: over 5.5 is priced at 1.75 (about 54%). The model says 50%, leaning a little toward fewer goals.",
+     "Player chances (model): Kaprizov 1+ point 68% and goal 41% (market about 48%), Hughes 1+ point 66%, Byfield 1+ point 46%. The model flags Kaprizov's finishing as running hot."
+    ]
+   },
+   "sv": {
+    "kicker": "Kings mot Wild",
+    "title": "Kings kallar det ett måste i Minnesota, där Wild sällan förlorar",
+    "deck": "Los Angeles har förlorat två raka, har 1-2-1 på sin bortaresa över fem matcher och fortsätter att tappa jämna matcher sent, enligt tränaren Peter Laviolette själv. Minnesota har 10-2-4 hemma och har Kirill Kaprizov tillbaka. Marknaden har Wild som klara favoriter, modellen ser en jämnare match.",
+    "news": [
+     "Kaprizov kom tillbaka efter tre missade matcher i lördags och gjorde två mål i powerplay, båda framspelade av Quinn Hughes.",
+     "Jesper Wallstedt startar för Minnesota; han har 20-5-6 och 2,33 insläppta mål per match.",
+     "Darcy Kuemper är borta till minst den 26 december. Carter George, 20, gjorde 26 räddningar i sin NHL-debut i söndags, så Kings målvakt är inte spikad.",
+     "Efter söndagens 2-5-förlust i Buffalo kallade Kings tisdagens match ett måste."
+    ],
+    "records": [
+     "Minnesota har 24-7-7, ett av ligans bästa facit.",
+     "Wallstedt gjorde ett mål i tom bur mot Kings den 3 december, det andra målvaktsmålet i Wilds historia.",
+     "Wild vann det mötet med 5-3.",
+     "Los Angeles har 14-17-3 under Laviolettes första säsong."
+    ],
+    "betting": [
+     "Marknaden: Wild 1,52, Kings 2,63, ungefär 63–37 utan marginal. Modellen ger Minnesota 55 %, en av kvällens större skillnader.",
+     "Totalt: över 5,5 kostar 1,75 (cirka 54 %). Modellen säger 50 %, en liten lutning mot färre mål.",
+     "Spelarchanser (modellen): Kaprizov 1+ poäng 68 % och mål 41 % (marknaden cirka 48 %), Hughes 1+ poäng 66 %, Byfield 1+ poäng 46 %. Modellen flaggar att Kaprizovs avslut går varmt."
+    ]
+   },
+   "sources": [
+    {
+     "name": "LA Kings Insider: Kings 2, Sabres 5",
+     "url": "https://lakingsinsider.com/2026/12/20/final-kings-2-sabres-5-george-gustafsson-laviolette/"
+    },
+    {
+     "name": "NHL.com: Canadiens at Wild recap",
+     "url": "https://www.nhl.com/news/montreal-canadiens-minnesota-wild-game-recap-december-19-2026"
+    },
+    {
+     "name": "The Hockey News: Wallstedt scores",
+     "url": "https://thehockeynews.com/nhl/los-angeles-kings/latest-news/a-night-to-remember-wild-goalie-makes-history-in-kings-5-3-defeat"
+    }
+   ]
+  },
+  {
+   "id": 2026020600,
+   "slug": "2026-12-22-vgk-ana",
+   "photo": {
+    "src": "assets/previews/2026-12-22-vgk-ana.webp",
+    "alt": "The Ducks visiting the Golden Knights at T-Mobile Arena",
+    "author": "Dialh",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anaheim_Ducks_at_Vegas_Golden_Knights_October_13_2024.jpg"
+   },
+   "en": {
+    "kicker": "Golden Knights at Ducks",
+    "title": "Two of the league's best power plays meet in Anaheim",
+    "deck": "Anaheim's power play ranks first and Vegas' second, but the Ducks also allow 3.68 goals a game. Vegas plays the second half of a back-to-back after Mitch Marner scored twice in a 4-1 win over Carolina. Model and market both see a near coin flip.",
+    "news": [
+     "Adin Hill made 34 saves against Carolina on Monday, so Carter Hart could get the start; neither is confirmed.",
+     "Lukas Dostal played Anaheim's last game, a 3-2 loss to Edmonton, so the Ducks' starter is also open.",
+     "Ducks: Troy Terry, Jeff Malott and Tim Washe are out until at least Dec. 27, and Ryan Poehling is day-to-day.",
+     "Golden Knights: Alex Pietrangelo is out long-term and Brett Howden (arm) until at least Jan. 7."
+    ],
+    "records": [
+     "Anaheim's power play converts 31.6%; its penalty kill ranks 26th.",
+     "The last four meetings all finished 4-3, with Anaheim winning on Oct. 2.",
+     "76% of the Ducks' games this season have gone over 5.5 goals.",
+     "Vegas is 9-4-4 on the road; Leo Carlsson has 10 goals for Anaheim."
+    ],
+    "betting": [
+     "Market: Golden Knights 1.85, Ducks 2.00, about 52–48 without the margin. The model is almost the same at 51–49.",
+     "Total: over 5.5 is priced at 1.50 (about 63%). The model says 59%, a little below the market.",
+     "Player chances (model): Eichel 1+ point 69% (market about 70%), Granlund 1+ point 56%, LaCombe 1+ point 52%."
+    ]
+   },
+   "sv": {
+    "kicker": "Golden Knights mot Ducks",
+    "title": "Två av ligans bästa powerplay möts i Anaheim",
+    "deck": "Anaheims powerplay är ligans bästa och Vegas näst bästa, men Ducks släpper också in 3,68 mål per match. Vegas spelar andra matchen på två dagar efter att Mitch Marner gjort två mål i 4-1-segern mot Carolina. Modell och marknad ser en ren slantsingling.",
+    "news": [
+     "Adin Hill gjorde 34 räddningar mot Carolina i måndags, så Carter Hart kan få starta; ingen av dem är bekräftad.",
+     "Lukas Dostal stod i Anaheims senaste match, 2-3 mot Edmonton, så även Ducks målvakt är oklar.",
+     "Ducks: Troy Terry, Jeff Malott och Tim Washe är borta till minst den 27 december, och Ryan Poehling är osäker.",
+     "Golden Knights: Alex Pietrangelo är borta länge och Brett Howden (arm) till minst den 7 januari."
+    ],
+    "records": [
+     "Anaheims powerplay går in på 31,6 %; boxplayet är 26:e.",
+     "De fyra senaste mötena slutade alla 4-3, och Anaheim vann den 2 oktober.",
+     "76 % av Ducks matcher den här säsongen har gått över 5,5 mål.",
+     "Vegas har 9-4-4 borta; Leo Carlsson har 10 mål för Anaheim."
+    ],
+    "betting": [
+     "Marknaden: Golden Knights 1,85, Ducks 2,00, ungefär 52–48 utan marginal. Modellen säger nästan samma, 51–49.",
+     "Totalt: över 5,5 kostar 1,50 (cirka 63 %). Modellen säger 59 %, lite under marknaden.",
+     "Spelarchanser (modellen): Eichel 1+ poäng 69 % (marknaden cirka 70 %), Granlund 1+ poäng 56 %, LaCombe 1+ poäng 52 %."
+    ]
+   },
+   "sources": [
+    {
+     "name": "theScore: Golden Knights at Ducks",
+     "url": "https://www.thescore.com/nhl/event/35580"
+    },
+    {
+     "name": "CBS Sports: injuries",
+     "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261222_LV@ANA/"
+    },
+    {
+     "name": "theScore: Hurricanes at Golden Knights",
+     "url": "https://www.thescore.com/nhl/event/35569"
+    }
+   ]
+  },
+  {
+   "id": 2026020599,
+   "slug": "2026-12-22-sjs-sea",
+   "photo": {
+    "src": "assets/previews/2026-12-22-sjs-sea.webp",
+    "alt": "Macklin Celebrini skating at a Sharks practice",
+    "author": "Jesse Kornblum",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macklin_Celebrini_San_Jose_Sharks_Practice_2_Oct_2026_01.jpg",
+    "pos": "center 25%"
+   },
+   "en": {
+    "kicker": "Sharks at Kraken",
+    "title": "Celebrini's 12-game point streak heads to Seattle",
+    "deck": "Macklin Celebrini has points in 12 straight games, one short of his career best, and the Sharks have won four in a row. Seattle has lost three straight, all after regulation, and Matty Beniers is coming off a nine-point week. The market leans to San Jose; the model has it near even with a slight Seattle edge.",
+    "news": [
+     "Yaroslav Askarov left Saturday's 2-1 win over Vancouver with a left-hand injury and was still being evaluated. Alex Nedeljkovic made 26 saves in relief for his 100th NHL win.",
+     "Kraken: Mackie Samoskevich (upper body) is on injured reserve and Berkly Catton is out about five months after knee surgery.",
+     "Beniers was the NHL's second star of the week with nine points in four games.",
+     "Seattle lost 5-4 in overtime to Colorado on Sunday."
+    ],
+    "records": [
+     "Celebrini has 21 points (5 goals, 16 assists) during his 12-game streak.",
+     "San Jose leads the NHL with 13 one-goal wins.",
+     "Both penalty kills rank in the bottom three, and Seattle allows the most shots in the league.",
+     "San Jose won the last meeting 5-4 on Dec. 8."
+    ],
+    "betting": [
+     "Market: Sharks 1.80, Kraken 2.06, about 53–47 without the margin. The model has Seattle at 51%.",
+     "Total: over 5.5 is priced at 1.50 (about 63%). The model says 57%, while the site's history for these two teams points to 63%.",
+     "Player chances (model): Celebrini 1+ point 75% (same as the market) but goal 38% (market about 47%), Montour 1+ point 50%, Stephenson 1+ point 49%."
+    ]
+   },
+   "sv": {
+    "kicker": "Sharks mot Kraken",
+    "title": "Celebrinis poängsvit på tolv matcher fortsätter i Seattle",
+    "deck": "Macklin Celebrini har gjort poäng i tolv raka matcher, en från sitt karriärbästa, och Sharks har vunnit fyra i rad. Seattle har förlorat tre raka, alla efter full tid, och Matty Beniers kommer från en vecka med nio poäng. Marknaden lutar åt San Jose, modellen ser det som jämnt med en liten fördel för Seattle.",
+    "news": [
+     "Jaroslav Askarov lämnade lördagens 2-1-seger mot Vancouver med en skada i vänster hand och undersöktes fortfarande. Alex Nedeljkovic gjorde 26 räddningar som ersättare och tog sin 100:e NHL-seger.",
+     "Kraken: Mackie Samoskevich (överkroppen) är skadad och Berkly Catton är borta cirka fem månader efter en knäoperation.",
+     "Beniers var veckans andra stjärna i NHL med nio poäng på fyra matcher.",
+     "Seattle förlorade med 4-5 efter förlängning mot Colorado i söndags."
+    ],
+    "records": [
+     "Celebrini har 21 poäng (5 mål, 16 assist) under sin svit på tolv matcher.",
+     "San Jose leder NHL med 13 segrar med ett mål.",
+     "Båda lagens boxplay ligger bland de tre sämsta, och Seattle släpper till flest skott i ligan.",
+     "San Jose vann senaste mötet med 5-4 den 8 december."
+    ],
+    "betting": [
+     "Marknaden: Sharks 1,80, Kraken 2,06, ungefär 53–47 utan marginal. Modellen ger Seattle 51 %.",
+     "Totalt: över 5,5 kostar 1,50 (cirka 63 %). Modellen säger 57 %, medan sajtens historik för de här lagen pekar på 63 %.",
+     "Spelarchanser (modellen): Celebrini 1+ poäng 75 % (samma som marknaden) men mål 38 % (marknaden cirka 47 %), Montour 1+ poäng 50 %, Stephenson 1+ poäng 49 %."
+    ]
+   },
+   "sources": [
+    {
+     "name": "NHL.com: Sharks at Canucks recap",
+     "url": "https://nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026"
+    },
+    {
+     "name": "theScore: Sharks at Kraken",
+     "url": "https://www.thescore.com/nhl/event/35579"
+    },
+    {
+     "name": "Seattle Sports: Samoskevich to IR",
+     "url": "https://sports.mynorthwest.com/nhl/seattle-kraken/seattle-kraken-lose-mackie-samoskevich-injured-reserve"
+    }
+   ]
+  }
+ ]
+}
