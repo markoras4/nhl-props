@@ -260,5 +260,43 @@
    "p": 0.187,
    "od": 6
   }
+ ],
+ "2026-12-22": [
+  {
+   "g": 2026020595,
+   "pid": 8481542,
+   "n": "Moritz Seider",
+   "market": "Over 2.5 shots",
+   "grade": "S",
+   "p": 0.472,
+   "od": 2.45
+  },
+  {
+   "g": 2026020592,
+   "pid": 8479323,
+   "n": "Adam Fox",
+   "market": "Under 1.5 shots",
+   "grade": "S",
+   "p": 0.563,
+   "od": 1.98
+  },
+  {
+   "g": 2026020600,
+   "pid": 8481605,
+   "n": "Jackson LaCombe",
+   "market": "Under 1.5 shots",
+   "grade": "S",
+   "p": 0.685,
+   "od": 1.56
+  },
+  {
+   "g": 2026020591,
+   "pid": 8478401,
+   "n": "Pavel Zacha",
+   "market": "Under 1.5 shots",
+   "grade": "L",
+   "p": 0.529,
+   "od": 2.15
+  }
  ]
 }
