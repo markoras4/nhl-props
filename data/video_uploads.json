@@ -193,6 +193,13 @@
     "url": "https://www.youtube.com/shorts/vL6VavXCWSk",
     "video_id": "vL6VavXCWSk"
   },
+  "hot-2026-12-24:youtube": {
+    "file": "video/out/2026-12-24/hot-2026-12-24-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-24T15:56:08Z",
+    "url": "https://www.youtube.com/shorts/lMYCv8hX9lY",
+    "video_id": "lMYCv8hX9lY"
+  },
   "lab-2026-12-18-teams-luck:youtube": {
     "file": "video/out/2026-12-18/lab-2026-12-18-teams-luck-yt.mp4",
     "privacy": "public",
@@ -220,6 +227,13 @@
     "uploaded_at": "2026-12-17T15:55:33Z",
     "url": "https://www.youtube.com/shorts/61d6eLXrveg",
     "video_id": "61d6eLXrveg"
+  },
+  "lens-2026-12-24-draisaitl:youtube": {
+    "file": "video/out/2026-12-24/lens-2026-12-24-draisaitl-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-24T15:56:14Z",
+    "url": "https://www.youtube.com/shorts/XKdDztxJars",
+    "video_id": "XKdDztxJars"
   },
   "matchup-2026-12-17-car-uta:youtube": {
     "file": "video/out/2026-12-17/matchup-2026-12-17-car-uta-yt.mp4",
