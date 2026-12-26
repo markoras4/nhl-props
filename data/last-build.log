@@ -7,11 +7,11 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 726 skaters and 76 goalies (careers + game logs) ...
 Fetching 600 recent box scores (hits, blocks) ...
-News: 114 injuries, likely starters for 28 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 14 teams (2026-12-26, updated 2026-12-26T18:37:59.018Z)
+News: 114 injuries, likely starters for 28 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 16 teams (2026-12-26, updated 2026-12-26T19:21:27.634Z)
   shot maps: 600 games, 68035 attempts
-Model built: 54 games, 726 skaters (574 expected to play)
+Model built: 54 games, 726 skaters (573 expected to play)
 Odds: bookmaker prices for 18 games, 392 players
-Odds: sharp-book prices for 11 games, 635 player markets
+Odds: sharp-book prices for 11 games, 634 player markets
 Public betting: splits for 11 games
   season simulation: 10000 seasons, 744 games left, top Cup: CAR 43%, COL 14%, NJD 8%
 Futures odds: Cup 32, conference 32, division 32, playoffs 26, points 32
