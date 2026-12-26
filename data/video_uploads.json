@@ -117,12 +117,26 @@
     "url": "https://www.youtube.com/shorts/YLJ6yMesjEw",
     "video_id": "YLJ6yMesjEw"
   },
+  "board-2026-12-26:youtube": {
+    "file": "video/out/2026-12-26/board-2026-12-26-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T15:37:38Z",
+    "url": "https://www.youtube.com/shorts/9eMk5do606c",
+    "video_id": "9eMk5do606c"
+  },
   "cup-2026-12-19-cup:youtube": {
     "file": "video/out/2026-12-19/cup-2026-12-19-cup-yt.mp4",
     "privacy": "public",
     "uploaded_at": "2026-12-19T15:33:59Z",
     "url": "https://www.youtube.com/shorts/QVEtUZ736TM",
     "video_id": "QVEtUZ736TM"
+  },
+  "cup-2026-12-26-div:youtube": {
+    "file": "video/out/2026-12-26/cup-2026-12-26-div-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T15:38:07Z",
+    "url": "https://www.youtube.com/shorts/YtUicTLorgw",
+    "video_id": "YtUicTLorgw"
   },
   "hot-2026-11-16-van-uta:tiktok": {
     "file": "video/out/2026-11-17/hot-2026-11-17.mp4",
@@ -200,6 +214,13 @@
     "url": "https://www.youtube.com/shorts/lMYCv8hX9lY",
     "video_id": "lMYCv8hX9lY"
   },
+  "hot-2026-12-26:youtube": {
+    "file": "video/out/2026-12-26/hot-2026-12-26-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T15:37:42Z",
+    "url": "https://www.youtube.com/shorts/MaSS5C0D8Xo",
+    "video_id": "MaSS5C0D8Xo"
+  },
   "lab-2026-12-18-teams-luck:youtube": {
     "file": "video/out/2026-12-18/lab-2026-12-18-teams-luck-yt.mp4",
     "privacy": "public",
@@ -276,6 +297,13 @@
     "uploaded_at": "2026-12-22T16:33:31Z",
     "url": "https://www.youtube.com/shorts/P6iSMhcV1vc",
     "video_id": "P6iSMhcV1vc"
+  },
+  "matchup-2026-12-26-tbl-fla:youtube": {
+    "file": "video/out/2026-12-26/matchup-2026-12-26-tbl-fla-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T15:38:02Z",
+    "url": "https://www.youtube.com/shorts/ut4B7BQb3e0",
+    "video_id": "ut4B7BQb3e0"
   },
   "night-2026-11-17:tiktok": {
     "file": "video/out/2026-11-17/night-2026-11-17.mp4",
@@ -409,6 +437,13 @@
     "url": "https://www.youtube.com/shorts/m6FZxB22pkk",
     "video_id": "m6FZxB22pkk"
   },
+  "preview-NJD-BUF-2026-12-26:youtube": {
+    "file": "video/out/2026-12-26/preview-NJD-BUF-2026-12-26-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T15:37:52Z",
+    "url": "https://www.youtube.com/shorts/W2PsMR8Nb9s",
+    "video_id": "W2PsMR8Nb9s"
+  },
   "preview-NJD-NYR-2026-12-22:youtube": {
     "file": "video/out/2026-12-22/preview-NJD-NYR-2026-12-22-yt.mp4",
     "privacy": "public",
@@ -437,12 +472,26 @@
     "url": "https://www.youtube.com/shorts/tkxMswNqVLY",
     "video_id": "tkxMswNqVLY"
   },
+  "preview-TBL-FLA-2026-12-26:youtube": {
+    "file": "video/out/2026-12-26/preview-TBL-FLA-2026-12-26-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T15:37:47Z",
+    "url": "https://www.youtube.com/shorts/ccsx8ruIJKg",
+    "video_id": "ccsx8ruIJKg"
+  },
   "preview-UTA-EDM-2026-12-19:youtube": {
     "file": "video/out/2026-12-19/preview-UTA-EDM-2026-12-19-yt.mp4",
     "privacy": "public",
     "uploaded_at": "2026-12-19T15:33:38Z",
     "url": "https://www.youtube.com/shorts/YoJIUFB5sq0",
     "video_id": "YoJIUFB5sq0"
+  },
+  "preview-UTA-LAK-2026-12-26:youtube": {
+    "file": "video/out/2026-12-26/preview-UTA-LAK-2026-12-26-yt.mp4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T15:37:57Z",
+    "url": "https://www.youtube.com/shorts/MJ6tpNIKezk",
+    "video_id": "MJ6tpNIKezk"
   },
   "preview-VGK-ANA-2026-12-22:youtube": {
     "file": "video/out/2026-12-22/preview-VGK-ANA-2026-12-22-yt.mp4",
