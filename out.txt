@@ -1,0 +1,53 @@
+{
+ "2026-12-26-wpg-min": [
+  [
+   "2026-12-26-wpg-min_0.jpg",
+   "File:Mascots on the ice at a Minnesota Wild ice hockey game.jpg",
+   "CC BY-SA 4.0",
+   4000,
+   "2025-03-09"
+  ],
+  [
+   "2026-12-26-wpg-min_1.jpg",
+   "File:Jared Spurgeon at Minnesota Wild open practice at Tria Rink in St Paul, MN.jpg",
+   "CC BY-SA 2.0",
+   4411,
+   "2019-01-13"
+  ],
+  [
+   "2026-12-26-wpg-min_2.jpg",
+   "File:Jason Zucker at Minnesota Wild open practice at Tria Rink in St Paul, MN - 46792545921.jpg",
+   "CC BY-SA 2.0",
+   4480,
+   "2019-01-18"
+  ],
+  [
+   "2026-12-26-wpg-min_3.jpg",
+   "File:Jonas Brodin at Minnesota Wild open practice at Tria Rink in St Paul, MN.jpg",
+   "CC BY-SA 2.0",
+   5379,
+   "2019-01-18"
+  ],
+  [
+   "2026-12-26-wpg-min_4.jpg",
+   "File:Xcel Energy Center - March 2020.jpg",
+   "CC BY-SA 4.0",
+   7478,
+   "2020-03-07"
+  ],
+  [
+   "2026-12-26-wpg-min_5.jpg",
+   "File:Minnesota Wild - Kris Fredheim and Nick Schultz.jpg",
+   "CC BY-SA 3.0",
+   4000,
+   "Taken on 1"
+  ],
+  [
+   "2026-12-26-wpg-min_6.jpg",
+   "File:Xcel Energy Center Hockey Arena - NCAA Frozen Four Hockey Game (53034995111).jpg",
+   "CC BY 2.0",
+   4619,
+   "2011-04-07"
+  ]
+ ]
+}
