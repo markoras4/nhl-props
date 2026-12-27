@@ -1,0 +1,58 @@
+<p>Every bettor with a spreadsheet eventually does the same thing. The overall record is a little disappointing, so you split it up. By market, by team, by day of the week, by price. Somewhere in those slices there is always a winner, and it's hard to look at it and not think: that's where my edge is. Stop betting the rest.</p>
+
+<p>We did exactly that with our own track record this week, and the winning slices are right there. This article is about why we're not going to follow them, and why a month of our own picks says you shouldn't either.</p>
+
+<h2>Where the numbers come from</h2>
+
+<p>Everything here comes from the All tab of our best picks, <code>data/bestpicks.json</code> on the site branch as built December 27, 2026. It covers October 25 to December 26: 58 nights and 855 graded picks, with seven voids left out. Each pick is settled at one unit at the price when it locked. Overall, those picks have lost 18.25 units, or 2.1% per bet. Nothing was filtered or re-graded for this article; we only split the same picks into groups.</p>
+
+<h2>The record, sliced</h2>
+
+<p>Split by market, the picture changes completely. Anytime goalscorer picks are up 16.70 units, about 7.0% per bet. Shots over 1.5 are up 6.27 units, about 7.9%. Everything else is down, and shots over 2.5 are down 20.40 units on just 42 picks, almost half the stake on every bet.</p>
+
+<div class="viz reveal"><h4>Units won or lost by market</h4><p>Bars: the real result. Grey band: the range a pick list with no edge at all would land in about two times out of three, at the same prices.</p>
+<svg viewBox="0 0 700 236" role="img" aria-label="Units won or lost by market, with the range luck alone would produce"><line x1="400" y1="16" x2="400" y2="226" stroke="#22303f"/><g font-family="Exo 2,sans-serif" font-size="13" fill="#8796a8"><text x="0" y="39">Goals</text><text x="0" y="73">Points</text><text x="0" y="107">Assists</text><text x="0" y="141">PP points</text><text x="0" y="175">Shots over 1.5</text><text x="0" y="209">Shots over 2.5</text></g><g><rect x="218.0" y="24" width="364.0" height="20" rx="4" fill="#8796a8" opacity=".18"/><rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:0.00s" x="400" y="27" width="86.8" height="14" rx="4" fill="#3ddc97"/><rect x="264.3" y="58" width="271.4" height="20" rx="4" fill="#8796a8" opacity=".18"/><rect class="bar" style="transform-origin:right;animation-name:growx;animation-delay:0.06s" x="383.1" y="61" width="16.9" height="14" rx="4" fill="#e3a33b"/><rect x="277.3" y="92" width="245.4" height="20" rx="4" fill="#8796a8" opacity=".18"/><rect class="bar" style="transform-origin:right;animation-name:growx;animation-delay:0.12s" x="367.3" y="95" width="32.7" height="14" rx="4" fill="#e3a33b"/><rect x="299.1" y="126" width="201.8" height="20" rx="4" fill="#8796a8" opacity=".18"/><rect class="bar" style="transform-origin:right;animation-name:growx;animation-delay:0.18s" x="333.2" y="129" width="66.8" height="14" rx="4" fill="#e3a33b"/><rect x="356.3" y="160" width="87.4" height="20" rx="4" fill="#8796a8" opacity=".18"/><rect class="bar" style="transform-origin:left;animation-name:growx;animation-delay:0.24s" x="400" y="163" width="32.6" height="14" rx="4" fill="#3ddc97"/><rect x="362.6" y="194" width="74.9" height="20" rx="4" fill="#8796a8" opacity=".18"/><rect class="bar" style="transform-origin:right;animation-name:growx;animation-delay:0.30s" x="293.9" y="197" width="106.1" height="14" rx="4" fill="#e3a33b"/></g><g font-family="Oxanium,sans-serif" font-weight="800" font-size="13" fill="currentColor"><text x="492.8" y="39">+16.70</text><text x="377.1" y="73" text-anchor="end">−3.25</text><text x="361.3" y="107" text-anchor="end">−6.29</text><text x="327.2" y="141" text-anchor="end">−12.85</text><text x="438.6" y="175">+6.27</text><text x="287.9" y="209" text-anchor="end">−20.40</text></g><style>@keyframes growx{from{transform:scaleX(0)}}</style></svg></div>
+
+<p>Read the bars alone and the conclusion writes itself: bet goals and low shot lines, drop the rest. Now look at the grey bands. They show how far each market could swing on luck alone, at those exact prices, if the picks had no edge whatsoever. For goals the band runs from about −35 to +35 units. The +16.70 sits comfortably inside it. So do points, assists, power-play points and shots over 1.5.</p>
+
+<p>Goals are the clearest case. The model expected about 50 of those 237 picks to score. 42 did, fewer than expected. The market is still up because three of the hits came at long prices: 11.00, 9.50 and 9.50. Those three tickets alone are worth 27 units. Take them away and goalscorers are down 10.3. That isn't a market that works. It's three nights that went well.</p>
+
+<h2>There is always a winner</h2>
+
+<p>Here is the part that surprises most people. We ran the same 855 picks, at the same prices, 20,000 times with no edge built in, so every result was pure luck. In <b>89%</b> of those runs, at least one of the six markets finished at +7% per bet or better. In 59% of them, two did.</p>
+
+<p>In other words, a pick list that is worth nothing will, almost every time, still produce a slice that looks like a strategy. The more ways you cut the data, the more certain it becomes. Slice by market, then by team, then by home and away, and you will find something that has won 20% a bet. It was always going to be there. Finding it tells you nothing about tomorrow.</p>
+
+<blockquote>If you go looking for a winning slice, you will find one. That's exactly why it doesn't count.</blockquote>
+
+<h2>What a month did to the idea</h2>
+
+<p>The fairest test is to pretend we sliced the record a month ago and then acted on it. Our picks split neatly into two halves of 29 nights each: October 25 to November 23, and November 24 to December 26.</p>
+
+<div class="viz reveal"><h4>Return per bet, first half against second half</h4><p>Grey: October 25 to November 23. Green or orange: November 24 to December 26.</p>
+<svg viewBox="0 0 700 262" role="img" aria-label="Return per bet by market in the first and second half of the record"><line x1="40" y1="120" x2="680" y2="120" stroke="#22303f"/><g><rect class="bar" style="animation-delay:0.00s" x="67" y="114.7" width="30" height="5.3" rx="4" fill="#8796a8"/><rect class="bar" style="animation-delay:0.03s" x="102" y="103.9" width="30" height="16.1" rx="4" fill="#3ddc97"/><rect class="bar" style="animation-delay:0.06s" x="167" y="115.8" width="30" height="4.2" rx="4" fill="#8796a8"/><rect class="bar" style="transform-origin:top;animation-delay:0.09s" x="202" y="120" width="30" height="6.8" rx="4" fill="#e3a33b"/><rect class="bar" style="transform-origin:top;animation-delay:0.12s" x="267" y="120" width="30" height="69.4" rx="4" fill="#8796a8"/><rect class="bar" style="animation-delay:0.15s" x="302" y="62.3" width="30" height="57.7" rx="4" fill="#3ddc97"/><rect class="bar" style="animation-delay:0.18s" x="367" y="113.2" width="30" height="6.8" rx="4" fill="#8796a8"/><rect class="bar" style="transform-origin:top;animation-delay:0.21s" x="402" y="120" width="30" height="48.8" rx="4" fill="#e3a33b"/><rect class="bar" style="animation-delay:0.24s" x="467" y="96.4" width="30" height="23.6" rx="4" fill="#8796a8"/><rect class="bar" style="animation-delay:0.27s" x="502" y="115.7" width="30" height="4.3" rx="4" fill="#3ddc97"/><rect class="bar" style="transform-origin:top;animation-delay:0.30s" x="567" y="120" width="30" height="92.1" rx="4" fill="#8796a8"/><rect class="bar" style="transform-origin:top;animation-delay:0.33s" x="602" y="120" width="30" height="60.0" rx="4" fill="#e3a33b"/></g><g font-family="Oxanium,sans-serif" font-weight="800" font-size="11" fill="currentColor" text-anchor="middle"><text x="82" y="109.7">+3.4%</text><text x="117" y="98.9">+10.4%</text><text x="182" y="110.8">+2.7%</text><text x="217" y="140.8">−4.4%</text><text x="282" y="203.4">−44.8%</text><text x="317" y="57.3">+37.2%</text><text x="382" y="108.2">+4.4%</text><text x="417" y="182.8">−31.5%</text><text x="482" y="91.4">+15.2%</text><text x="517" y="110.7">+2.8%</text><text x="582" y="226.1">−59.4%</text><text x="617" y="194.0">−38.7%</text></g><g font-family="Exo 2,sans-serif" font-size="12" fill="#8796a8" text-anchor="middle"><text x="100" y="252">Goals</text><text x="200" y="252">Points</text><text x="300" y="252">Assists</text><text x="400" y="252">PP points</text><text x="500" y="252">Shots 1.5</text><text x="600" y="252">Shots 2.5</text></g></svg></div>
+
+<p>After the first month, the slices told a clear story. Assists were a disaster at −44.8% a bet. Shots over 2.5 were worse. Shots over 1.5 looked brilliant at +15.2%, and goals, points and power-play points were all a little positive.</p>
+
+<p>Then the second half happened. Assists, the worst market of the first month, became the best of the second, at +37.2% a bet. Power-play points went from +4.4% to −31.5%. Shots over 1.5 went from +15.2% to +2.8%. Almost every slice moved, and several flipped completely.</p>
+
+<p>So what would the sensible-looking filter have done? Keep only the four markets that were winning after the first month, and the second half lost <b>7.60 units</b> on 372 picks. Drop the two markets that were losing instead, and it lost <b>7.35</b>. Doing nothing at all, and betting every pick, made <b>3.84 units</b> on 449 picks. The clean-up made things worse.</p>
+
+<div class="stat reveal"><div><b>+3.84</b><span>Second half, every pick</span></div><div><b>−7.60</b><span>Only the first month's winners</span></div><div><b>89%</b><span>No-edge runs with a +7% market</span></div></div>
+
+<h2>The one slice worth a second look</h2>
+
+<p>It would be dishonest to say every slice is noise. Shots over 2.5 lost 20.40 units against a luck band of about ±7. It lost in both halves. The model expected those 42 picks to win about 22 times, and they won 10. That gap is large enough that it probably isn't luck. Compare it with shots over 1.5, where the model expected 47.2 wins and got 47.</p>
+
+<p>But notice what that finding is. It's not a reason to bet more on the other markets. It's a question about the model: is it too optimistic when a player needs three or more shots? The right way to answer that is to look at why, and then test the answer on games it hasn't seen yet. Not on the same 42 picks that raised the question. Using the same data to find a pattern and to prove it is how bettors convince themselves of almost anything.</p>
+
+<h2>The checklist</h2>
+<ul>
+<li><b>Count your slices.</b> If you split a record ten ways, expect one or two to look great by luck alone.</li>
+<li><b>Check the size of the swing.</b> A slice of 100 picks at average odds around 5.00 can easily be 20 units up or down with no edge at all.</li>
+<li><b>Look at wins, not just units.</b> A market that is up because of two or three long-price hits hasn't shown you anything yet.</li>
+<li><b>Test on fresh data.</b> A pattern found in the past only counts once it holds up in games that came after you found it.</li>
+<li><b>Be most suspicious of the story you like.</b> “Only bet my best market” feels disciplined. In our own record, it was the more expensive choice.</li>
+</ul>
+
+<p>The track record on the site shows every pick, in every market, winners and losers together. That isn't modesty. The whole list is the only scoreboard that luck can't quietly edit.</p>

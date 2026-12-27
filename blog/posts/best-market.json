@@ -1,0 +1,18 @@
+{
+ "slug": "best-market",
+ "section": "betting",
+ "title": "The Best Market Is Usually Just the Luckiest",
+ "deck": "Split our track record by market and two of them are winning about 7% a bet. It looks like the answer: bet only those. Here's why picking the winning slice after the fact rarely works, and what a month of our own picks did to the idea.",
+ "date": "2026-12-27",
+ "date_label": "December 27, 2026",
+ "read_min": 6,
+ "hero": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chicago_Blackhawks_%40_Madison_Square_Garden_%2815925804871%29.jpg/1920px-Chicago_Blackhawks_%40_Madison_Square_Garden_%2815925804871%29.jpg",
+  "alt": "An NHL game between the Rangers and the Chicago Blackhawks at Madison Square Garden",
+  "credit": "Rangers vs Blackhawks, Madison Square Garden · Schen Photography · CC BY 2.0"
+ },
+ "credits": [
+  "Hero: <a href=\"https://commons.wikimedia.org/wiki/File:Chicago_Blackhawks_@_Madison_Square_Garden_(15925804871).jpg\" rel=\"noopener\">Chicago Blackhawks @ Madison Square Garden</a> by Schen Photography, CC BY 2.0",
+  "Numbers: evenout track record, data/bestpicks.json on the site branch as built December 27, 2026, covering October 25 to December 26 (855 graded picks on the All tab over 58 nights, seven voids left out), one unit per pick at the price at the lock. Splits by market and by half (October 25 to November 23 and November 24 to December 26, 29 nights each) are recalculated from the same picks; three shots-over-3.5 picks are counted in the totals but not shown as their own market. Noise ranges and the 89% figure: 20,000 simulated runs of the same picks at the same prices with no edge assumed. Charts: evenout."
+ ]
+}
