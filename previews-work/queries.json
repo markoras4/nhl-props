@@ -1,18 +1,4 @@
 {
- "2026-12-27-dal-mtl": [
-  "Cole Caufield",
-  "Canadiens hockey Bell Centre game",
-  "Roope Hintz",
-  "Dallas Stars American Airlines Center",
-  "Miro Heiskanen",
-  "Montreal Canadiens game"
- ],
- "2026-12-27-bos-njd": [
-  "Nico Hischier",
-  "Jesper Bratt",
-  "Timo Meier Devils",
-  "Pavel Zacha",
-  "Charlie McAvoy",
-  "Boston Bruins TD Garden game"
- ]
+ "2026-12-27-dal-mtl": ["Cole Caufield", "Nick Suzuki Canadiens", "Roope Hintz", "Miro Heiskanen", "Bell Centre hockey game", "Dallas Stars game"],
+ "2026-12-27-bos-njd": ["Nico Hischier", "Jesper Bratt", "Timo Meier", "Charlie McAvoy", "Pavel Zacha", "Boston Bruins game"]
 }
