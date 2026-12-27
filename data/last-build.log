@@ -5,22 +5,22 @@ Fetching MoneyPuck season summaries ...
 Fetching team schedules/results (all 32 teams, 4 seasons) ...
   5280 league games
 Fetching rosters for 32 teams ...
-Fetching 726 skaters and 76 goalies (careers + game logs) ...
+Fetching 727 skaters and 77 goalies (careers + game logs) ...
 Fetching 611 recent box scores (hits, blocks) ...
-News: 117 injuries, likely starters for 25 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 26 teams (2026-12-26, updated 2026-12-26T22:37:58.773Z)
+News: 117 injuries, likely starters for 30 games (+28 backup reports), line combinations for 32/32 teams, game-day lineups for 26 teams (2026-12-26, updated 2026-12-27T07:24:03.93Z)
   shot maps: 611 games, 69283 attempts
-Model built: 57 games, 726 skaters (574 expected to play)
+Model built: 57 games, 727 skaters (574 expected to play)
 Odds: bookmaker prices for 7 games, 251 players
-Odds: sharp-book prices for 0 games, 0 player markets
+Odds: sharp-book prices for 3 games, 92 player markets
 Public betting: splits for 7 games
-  season simulation: 10000 seasons, 733 games left, top Cup: CAR 46%, COL 14%, MIN 8%
+  season simulation: 10000 seasons, 733 games left, top Cup: CAR 46%, COL 14%, MIN 7%
 Futures odds: Cup 32, conference 32, division 8, playoffs 8, points 11
-Player projections: 726 skaters
-Goalie projections: 76 goalies
+Player projections: 727 skaters
+Goalie projections: 77 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 18,457 player-games
-  history: game-by-game files for 724 players (3 seasons)
+  history: game-by-game files for 725 players (3 seasons)
   archive: 4 past dates published (2026-12-20, 2026-12-21, 2026-12-22, 2026-12-26)
 Best picks record: 855 graded, 223 won, -18.25 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
