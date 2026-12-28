@@ -1,4 +1,9 @@
 {
- "2026-12-27-dal-mtl": ["Cole Caufield", "Nick Suzuki Canadiens", "Roope Hintz", "Miro Heiskanen", "Bell Centre hockey game", "Dallas Stars game"],
- "2026-12-27-bos-njd": ["Nico Hischier", "Jesper Bratt", "Timo Meier", "Charlie McAvoy", "Pavel Zacha", "Boston Bruins game"]
+ "2026-12-28-vgk-min": ["Kirill Kaprizov", "Jack Eichel", "Matt Boldy", "Minnesota Wild game Xcel Energy Center", "Vegas Golden Knights game", "Mark Stone Golden Knights"],
+ "2026-12-28-det-buf": ["Tage Thompson", "Rasmus Dahlin", "Dylan Larkin", "Lucas Raymond", "Buffalo Sabres game KeyBank Center", "Detroit Red Wings game"],
+ "2026-12-28-nsh-fla": ["Sam Reinhart", "Matthew Tkachuk", "Filip Forsberg", "Roman Josi", "Florida Panthers game", "Juuse Saros"],
+ "2026-12-28-edm-wsh": ["Connor McDavid", "Leon Draisaitl", "Dylan Strome", "Washington Capitals game Capital One Arena", "Edmonton Oilers at Washington Capitals", "Evan Bouchard"],
+ "2026-12-28-tbl-car": ["Sebastian Aho Hurricanes", "Andrei Svechnikov", "Nikita Kucherov", "Andrei Vasilevskiy", "Carolina Hurricanes game", "Tampa Bay Lightning game"],
+ "2026-12-28-sjs-wpg": ["Kyle Connor", "Mark Scheifele", "Macklin Celebrini", "Winnipeg Jets game", "San Jose Sharks game", "Josh Morrissey"],
+ "2026-12-28-lak-van": ["Adrian Kempe", "Brock Boeser", "Quinton Byfield", "Vancouver Canucks game Rogers Arena", "Los Angeles Kings game", "Kevin Fiala"]
 }
