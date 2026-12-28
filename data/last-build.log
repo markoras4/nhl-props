@@ -7,13 +7,13 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
 Fetching rosters for 32 teams ...
 Fetching 729 skaters and 77 goalies (careers + game logs) ...
 Fetching 619 recent box scores (hits, blocks) ...
-News: 105 injuries, likely starters for 27 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 14 teams (2026-12-28, updated 2026-12-28T19:18:22.721Z)
-Shot maps: downloading play-by-play for 1 new games ...
+News: 118 injuries, likely starters for 27 games (+36 backup reports), line combinations for 32/32 teams, game-day lineups for 14 teams (2026-12-28, updated 2026-12-28T22:13:20.78Z)
+  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-28 -> HTTP 403)
   shot maps: 619 games, 70168 attempts
 Model built: 54 games, 729 skaters (569 expected to play)
 Odds: bookmaker prices for 17 games, 570 players
 Odds: sharp-book prices for 6 games, 337 player markets
-Public betting: splits for 10 games
+Public betting: splits for 12 games
   season simulation: 10000 seasons, 725 games left, top Cup: CAR 47%, COL 14%, MIN 7%
 Futures odds: Cup 32, conference 32, division 16, playoffs 24, points 30
 Player projections: 729 skaters
@@ -21,10 +21,10 @@ Goalie projections: 77 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 18,788 player-games
-  history: 1 box scores for hits/blocks (2026)
   history: game-by-game files for 726 players (3 seasons)
   archive: 4 past dates published (2026-12-21, 2026-12-22, 2026-12-26, 2026-12-27)
 Best picks record: 871 graded, 229 won, -7.18 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 4141 bets -50.1u, L 8747 bets -363.8u, F 5825 bets -261.5u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-28.html
+Note: 2 downloads failed - see data/errors.log
