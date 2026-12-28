@@ -1,5 +1,5 @@
 {
- "2026-12-28-vgk-min": ["Kaprizov Wild", "Minnesota Wild", "Vegas Golden Knights", "Eichel Golden Knights", "Joel Eriksson Ek", "T-Mobile Arena hockey"],
- "2026-12-28-tbl-car": ["Carolina Hurricanes", "Tampa Bay Lightning", "Sebastian Aho", "Kucherov Lightning", "Brayden Point", "Seth Jarvis"],
- "2026-12-28-det-buf": ["Buffalo Sabres", "Tage Thompson Sabres", "Rasmus Dahlin Sabres", "Alex Tuch Sabres", "KeyBank Center"]
+ "warmup": ["Ice hockey"],
+ "2026-12-28-vgk-min": ["Minnesota Wild at Seattle Kraken", "Vegas Golden Knights at Seattle Kraken", "Kirill Kaprizov", "Matt Boldy", "Jack Eichel"],
+ "2026-12-28-tbl-car": ["Carolina Hurricanes at Seattle Kraken", "Tampa Bay Lightning at Seattle Kraken", "Andrei Svechnikov", "Nikita Kucherov", "Victor Hedman"]
 }
