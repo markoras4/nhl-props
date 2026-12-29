@@ -1,5 +1,14 @@
 {
  "warmup": ["Ice hockey"],
- "2026-12-28-vgk-min": ["Minnesota Wild at Seattle Kraken", "Vegas Golden Knights at Seattle Kraken", "Kirill Kaprizov", "Matt Boldy", "Jack Eichel"],
- "2026-12-28-tbl-car": ["Carolina Hurricanes at Seattle Kraken", "Tampa Bay Lightning at Seattle Kraken", "Andrei Svechnikov", "Nikita Kucherov", "Victor Hedman"]
+ "2026-12-29-cbj-mtl": ["Nick Suzuki", "Lane Hutson", "Zach Werenski", "Montreal Canadiens Bell Centre", "Columbus Blue Jackets"],
+ "2026-12-29-dal-ott": ["Tim Stützle", "Brady Tkachuk", "Wyatt Johnston", "Miro Heiskanen", "Ottawa Senators Canadian Tire Centre"],
+ "2026-12-29-nsh-tbl": ["Nikita Kucherov", "Andrei Vasilevskiy", "Filip Forsberg", "Roman Josi", "Tampa Bay Lightning Amalie Arena"],
+ "2026-12-29-det-nyr": ["Mika Zibanejad", "Adam Fox", "Lucas Raymond", "Dylan Larkin Red Wings", "New York Rangers Madison Square Garden"],
+ "2026-12-29-car-pit": ["Sidney Crosby", "Evgeni Malkin", "Sebastian Aho Hurricanes", "Andrei Svechnikov", "Pittsburgh Penguins PPG Paints Arena"],
+ "2026-12-29-vgk-chi": ["Jack Eichel", "Frank Nazar", "Chicago Blackhawks United Center", "Mark Stone Golden Knights", "Connor Bedard"],
+ "2026-12-29-sjs-cgy": ["Macklin Celebrini", "Calgary Flames Saddledome", "Mikael Backlund", "San Jose Sharks", "Dustin Wolf"],
+ "2026-12-29-stl-col": ["Cale Makar", "Nathan MacKinnon", "Robert Thomas Blues", "Colorado Avalanche Ball Arena", "Jordan Kyrou"],
+ "2026-12-29-njd-uta": ["Jack Hughes Devils", "Nico Hischier", "Clayton Keller", "Utah Hockey Club Delta Center", "Logan Cooley"],
+ "2026-12-29-phi-sea": ["Philadelphia Flyers at Seattle Kraken", "Matty Beniers", "Travis Konecny", "Travis Sanheim", "Climate Pledge Arena"],
+ "2026-12-29-tor-ana": ["Auston Matthews", "William Nylander", "Anaheim Ducks Honda Center", "Leo Carlsson", "Mitch Marner Maple Leafs"]
 }
