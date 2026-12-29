@@ -8,11 +8,10 @@ Fetching rosters for 32 teams ...
 Fetching 730 skaters and 76 goalies (careers + game logs) ...
 Fetching 624 recent box scores (hits, blocks) ...
 News: 119 injuries, likely starters for 24 games (+32 backup reports), line combinations for 32/32 teams, game-day lineups for 14 teams (2026-12-28, updated 2026-12-28T22:13:20.78Z)
-Shot maps: downloading play-by-play for 6 new games ...
   shot maps: 625 games, 70840 attempts
 Model built: 55 games, 730 skaters (569 expected to play)
 Odds: bookmaker prices for 11 games, 392 players
-Odds: sharp-book prices for 0 games, 0 player markets
+Odds: sharp-book prices for 10 games, 135 player markets
 Public betting: splits for 11 games
   season simulation: 10000 seasons, 719 games left, top Cup: CAR 47%, COL 13%, NJD 7%
 Futures odds: Cup 32, conference 32, division 0, playoffs 16, points 19
@@ -21,7 +20,6 @@ Goalie projections: 76 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 18,968 player-games
-  history: 6 box scores for hits/blocks (2026)
   history: game-by-game files for 726 players (3 seasons)
   archive: 4 past dates published (2026-12-22, 2026-12-26, 2026-12-27, 2026-12-28)
 Best picks record: 881 graded, 232 won, -9.18 units
