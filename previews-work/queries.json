@@ -1,11 +1,10 @@
 {
- "warmup": ["Ice hockey"],
- "2026-12-31-pit-ott": ["Tim Stützle Senators", "Brady Tkachuk Senators", "Sidney Crosby Penguins", "Ottawa Senators Canadian Tire Centre", "Erik Karlsson Penguins", "Linus Ullmark"],
- "2026-12-31-car-det": ["Sebastian Aho Hurricanes", "Carolina Hurricanes hockey", "Moritz Seider", "Detroit Red Wings Little Caesars Arena", "Lucas Raymond Red Wings", "Alex DeBrincat Red Wings"],
- "2026-12-31-mtl-tbl": ["Nikita Kucherov", "Andrei Vasilevskiy", "Nick Suzuki Canadiens", "Lane Hutson", "Brayden Point Lightning", "Tampa Bay Lightning hockey"],
- "2026-12-31-wsh-cbj": ["Zach Werenski", "Columbus Blue Jackets Nationwide Arena", "Kirill Marchenko", "Tom Wilson Capitals", "Dylan Strome Capitals", "Columbus Blue Jackets hockey"],
- "2026-12-31-stl-vgk": ["Jack Eichel", "Vegas Golden Knights T-Mobile Arena", "Robert Thomas Blues", "Jordan Kyrou", "Mark Stone Golden Knights", "St. Louis Blues hockey"],
- "2026-12-31-col-uta": ["Nathan MacKinnon", "Cale Makar", "Clayton Keller", "Rice-Eccles Stadium", "Utah Mammoth", "Logan Cooley"],
- "2026-12-31-wpg-cgy": ["Kyle Connor Jets", "Mark Scheifele", "Winnipeg Jets hockey", "Calgary Flames Scotiabank Saddledome", "Nazem Kadri Flames", "Calgary Flames hockey"],
- "2026-12-31-nyr-dal": ["Mikko Rantanen Stars", "Wyatt Johnston", "Miro Heiskanen", "Mika Zibanejad", "Dallas Stars American Airlines Center", "Adam Fox Rangers"]
+ "2026-12-31-pit-ott": ["Sidney Crosby", "Ottawa Senators", "Pittsburgh Penguins", "Brady Tkachuk", "Tim Stützle", "Thomas Chabot"],
+ "2026-12-31-car-det": ["Detroit Red Wings", "Moritz Seider", "Taylor Hall Hurricanes", "Lucas Raymond", "Carolina Hurricanes Lenovo Center"],
+ "2026-12-31-mtl-tbl": ["Montreal Canadiens", "Nick Suzuki", "Lane Hutson", "Andrei Vasilevskiy", "Nikita Kucherov", "Brayden Point"],
+ "2026-12-31-wsh-cbj": ["Columbus Blue Jackets", "Zach Werenski", "Washington Capitals", "Pierre-Luc Dubois", "Alex Ovechkin", "Nationwide Arena hockey"],
+ "2026-12-31-stl-vgk": ["Vegas Golden Knights", "Jack Eichel", "St. Louis Blues", "Robert Thomas", "Mark Stone", "T-Mobile Arena hockey"],
+ "2026-12-31-col-uta": ["Nathan MacKinnon", "Colorado Avalanche", "Utah Hockey Club", "Cale Makar", "Clayton Keller", "NHL Winter Classic"],
+ "2026-12-31-wpg-cgy": ["Winnipeg Jets", "Calgary Flames", "Kyle Connor", "Mark Scheifele", "Scotiabank Saddledome", "Nikolaj Ehlers"],
+ "2026-12-31-nyr-dal": ["Dallas Stars", "New York Rangers", "Wyatt Johnston", "Miro Heiskanen", "Alexis Lafrenière", "Mika Zibanejad"]
 }
