@@ -1,4 +1,4 @@
-Season 2026-2027. Fetching schedule from 2026-12-30 ...
+Season 2026-2027. Fetching schedule from 2026-12-31 ...
   52 upcoming games over 7 days
 Fetching MoneyPuck season summaries ...
   seasons loaded: skaters [2021, 2022, 2023, 2024, 2025, 2026], teams [2021, 2022, 2023, 2024, 2025, 2026]
@@ -6,26 +6,25 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
   5280 league games
 Fetching rosters for 32 teams ...
 Fetching 732 skaters and 74 goalies (careers + game logs) ...
-Fetching 635 recent box scores (hits, blocks) ...
-News: 97 injuries, likely starters for 27 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 19 teams (2026-12-30, updated 2026-12-31T00:50:48.725Z)
-  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-30 -> HTTP 403)
-  shot maps: 637 games, 72192 attempts
-Model built: 52 games, 732 skaters (569 expected to play)
-Odds: bookmaker prices for 9 games, 322 players
-Odds: sharp-book prices for 1 games, 60 player markets
-Public betting: splits for 9 games
-Public betting: saved 1 locked splits (388 this season)
-  season simulation: 10000 seasons, 707 games left, top Cup: CAR 49%, COL 15%, MIN 7%
-Futures odds: Cup 32, conference 0, division 16, playoffs 15, points 28
+Fetching 638 recent box scores (hits, blocks) ...
+News: 100 injuries, likely starters for 26 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 21 teams (2026-12-30, updated 2026-12-31T05:48:05.606Z)
+Shot maps: downloading play-by-play for 4 new games ...
+  shot maps: 641 games, 72659 attempts
+Model built: 52 games, 732 skaters (571 expected to play)
+Odds: bookmaker prices for 8 games, 286 players
+Odds: sharp-book prices for 0 games, 0 player markets
+Public betting: splits for 8 games
+  season simulation: 10000 seasons, 703 games left, top Cup: CAR 50%, COL 13%, MIN 7%
+Futures odds: Cup 32, conference 0, division 8, playoffs 12, points 22
 Player projections: 732 skaters
 Goalie projections: 74 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
-  history: MoneyPuck xG for 2026: 19,337 player-games
+  history: MoneyPuck xG for 2026: 19,429 player-games
+  history: 4 box scores for hits/blocks (2026)
   history: game-by-game files for 730 players (3 seasons)
-  archive: 4 past dates published (2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29)
-Best picks record: 905 graded, 242 won, -6.00 units
+  archive: 5 past dates published (2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30)
+Best picks record: 913 graded, 246 won, -1.72 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
-Triage ledger: S 4258 bets -43.1u, L 9076 bets -341.0u, F 6007 bets -272.3u
-Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-30.html
-Note: 2 downloads failed - see data/errors.log
+Triage ledger: S 4314 bets -48.6u, L 9127 bets -340.6u, F 6045 bets -273.3u
+Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-31.html
