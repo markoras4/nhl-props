@@ -6,23 +6,27 @@ Fetching team schedules/results (all 32 teams, 4 seasons) ...
   5280 league games
 Fetching rosters for 32 teams ...
 Fetching 732 skaters and 74 goalies (careers + game logs) ...
-Fetching 634 recent box scores (hits, blocks) ...
-News: 97 injuries, likely starters for 29 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 18 teams (2026-12-30, updated 2026-12-30T22:08:06.619Z)
-  shot maps: 636 games, 72073 attempts
+Fetching 635 recent box scores (hits, blocks) ...
+News: 97 injuries, likely starters for 29 games (+26 backup reports), line combinations for 32/32 teams, game-day lineups for 19 teams (2026-12-30, updated 2026-12-31T00:50:48.725Z)
+  2 requests failed (first: https://www.dailyfaceoff.com/starting-goalies/2026-12-30 -> HTTP 403)
+Shot maps: downloading play-by-play for 1 new games ...
+  shot maps: 637 games, 72192 attempts
 Model built: 52 games, 732 skaters (570 expected to play)
 Odds: bookmaker prices for 10 games, 357 players
 Odds: sharp-book prices for 2 games, 110 player markets
 Public betting: splits for 10 games
-  season simulation: 10000 seasons, 708 games left, top Cup: CAR 49%, COL 15%, MIN 7%
+  season simulation: 10000 seasons, 707 games left, top Cup: CAR 49%, COL 15%, MIN 7%
 Futures odds: Cup 32, conference 0, division 16, playoffs 15, points 28
 Player projections: 732 skaters
 Goalie projections: 74 goalies
   awards: no player match for Artur Akhtyamov, Bradley Nadeau, Carter Yakemchuk, Connor Ingram, Elvis Merzlikins, Felix Unger Sörum, Roger McQueen, Theo Lindstein
 Award prices: hart 81, norris 48, rocket 59, vezina 46, calder 23, adams 32
   history: MoneyPuck xG for 2026: 19,337 player-games
+  history: 1 box scores for hits/blocks (2026)
   history: game-by-game files for 730 players (3 seasons)
   archive: 4 past dates published (2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29)
 Best picks record: 905 graded, 242 won, -6.00 units
 Triage ledger: 247 graded blocks bets: time to review whether blocks join the headline Solid record
 Triage ledger: S 4258 bets -43.1u, L 9076 bets -341.0u, F 6007 bets -272.3u
 Dashboard written: /home/runner/work/nhl-props/nhl-props/output/nhl-props-2026-12-30.html
+Note: 2 downloads failed - see data/errors.log
