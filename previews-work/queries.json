@@ -1,10 +1,7 @@
 {
- "2026-12-31-pit-ott": ["Sidney Crosby", "Ottawa Senators", "Pittsburgh Penguins", "Brady Tkachuk", "Tim Stützle", "Thomas Chabot"],
- "2026-12-31-car-det": ["Detroit Red Wings", "Moritz Seider", "Taylor Hall Hurricanes", "Lucas Raymond", "Carolina Hurricanes Lenovo Center"],
- "2026-12-31-mtl-tbl": ["Montreal Canadiens", "Nick Suzuki", "Lane Hutson", "Andrei Vasilevskiy", "Nikita Kucherov", "Brayden Point"],
- "2026-12-31-wsh-cbj": ["Columbus Blue Jackets", "Zach Werenski", "Washington Capitals", "Pierre-Luc Dubois", "Alex Ovechkin", "Nationwide Arena hockey"],
- "2026-12-31-stl-vgk": ["Vegas Golden Knights", "Jack Eichel", "St. Louis Blues", "Robert Thomas", "Mark Stone", "T-Mobile Arena hockey"],
- "2026-12-31-col-uta": ["Nathan MacKinnon", "Colorado Avalanche", "Utah Hockey Club", "Cale Makar", "Clayton Keller", "NHL Winter Classic"],
- "2026-12-31-wpg-cgy": ["Winnipeg Jets", "Calgary Flames", "Kyle Connor", "Mark Scheifele", "Scotiabank Saddledome", "Nikolaj Ehlers"],
- "2026-12-31-nyr-dal": ["Dallas Stars", "New York Rangers", "Wyatt Johnston", "Miro Heiskanen", "Alexis Lafrenière", "Mika Zibanejad"]
+ "2027-01-01-fla-nsh": ["Sam Reinhart Panthers", "Filip Forsberg Predators", "Roman Josi", "Juuse Saros", "Matthew Tkachuk Panthers", "Bridgestone Arena hockey"],
+ "2027-01-01-bos-chi": ["David Pastrnak Bruins", "Charlie McAvoy", "Frank Nazar Blackhawks", "Jeremy Swayman", "Chicago Blackhawks United Center game", "Boston Bruins game 2025"],
+ "2027-01-01-njd-ana": ["Jack Hughes Devils", "Nico Hischier", "Jesper Bratt", "Cutter Gauthier Ducks", "Anaheim Ducks Honda Center game", "Leo Carlsson"],
+ "2027-01-01-phi-sjs": ["Macklin Celebrini Sharks", "Travis Konecny Flyers", "Matvei Michkov", "San Jose Sharks SAP Center game", "Philadelphia Flyers game 2025", "Will Smith Sharks"],
+ "2027-01-01-min-pit": ["Kirill Kaprizov Wild", "Sidney Crosby Penguins", "Evgeni Malkin", "Quinn Hughes", "Minnesota Wild game 2025", "PPG Paints Arena Penguins game"]
 }
