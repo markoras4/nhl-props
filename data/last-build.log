@@ -9,11 +9,10 @@ Fetching 729 skaters and 74 goalies (careers + game logs) ...
 Fetching 645 recent box scores (hits, blocks) ...
 News: 106 injuries, likely starters for 26 games (+38 backup reports), line combinations for 32/32 teams, game-day lineups for 12 teams (2027-01-01, updated 2027-01-01T19:12:21.315Z)
   shot maps: 649 games, 73581 attempts
-Model built: 53 games, 729 skaters (568 expected to play)
+Model built: 53 games, 729 skaters (567 expected to play)
 Odds: bookmaker prices for 15 games, 174 players
 Odds: sharp-book prices for 1 games, 19 player markets
 Public betting: splits for 12 games
-Public betting: saved 2 locked splits (400 this season)
   season simulation: 10000 seasons, 695 games left, top Cup: CAR 50%, COL 13%, MIN 7%
 Futures odds: Cup 32, conference 32, division 16, playoffs 26, points 13
 Player projections: 729 skaters
