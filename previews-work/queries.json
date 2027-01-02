@@ -1,7 +1,16 @@
 {
- "2027-01-01-fla-nsh": ["Sam Reinhart Panthers", "Filip Forsberg Predators", "Roman Josi", "Juuse Saros", "Matthew Tkachuk Panthers", "Bridgestone Arena hockey"],
- "2027-01-01-bos-chi": ["David Pastrnak Bruins", "Charlie McAvoy", "Frank Nazar Blackhawks", "Jeremy Swayman", "Chicago Blackhawks United Center game", "Boston Bruins game 2025"],
- "2027-01-01-njd-ana": ["Jack Hughes Devils", "Nico Hischier", "Jesper Bratt", "Cutter Gauthier Ducks", "Anaheim Ducks Honda Center game", "Leo Carlsson"],
- "2027-01-01-phi-sjs": ["Macklin Celebrini Sharks", "Travis Konecny Flyers", "Matvei Michkov", "San Jose Sharks SAP Center game", "Philadelphia Flyers game 2025", "Will Smith Sharks"],
- "2027-01-01-min-pit": ["Kirill Kaprizov Wild", "Sidney Crosby Penguins", "Evgeni Malkin", "Quinn Hughes", "Minnesota Wild game 2025", "PPG Paints Arena Penguins game"]
+ "2027-01-02-mtl-fla": ["Nick Suzuki Canadiens", "Lane Hutson", "Sam Reinhart Panthers", "Aleksander Barkov", "Matthew Tkachuk Panthers", "Montreal Canadiens Florida Panthers"],
+ "2027-01-02-edm-det": ["Connor McDavid Oilers", "Leon Draisaitl", "Evan Bouchard", "Moritz Seider", "Dylan Larkin Red Wings", "Little Caesars Arena hockey"],
+ "2027-01-02-buf-tbl": ["Jake Guentzel Lightning", "Andrei Vasilevskiy", "Rasmus Dahlin Sabres", "Tage Thompson", "Tampa Bay Lightning Amalie Arena game", "Buffalo Sabres game"],
+ "2027-01-02-ott-wsh": ["Tim Stutzle Senators", "Brady Tkachuk", "Alex Ovechkin Capitals", "Dylan Strome", "Capital One Arena Capitals game", "Ottawa Senators game"],
+ "2027-01-02-nsh-car": ["Sebastian Aho Hurricanes", "Carolina Hurricanes game", "Filip Forsberg Predators", "Roman Josi", "Andrei Svechnikov", "Lenovo Center PNC Arena hockey"],
+ "2027-01-02-bos-cbj": ["David Pastrnak Bruins", "Zach Werenski Blue Jackets", "Columbus Blue Jackets game", "Charlie McAvoy", "Nationwide Arena hockey", "Kirill Marchenko"],
+ "2027-01-02-stl-min": ["Kirill Kaprizov Wild", "Quinn Hughes", "Robert Thomas Blues", "Jordan Kyrou", "Minnesota Wild Xcel Energy Center game", "St. Louis Blues game"],
+ "2027-01-02-cgy-wpg": ["Kyle Connor Jets", "Mark Scheifele", "Josh Morrissey", "Dustin Wolf Flames", "Winnipeg Jets Canada Life Centre game", "Calgary Flames game"],
+ "2027-01-02-tor-sjs": ["Auston Matthews Maple Leafs", "William Nylander", "Macklin Celebrini Sharks", "Will Smith Sharks", "SAP Center San Jose Sharks game", "Toronto Maple Leafs game"],
+ "2027-01-02-chi-dal": ["Wyatt Johnston Stars", "Miro Heiskanen", "Jake Oettinger", "Frank Nazar Blackhawks", "Dallas Stars American Airlines Center game", "Chicago Blackhawks game"],
+ "2027-01-02-njd-lak": ["Jack Hughes Devils", "Nico Hischier", "Jesper Bratt", "Artemi Panarin", "Los Angeles Kings Crypto.com Arena game", "Adrian Kempe"],
+ "2027-01-02-van-uta": ["Logan Cooley Utah", "Clayton Keller", "Utah Hockey Club Delta Center", "Brock Boeser Canucks", "Quinn Hughes Canucks", "Mikhail Sergachev"],
+ "2027-01-02-col-vgk": ["Nathan MacKinnon Avalanche", "Cale Makar", "Jack Eichel Golden Knights", "Mitch Marner", "Vegas Golden Knights T-Mobile Arena game", "Martin Necas"],
+ "2027-01-02-nyi-sea": ["Matthew Schaefer Islanders", "Ilya Sorokin", "Matty Beniers Kraken", "Seattle Kraken Climate Pledge Arena", "Mathew Barzal", "Brandon Montour Kraken"]
 }
